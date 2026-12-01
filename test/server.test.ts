@@ -208,3 +208,42 @@ test("the docs stay readable as resources", async () => {
   assert.ok("text" in content);
   assert.equal(content.text, readFileSync(new URL("button.md", resourcesDir), "utf8"));
 });
+
+test("a regex that backtracks for ever is stopped, and the server keeps answering", async () => {
+  const started = Date.now();
+  const slow = call("search_docs", { query: "(\\w+\\s?)+$X", regex: true });
+  // Sent while the regex runs: answered once the search gives up, not never.
+  const next = call("get_doc", { slug: "button" });
+  const [stopped, answered] = await Promise.all([slow, next]);
+  assert.equal(stopped.isError, true);
+  assert.match(stopped.text, /^search_docs failed: The regex took longer than \d+ms/);
+  assert.equal(answered.isError, false);
+  assert.ok(Date.now() - started < 10_000, `took ${Date.now() - started}ms`);
+});
+
+test("inputs have a length limit, and an error never repeats a long input in full", async () => {
+  for (const [name, args] of [
+    ["search_docs", { query: "a".repeat(1_000_000) }],
+    ["get_doc", { slug: "x".repeat(1_000_000) }],
+    ["get_doc", { slug: "button", section: "s".repeat(1_000_000) }],
+    ["get_component_props", { slug: "q".repeat(1_000_000) }],
+  ] as const) {
+    const started = Date.now();
+    const result = await call(name, args);
+    assert.equal(result.isError, true, name);
+    assert.ok(result.text.includes(`Invalid arguments for tool ${name}`), `${name}: ${result.text.slice(0, 200)}`);
+    assert.ok(result.text.length < 2000, `${name}: ${result.text.length} characters`);
+    assert.ok(Date.now() - started < 2000, `${name}: took ${Date.now() - started}ms`);
+  }
+  // Under the limits, a miss quotes the input shortened.
+  for (const [name, args] of [
+    ["search_docs", { query: "zq".repeat(100) }],
+    ["search_docs", { query: "(".repeat(150), regex: true }],
+    ["get_doc", { slug: "x".repeat(200) }],
+    ["get_doc", { slug: "button", section: "s".repeat(200) }],
+    ["get_component_props", { slug: "q".repeat(200) }],
+  ] as const) {
+    const result = await call(name, args);
+    assert.doesNotMatch(result.text, /(.)\1{80}/, `${name}: ${result.text.slice(0, 200)}`);
+  }
+});

@@ -1,4 +1,5 @@
 import { INTRO_SECTION, headingText, loadCorpus, slugifyHeading, type DocSection, type ParsedDoc } from "./docs.js";
+import { MAX_NAME_LENGTH, checkLength, quote } from "./limits.js";
 import { uriFor } from "./resources.js";
 import { didYouMean, matchSlug, splitReference } from "./slugs.js";
 
@@ -23,7 +24,7 @@ function findSection(doc: ParsedDoc, input: string): DocSection {
   if (found) return found;
   const ids = doc.sections.map((section) => section.id);
   throw new Error(
-    `No section "${input}" in "${doc.slug}".${didYouMean(wanted, ids)} Sections: ${ids.join(", ")}.`,
+    `No section "${quote(input)}" in "${doc.slug}".${didYouMean(wanted, ids)} Sections: ${ids.join(", ")}.`,
   );
 }
 
@@ -53,6 +54,8 @@ function outline(doc: ParsedDoc): string {
 export async function getDoc(args: GetDocArgs): Promise<string> {
   const reference = (args.slug ?? "").trim();
   if (!reference) throw new Error("`slug` must be a non-empty string.");
+  checkLength("slug", reference, MAX_NAME_LENGTH);
+  if (args.section !== undefined) checkLength("section", args.section, MAX_NAME_LENGTH);
   const docs = await loadCorpus();
   const slugs = docs.map((doc) => doc.slug);
   const slug = matchSlug(reference, slugs);
@@ -60,7 +63,7 @@ export async function getDoc(args: GetDocArgs): Promise<string> {
   if (!doc) {
     const { name } = splitReference(reference);
     throw new Error(
-      `No VaneUI doc "${reference}".${didYouMean(name, slugs)} Pages: ${slugs.join(", ")}. search_docs finds the page for a topic.`,
+      `No VaneUI doc "${quote(reference)}".${didYouMean(name, slugs)} Pages: ${slugs.join(", ")}. search_docs finds the page for a topic.`,
     );
   }
 

@@ -9,6 +9,7 @@ import { getDoc } from "./getDoc.js";
 import { DOCS, URI_PREFIX, findDoc, readDoc, slugFromUri, uriFor } from "./resources.js";
 import { DEFAULT_LIMIT, MAX_PER_PAGE, MAX_RESULTS, searchDocs } from "./search.js";
 import { formatComponentProps } from "./tools.js";
+import { MAX_NAME_LENGTH, MAX_QUERY_LENGTH, quote } from "./limits.js";
 
 function readPackageVersion(): string {
   const here = dirname(fileURLToPath(import.meta.url));
@@ -65,11 +66,12 @@ export function createServer(): McpServer {
         query: z
           .string()
           .min(1)
-          .describe("Words or a name to search for (case-insensitive)."),
+          .max(MAX_QUERY_LENGTH)
+          .describe(`Words or a name to search for (case-insensitive), at most ${MAX_QUERY_LENGTH} characters.`),
         regex: z
           .boolean()
           .optional()
-          .describe("If true, interpret `query` as a JavaScript regex, matched line by line. Defaults to false (words)."),
+          .describe("If true, interpret `query` as a JavaScript regex, matched line by line. A regex that runs too long is stopped with an error. Defaults to false (words)."),
         limit: z
           .number()
           .int()
@@ -87,7 +89,7 @@ export function createServer(): McpServer {
             content: [
               {
                 type: "text",
-                text: `No matches for "${query}" across ${DOCS.length} VaneUI docs.`,
+                text: `No matches for "${quote(query)}" across ${DOCS.length} VaneUI docs.`,
               },
             ],
           };
@@ -124,11 +126,13 @@ export function createServer(): McpServer {
         slug: z
           .string()
           .min(1)
+          .max(MAX_NAME_LENGTH)
           .describe(
             "Page slug, e.g. `modal` or `theme-defaults`. Case, a `.md` ending and a path before the name are ignored, so a component name (`IconButton`), a resource URI or a docs link (`/docs/overlay-components/modal#sizes`) works too.",
           ),
         section: z
           .string()
+          .max(MAX_NAME_LENGTH)
           .optional()
           .describe(
             "Section id from the page's section list or from a search_docs result, or the heading text. Leave out for the intro and the section list.",
@@ -165,6 +169,7 @@ export function createServer(): McpServer {
         slug: z
           .string()
           .min(1)
+          .max(MAX_NAME_LENGTH)
           .describe("Component slug, or `common` for the shared layout props. A component name (`IconButton`) works too."),
         detail: z
           .enum(["compact", "full"])

@@ -111,8 +111,8 @@ Ranked search across the full doc corpus. The results are doc sections, best fir
 
 | Param | Type | Notes |
 |-------|------|-------|
-| `query` | string | Required. A few words (`modal focus trap`) or an exact name (`themeDefaults`). Case-insensitive. |
-| `regex` | boolean | Optional. If `true`, `query` is parsed as a JavaScript regex and matched line by line. Defaults to `false`. |
+| `query` | string | Required. A few words (`modal focus trap`) or an exact name (`themeDefaults`). Case-insensitive. At most 500 characters. |
+| `regex` | boolean | Optional. If `true`, `query` is parsed as a JavaScript regex and matched line by line. A regex search that runs longer than a second (a pattern that backtracks, such as `(\w+\s?)+$X`) is stopped with an error, so it cannot hold up the server. Defaults to `false`. |
 | `limit` | integer | Optional. Most sections to return, 1 to 50. Defaults to 10. |
 
 The query is split into words, and common words such as "how" and "the" are ignored. A section that holds every word comes before a section that holds some of them. Within each group a word counts most in the section's heading, then in the page title, then in the text, and rare words count more than common ones. The words do not have to appear together or in order, and a plain word also finds its other forms (`trap` finds "trapping").
@@ -140,8 +140,8 @@ Reads a docs page, or one section of it. The other two tools return snippets and
 
 | Param | Type | Notes |
 |-------|------|-------|
-| `slug` | string | Required. The page slug, e.g. `modal` or `theme-defaults`. |
-| `section` | string | Optional. A section id from the page's section list or from a `search_docs` result. The heading text works too. |
+| `slug` | string | Required. The page slug, e.g. `modal` or `theme-defaults`. At most 200 characters. |
+| `section` | string | Optional. A section id from the page's section list or from a `search_docs` result. The heading text works too. At most 200 characters. |
 
 With only `slug` it returns the page's intro and the list of its sections, not the whole page:
 
@@ -174,7 +174,7 @@ Returns a component's boolean props as plain text, one line per category, with t
 
 | Param | Type | Notes |
 |-------|------|-------|
-| `slug` | string | Required. The component slug, matching the resource basename, e.g. `button`, `card`, `icon-button`, `page-title`. `common` lists the shared layout props. Matched as loosely as in `get_doc`, so `IconButton` works, and an unknown slug names the closest components. |
+| `slug` | string | Required. The component slug, matching the resource basename, e.g. `button`, `card`, `icon-button`, `page-title`. `common` lists the shared layout props. Matched as loosely as in `get_doc`, so `IconButton` works, and an unknown slug names the closest components. At most 200 characters. |
 | `detail` | `"compact"` \| `"full"` | Optional. Defaults to `"compact"`. |
 
 The shared layout props (display, gap, justify, border, width and the rest) are the same on most components, so `compact` output leaves them out: it lists the component's own props, then names the shared categories the component takes and its shared defaults. Call it with `slug: "common"` once to get those props. `full` adds a description to every prop and lists the shared props too.

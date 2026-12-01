@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { RESOURCES_DIR } from "./resources.js";
 import { didYouMean, matchSlug, splitReference } from "./slugs.js";
+import { MAX_NAME_LENGTH, checkLength, quote } from "./limits.js";
 
 export interface ComponentPropRow {
   prop: string;
@@ -66,11 +67,12 @@ function resolveSlug(input: string, index: ComponentPropsIndex): string {
   if (!slug) {
     throw new Error("`slug` must be a non-empty string.");
   }
+  checkLength("slug", slug, MAX_NAME_LENGTH);
   const known = [COMMON_SLUG, ...Object.keys(index).sort()];
   const match = matchSlug(slug, known);
   if (match) return match;
   const close = didYouMean(splitReference(slug).name, known);
-  throw new Error(`Unknown component slug "${slug}".${close} Known slugs: ${known.join(", ")}.`);
+  throw new Error(`Unknown component slug "${quote(slug)}".${close} Known slugs: ${known.join(", ")}.`);
 }
 
 export async function getComponentProps(
