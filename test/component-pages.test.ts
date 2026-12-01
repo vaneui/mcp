@@ -35,3 +35,34 @@ test("a page with frontmatter but no componentKey is reported", () => {
   assert.deepEqual(classifyComponentDirPage(page), { kind: "missing-key" });
   assert.deepEqual(classifyComponentDirPage("---\ncomponentKey:\nsince: 1.0.0\n---\n"), { kind: "missing-key" });
 });
+
+const { parsePropsTables, resolveThemeNode }: typeof ComponentPages = await import(
+  new URL("../scripts/component-pages.ts", import.meta.url).href
+);
+
+test("propsTables frontmatter gives one table per Name=theme.node entry, in page order", () => {
+  assert.deepEqual(parsePropsTables("Menu=menu.popup, MenuItem=menu.item,MenuLabel = menu.label"), [
+    { name: "Menu", node: "menu.popup" },
+    { name: "MenuItem", node: "menu.item" },
+    { name: "MenuLabel", node: "menu.label" },
+  ]);
+  assert.throws(() => parsePropsTables("Menu"), /is not "Name=theme.node"/);
+  assert.throws(() => parsePropsTables("Menu=menu.popup=x"), /is not "Name=theme.node"/);
+  assert.throws(() => parsePropsTables("Menu=menu.popup, Menu=menu.item"), /two props tables are named "Menu"/);
+});
+
+test("a props table reads the theme node the docs site reads", () => {
+  const node = (defaults: Record<string, boolean>) => ({ defaults, categories: ["size"] });
+  const theme = {
+    badge: node({ sm: true }),
+    // Menu spreads its props on the dropdown, not on the items, which sort first.
+    menu: { item: node({ sm: true }), popup: node({ md: true }), label: node({ xs: true }) },
+    button: { main: node({ lg: true }) },
+  };
+  assert.deepEqual(resolveThemeNode(theme, "badge")?.defaults, { sm: true });
+  assert.deepEqual(resolveThemeNode(theme, "menu")?.defaults, { md: true });
+  assert.deepEqual(resolveThemeNode(theme, "menu.item")?.defaults, { sm: true });
+  assert.deepEqual(resolveThemeNode(theme, "button")?.defaults, { lg: true });
+  assert.equal(resolveThemeNode(theme, "menu.nope"), undefined);
+  assert.equal(resolveThemeNode(theme, "constructor"), undefined);
+});
