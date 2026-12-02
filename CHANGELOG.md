@@ -9,6 +9,19 @@ commits.
 
 ## Unreleased
 
+## 1.3.10
+
+`2026-12-02`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.8.4. The SegmentedControl page says the control is
+  as wide as its segments, also in a Card, `Col` or Field, and gives its own `readOnly` and
+  `invalid`; the Breadcrumb page says a long item wraps and that `filled`, `outline` and
+  `ghost` are deprecated; the Table page covers striped and hoverable rows on a fill, and the
+  Modal page the focus guards around the dialog. Several component pages carry fixed samples
+  and props tables.
+
 ### Fixed
 
 - `get_component_props` describes Menu by its dropdown, and lists the parts of multi-part
