@@ -50,8 +50,11 @@ export function suggest(input: string, known: readonly string[], limit = 3): str
       scored.push({ name, distance: Math.abs(key.length - candidate.length) / 100 });
       continue;
     }
+    const allowed = Math.max(1, Math.floor(shorter / 3));
+    // The distance is at least the difference in length: skip the quadratic count when that is too far.
+    if (Math.abs(key.length - candidate.length) > allowed) continue;
     const distance = editDistance(key, candidate);
-    if (distance <= Math.max(1, Math.floor(shorter / 3))) scored.push({ name, distance });
+    if (distance <= allowed) scored.push({ name, distance });
   }
   return scored
     .sort((a, b) => a.distance - b.distance || a.name.localeCompare(b.name))

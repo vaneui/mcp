@@ -9,6 +9,25 @@ commits.
 
 ## Unreleased
 
+### Fixed
+
+- `get_component_props` describes Menu by its dropdown, and lists the parts of multi-part
+  pages. The prop list of `menu` came from the menu items' theme, so it gave Menu the items'
+  defaults (`sm`, no `shadow`, `wFull`) and categories, where Menu's props go to the dropdown
+  (`md`, `shadow`, `wFit`). The sync now reads the `propsTables` line of each docs page, the
+  tables vaneui.com shows, and takes every table's categories and defaults from its own theme
+  node: `menu` gives one list each for `Menu`, `MenuItem` and `MenuLabel`, `avatar` adds
+  `AvatarGroup`, `breadcrumb` adds `BreadcrumbItem`, `segmented-control` adds
+  `SegmentedControlItem`, and `blockquote` gains its Border category. In
+  `component-props.json`, the rows of such a page carry a `component` field.
+- A `search_docs` regex that backtracks without end, such as `(\w+\s?)+$X`, no longer stops
+  the server. It held the server's only thread, so that call and every later one, on any tool,
+  went unanswered. A regex search now stops after one second with an error that says why.
+- The tools take inputs of a bounded length: `query` up to 500 characters, `slug` and
+  `section` up to 200. Before, any length was read: a 1MB slug took seconds to answer, and an
+  error quoted the whole input back, so the answer was over 1MB long. An error now quotes at
+  most the first 80 characters of an input, also for an invalid regex.
+
 ## 1.3.9
 
 `2026-11-26`

@@ -111,8 +111,8 @@ Ranked search across the full doc corpus. The results are doc sections, best fir
 
 | Param | Type | Notes |
 |-------|------|-------|
-| `query` | string | Required. A few words (`modal focus trap`) or an exact name (`themeDefaults`). Case-insensitive. |
-| `regex` | boolean | Optional. If `true`, `query` is parsed as a JavaScript regex and matched line by line. Defaults to `false`. |
+| `query` | string | Required. A few words (`modal focus trap`) or an exact name (`themeDefaults`). Case-insensitive. At most 500 characters. |
+| `regex` | boolean | Optional. If `true`, `query` is parsed as a JavaScript regex and matched line by line. A regex search that runs longer than a second (a pattern that backtracks, such as `(\w+\s?)+$X`) is stopped with an error, so it cannot hold up the server. Defaults to `false`. |
 | `limit` | integer | Optional. Most sections to return, 1 to 50. Defaults to 10. |
 
 The query is split into words, and common words such as "how" and "the" are ignored. A section that holds every word comes before a section that holds some of them. Within each group a word counts most in the section's heading, then in the page title, then in the text, and rare words count more than common ones. The words do not have to appear together or in order, and a plain word also finds its other forms (`trap` finds "trapping").
@@ -140,8 +140,8 @@ Reads a docs page, or one section of it. The other two tools return snippets and
 
 | Param | Type | Notes |
 |-------|------|-------|
-| `slug` | string | Required. The page slug, e.g. `modal` or `theme-defaults`. |
-| `section` | string | Optional. A section id from the page's section list or from a `search_docs` result. The heading text works too. |
+| `slug` | string | Required. The page slug, e.g. `modal` or `theme-defaults`. At most 200 characters. |
+| `section` | string | Optional. A section id from the page's section list or from a `search_docs` result. The heading text works too. At most 200 characters. |
 
 With only `slug` it returns the page's intro and the list of its sections, not the whole page:
 
@@ -170,11 +170,11 @@ get_doc failed: No VaneUI doc "ModalHeader". Did you mean: modal? Pages: ai-assi
 
 ### `get_component_props`
 
-Returns a component's boolean props as plain text, one line per category, with the default marked `*`. Props in one category are alternatives. The data comes from `@vaneui/ui`'s `ComponentCategories`, `ComponentKeys`, `defaultTheme`, and `PropDescriptions`.
+Returns a component's boolean props as plain text, one line per category, with the default marked `*`. Props in one category are alternatives. The data comes from `@vaneui/ui`'s `defaultTheme`, `ComponentKeys` and `PropDescriptions`: each list holds the categories and defaults of the theme node that receives the props, as the props tables on vaneui.com do. A page that documents several components or parts gives one list for each, under its name: `menu` lists `Menu` (the dropdown), `MenuItem` and `MenuLabel`, and `avatar`, `breadcrumb` and `segmented-control` list their item or group component too.
 
 | Param | Type | Notes |
 |-------|------|-------|
-| `slug` | string | Required. The component slug, matching the resource basename, e.g. `button`, `card`, `icon-button`, `page-title`. `common` lists the shared layout props. Matched as loosely as in `get_doc`, so `IconButton` works, and an unknown slug names the closest components. |
+| `slug` | string | Required. The component slug, matching the resource basename, e.g. `button`, `card`, `icon-button`, `page-title`. `common` lists the shared layout props. Matched as loosely as in `get_doc`, so `IconButton` works, and an unknown slug names the closest components. At most 200 characters. |
 | `detail` | `"compact"` \| `"full"` | Optional. Defaults to `"compact"`. |
 
 The shared layout props (display, gap, justify, border, width and the rest) are the same on most components, so `compact` output leaves them out: it lists the component's own props, then names the shared categories the component takes and its shared defaults. Call it with `slug: "common"` once to get those props. `full` adds a description to every prop and lists the shared props too.
@@ -230,7 +230,7 @@ Each `.md` file goes into `resources/` keyed by its basename (filenames are glob
 
 The vaneui repo's `CLAUDE.md` and `.claude/rules/` are written for people and agents who work on the library itself, and most of that (the verification pipeline, the release policy, test and playground conventions, theme internals) would steer an agent in a project that only uses VaneUI. So the sync ships an allow-list, kept in `scripts/consumer-docs.ts`: the rule files named in `CONSUMER_RULE_FILES` are copied verbatim, and `CLAUDE.md` keeps only the `## ` sections named in `CONSUMER_CLAUDE_SECTIONS`. A new rule file or section stays out of the corpus until it is added there; the sync log names what it left out, and the strict sync fails when an allow-listed file or section is gone (renamed upstream). `test/sync.test.ts` checks the filter and the committed corpus: it fails when `resources/claude.md` holds a section, or `resources/` a vaneui rule file, that is not on the list.
 
-`vaneui-web/` pages are written with their `{% include "x.md" %}` tags expanded through vaneui-web's own include helper (`lib/docs/includes.mjs`), so each resource matches the page on vaneui.com. Files and directories whose name starts with `_` are partials that pages include, so they get no resource of their own. `scripts/sync-component-props.ts` additionally reads each component's `componentKey` frontmatter and joins it with `@vaneui/ui`'s exported metadata to produce `resources/component-props.json`. It marks a prop as shared (`isCommon`) when its category is in `vaneui-web/app/docs/commonCategories.ts`, the same split the props tables on vaneui.com use.
+`vaneui-web/` pages are written with their `{% include "x.md" %}` tags expanded through vaneui-web's own include helper (`lib/docs/includes.mjs`), so each resource matches the page on vaneui.com. Files and directories whose name starts with `_` are partials that pages include, so they get no resource of their own. `scripts/sync-component-props.ts` additionally reads each component's `componentKey` and `propsTables` frontmatter and joins them with `@vaneui/ui`'s exported metadata to produce `resources/component-props.json`. A page with `propsTables: Menu=menu.popup, MenuItem=menu.item` gets one table per entry, its rows marked with `component`; any other page gets one table for its `componentKey`. Each table takes its categories and defaults from its theme node, resolved the way vaneui-web resolves it (`app/docs/propTableRows.ts`). It marks a prop as shared (`isCommon`) when its category is in `vaneui-web/app/docs/commonCategories.ts`, the same split the props tables on vaneui.com use.
 
 ### Building
 

@@ -4,26 +4,36 @@
 //
 // Source of truth (all imported dynamically from the built `@vaneui/ui`
 // sibling repo at ../vaneui/dist/esm/):
-//   - ComponentCategories  -> which categories apply to a given component
+//   - ComponentCategories  -> checks that a page's componentKey is a component
+//   - defaultTheme         -> the theme node of each props table: the categories
+//                             it takes and its defaults
 //   - ComponentKeys        -> which props belong to a given category
-//   - defaultTheme         -> which prop in a category is the default
 //   - PropDescriptions     -> human-readable description per prop
 //
 // Component-key resolution: each component MD page in vaneui-web has a
 // frontmatter `componentKey: <camelCaseKey>` line. We collect every MD under
-// vaneui-web/app/docs/data/{basic,layout,navigation,overlay,typography}-components
+// vaneui-web/app/docs/data/{basic,form,layout,overlay,typography}-components
 // and map slug = filename-without-.md  ->  componentKey from frontmatter.
 // A page without frontmatter is a guide that sits beside the component pages and is
 // left out (scripts/component-pages.ts).
 //
+// Props tables: a page that documents several components or parts lists its tables
+// in a `propsTables: Name=theme.node, ...` frontmatter line (menu.md:
+// `Menu=menu.popup, MenuItem=menu.item, MenuLabel=menu.label`); any other page has
+// one table for its componentKey. Each table's rows come from its theme node, the
+// way vaneui-web resolves it (app/docs/propTableRows.ts), so the rows match the
+// tables on vaneui.com.
+//
 // Output: resources/component-props.json with shape
 //   {
 //     "<slug>": [
-//       { prop, category, isDefault, description, isCommon },
+//       { prop, category, isDefault, description, isCommon, component? },
 //       ...
 //     ],
 //     ...
 //   }
+// `component` names the table a row belongs to (`MenuItem`); only the rows of a
+// page with `propsTables` carry it.
 //
 // Flags:
 //   --strict   Exit 1 if vaneui or vaneui-web is missing, if vaneui's dist
@@ -40,7 +50,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join, resolve, basename } from "node:path";
 import { readFile, readdir, access, writeFile, mkdir } from "node:fs/promises";
 import type { ComponentPropRow } from "../src/tools.js";
-import { classifyComponentDirPage } from "./component-pages.ts";
+import { classifyComponentDirPage, parsePropsTables, resolveThemeNode, type PropsTable } from "./component-pages.ts";
 
 // The parts of the built @vaneui/ui dist this script reads. Typed loosely: the
 // checks in main() catch a dist that lacks them.
@@ -65,6 +75,8 @@ interface ComponentMd {
   slug: string;
   componentKey: string;
   srcPath: string;
+  /** The page's `propsTables`; `undefined` when it has one table, for its componentKey. */
+  tables?: PropsTable[];
 }
 
 const __filename = fileURLToPath(import.meta.url);
@@ -144,32 +156,19 @@ async function collectComponentMd(webRoot: string): Promise<ComponentMd[]> {
         fail(`[sync-component-props] ${dir}/${ent.name}: missing 'componentKey' frontmatter — skipping`);
         continue;
       }
-      result.push({ slug, componentKey: page.componentKey, srcPath });
+      let tables: PropsTable[] | undefined;
+      if (page.propsTables !== undefined) {
+        try {
+          tables = parsePropsTables(page.propsTables);
+        } catch (err) {
+          fail(`[sync-component-props] ${dir}/${ent.name}: ${err instanceof Error ? err.message : String(err)} — skipping`);
+          continue;
+        }
+      }
+      result.push({ slug, componentKey: page.componentKey, srcPath, tables });
     }
   }
   return result.sort((a, b) => a.slug.localeCompare(b.slug));
-}
-
-// Mirror of getDefaults() in vaneui-web/app/docs/DocsPropsTable.tsx — handles
-// compound components whose theme is split across sub-keys.
-function getDefaults(themeNode: unknown): Record<string, unknown> {
-  if (!themeNode || typeof themeNode !== "object") return {};
-  const node = themeNode as Record<string, unknown>;
-  const candidates: unknown[] = [
-    node.main,
-    node.content,
-    node.root,
-    node.item,
-    node.input,
-    node, // direct ComponentTheme (badge, divider, container, ...)
-  ];
-  for (const c of candidates) {
-    if (c && typeof c === "object" && "defaults" in c) {
-      const d = c.defaults;
-      if (d && typeof d === "object") return d as Record<string, unknown>;
-    }
-  }
-  return {};
 }
 
 async function main(): Promise<void> {
@@ -228,32 +227,41 @@ async function main(): Promise<void> {
 
   const out: Record<string, ComponentPropRow[]> = {};
   let totalRows = 0;
-  for (const { slug, componentKey } of components) {
-    const cats = ComponentCategories[componentKey];
-    if (!cats) {
+  for (const { slug, componentKey, tables } of components) {
+    if (!ComponentCategories[componentKey]) {
       fail(`[sync-component-props] ${slug}: componentKey '${componentKey}' not in ComponentCategories — skipping`);
       continue;
     }
-    const themeNode = defaultTheme[componentKey];
-    const defaults = getDefaults(themeNode);
 
     const rows: ComponentPropRow[] = [];
-    for (const catKey of cats) {
-      const propKeys = ComponentKeys[catKey] ?? [];
-      const catMeta = PropDescriptions[catKey];
-      const categoryName = catMeta?.name ?? catKey;
-      const propDescs = catMeta?.props ?? {};
-      const isCommon = commonCategories.has(catKey);
-      for (const prop of propKeys) {
-        rows.push({
-          prop,
-          category: categoryName,
-          isDefault: defaults[prop] === true,
-          description: propDescs[prop]?.description ?? "",
-          isCommon,
-        });
+    let skip = false;
+    for (const table of tables ?? [{ name: "", node: componentKey }]) {
+      const node = resolveThemeNode(defaultTheme, table.node);
+      if (!node) {
+        fail(`[sync-component-props] ${slug}: '${table.node}' is not a theme node of @vaneui/ui — skipping`);
+        skip = true;
+        break;
+      }
+      for (const catKey of node.categories) {
+        const propKeys = ComponentKeys[catKey] ?? [];
+        const catMeta = PropDescriptions[catKey];
+        const categoryName = catMeta?.name ?? catKey;
+        const propDescs = catMeta?.props ?? {};
+        const isCommon = commonCategories.has(catKey);
+        for (const prop of propKeys) {
+          const row: ComponentPropRow = {
+            prop,
+            category: categoryName,
+            isDefault: node.defaults[prop] === true,
+            description: propDescs[prop]?.description ?? "",
+            isCommon,
+          };
+          if (tables) row.component = table.name;
+          rows.push(row);
+        }
       }
     }
+    if (skip) continue;
     out[slug] = rows;
     totalRows += rows.length;
   }

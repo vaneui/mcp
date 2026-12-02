@@ -1,4 +1,6 @@
+import vm from "node:vm";
 import { loadCorpus, type DocSection, type ParsedDoc } from "./docs.js";
+import { MAX_QUERY_LENGTH, REGEX_TIME_LIMIT_MS, checkLength, quote } from "./limits.js";
 import { uriFor } from "./resources.js";
 
 /** results returned when the caller gives no `limit` */
@@ -325,22 +327,39 @@ export async function searchDocs(args: SearchArgs): Promise<SearchResult> {
   if (!query) {
     throw new Error("`query` must be a non-empty string.");
   }
+  checkLength("query", query, MAX_QUERY_LENGTH);
   const limit = Math.min(Math.max(Math.trunc(args.limit ?? DEFAULT_LIMIT) || DEFAULT_LIMIT, 1), MAX_RESULTS);
   const entries = await loadIndex();
 
-  let matcher: Matcher;
-  if (args.regex === true) {
-    try {
-      // "g" so every match in a section is counted, "i" for case-insensitive.
-      matcher = regexMatcher(new RegExp(query, "gi"));
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : String(err);
-      throw new Error(`Invalid regex: ${msg}`);
-    }
-  } else {
-    matcher = termMatcher(query, entries);
-  }
+  if (args.regex !== true) return rank(entries, termMatcher(query, entries), limit);
 
+  let pattern: RegExp;
+  try {
+    // "g" so every match in a section is counted, "i" for case-insensitive.
+    pattern = new RegExp(query, "gi");
+  } catch (err) {
+    // The engine's message repeats the whole pattern before the reason.
+    const msg = err instanceof Error ? err.message : String(err);
+    const reason = /: ([^:]*)$/.exec(msg)?.[1] ?? msg;
+    throw new Error(`Invalid regex "${quote(query)}": ${quote(reason)}`);
+  }
+  const matcher = regexMatcher(pattern);
+  try {
+    // The search runs under a watchdog: a pattern that backtracks without end stops with an
+    // error instead of holding the thread every other call waits on.
+    return vm.runInNewContext("search()", { search: () => rank(entries, matcher, limit) }, { timeout: REGEX_TIME_LIMIT_MS }) as SearchResult;
+  } catch (err) {
+    if ((err as { code?: unknown } | null)?.code === "ERR_SCRIPT_EXECUTION_TIMEOUT") {
+      throw new Error(
+        `The regex took longer than ${REGEX_TIME_LIMIT_MS}ms and was stopped. Avoid nested repeats such as \`(\\w+\\s?)+\`, or search for words without \`regex\`.`,
+      );
+    }
+    throw err;
+  }
+}
+
+/** Scores every section with `matcher` and returns the best, as `searchDocs` describes. */
+function rank(entries: IndexedSection[], matcher: Matcher, limit: number): SearchResult {
   const matched: Match[] = [];
   for (const entry of entries) {
     const result = matcher.score(entry);

@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { RESOURCES_DIR } from "./resources.js";
 import { didYouMean, matchSlug, splitReference } from "./slugs.js";
+import { MAX_NAME_LENGTH, checkLength, quote } from "./limits.js";
 
 export interface ComponentPropRow {
   prop: string;
@@ -9,6 +10,12 @@ export interface ComponentPropRow {
   isDefault: boolean;
   description: string;
   isCommon: boolean;
+  /**
+   * The component whose props table the row belongs to, on a page that documents several
+   * (`Menu`, `MenuItem` and `MenuLabel` on the menu page). Only the rows of a page whose
+   * docs list its props tables carry it.
+   */
+  component?: string;
 }
 
 type ComponentPropsIndex = Record<string, ComponentPropRow[]>;
@@ -60,11 +67,12 @@ function resolveSlug(input: string, index: ComponentPropsIndex): string {
   if (!slug) {
     throw new Error("`slug` must be a non-empty string.");
   }
+  checkLength("slug", slug, MAX_NAME_LENGTH);
   const known = [COMMON_SLUG, ...Object.keys(index).sort()];
   const match = matchSlug(slug, known);
   if (match) return match;
   const close = didYouMean(splitReference(slug).name, known);
-  throw new Error(`Unknown component slug "${slug}".${close} Known slugs: ${known.join(", ")}.`);
+  throw new Error(`Unknown component slug "${quote(slug)}".${close} Known slugs: ${known.join(", ")}.`);
 }
 
 export async function getComponentProps(
@@ -114,7 +122,9 @@ function formatGroups(rows: ComponentPropRow[], detail: PropsDetail): string[] {
 /**
  * Plain-text prop list for an agent. Each category is one line of alternatives with the
  * default marked `*`. Compact output leaves out descriptions and the shared layout props
- * that most components take: it names their categories and defaults instead.
+ * that most components take: it names their categories and defaults instead. A page that
+ * documents several components or parts (menu: Menu, MenuItem, MenuLabel) gets one list
+ * for each, under its name.
  */
 export async function formatComponentProps(args: GetComponentPropsArgs): Promise<string> {
   const detail: PropsDetail = args.detail ?? "compact";
@@ -129,17 +139,45 @@ export async function formatComponentProps(args: GetComponentPropsArgs): Promise
     ].join("\n");
   }
 
+  const tables = propsTables(rows);
+  if (tables.length > 1) {
+    const lines = [
+      `${slug} boolean props, one list for each of ${tables.map(([name]) => name).join(", ")}. Props in one category are alternatives; * marks the default.${more}`,
+    ];
+    for (const [name, tableRows] of tables) lines.push("", `${name}:`, ...formatTable(tableRows, detail));
+    return lines.join("\n");
+  }
+  return [
+    `${slug} boolean props. Props in one category are alternatives; * marks the default.${more}`,
+    ...formatTable(rows, detail),
+  ].join("\n");
+}
+
+/**
+ * The rows of each props table of a page, in page order. A page that documents several
+ * components or parts (Menu, MenuItem, MenuLabel) has one table each; any other page one.
+ */
+function propsTables(rows: ComponentPropRow[]): Array<[string, ComponentPropRow[]]> {
+  const tables = new Map<string, ComponentPropRow[]>();
+  for (const row of rows) {
+    const name = row.component ?? "";
+    const table = tables.get(name);
+    if (table) table.push(row);
+    else tables.set(name, [row]);
+  }
+  return [...tables];
+}
+
+/** One props table: the own categories, then (compact) the shared categories and defaults by name. */
+function formatTable(rows: ComponentPropRow[], detail: PropsDetail): string[] {
   const own = rows.filter((row) => !row.isCommon);
   const shared = rows.filter((row) => row.isCommon);
-  const lines = [
-    `${slug} boolean props. Props in one category are alternatives; * marks the default.${more}`,
-    ...formatGroups(detail === "compact" ? own : rows, detail),
-  ];
+  const lines = formatGroups(detail === "compact" ? own : rows, detail);
   if (detail === "compact" && shared.length > 0) {
     const categories = [...groupByCategory(shared).keys()].join(", ");
     lines.push(`Shared layout props (get_component_props "${COMMON_SLUG}" lists them): ${categories}`);
     const defaults = shared.filter((row) => row.isDefault).map((row) => row.prop);
     if (defaults.length > 0) lines.push(`Shared defaults: ${defaults.join(" ")}`);
   }
-  return lines.join("\n");
+  return lines;
 }

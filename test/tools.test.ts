@@ -79,3 +79,29 @@ test("an unknown slug suggests the closest components before the full list", asy
   await assert.rejects(formatComponentProps({ slug: "menu-item" }), /Did you mean: menu\? Known slugs: /);
   await assert.rejects(formatComponentProps({ slug: "buton" }), /Did you mean: button\? Known slugs: /);
 });
+
+test("a page that lists its props tables has one list per component, from that component's theme node", async () => {
+  // The resource keeps the page's frontmatter, with the tables vaneui.com shows.
+  for (const slug of slugs) {
+    const frontmatter = readFileSync(new URL(`../resources/${slug}.md`, import.meta.url), "utf8").split("\n---")[0];
+    const listed = /^propsTables:\s*(.+)$/m.exec(frontmatter)?.[1];
+    const names = [...new Set(index[slug].map((row) => row.component))];
+    if (listed) assert.deepEqual(names, listed.split(",").map((entry) => entry.split("=")[0].trim()), slug);
+    else assert.deepEqual(names, [undefined], slug);
+  }
+  const defaults = (component: string) =>
+    index.menu.filter((row) => row.component === component && row.isDefault).map((row) => row.prop);
+  // The dropdown (menu.popup) is md, has a shadow and fits its content; the items are sm.
+  assert.ok(["md", "shadow", "wFit"].every((prop) => defaults("Menu").includes(prop)), defaults("Menu").join(" "));
+  assert.ok(!defaults("Menu").includes("sm"));
+  assert.ok(defaults("MenuItem").includes("sm"));
+  assert.ok(defaults("MenuLabel").includes("secondary"));
+
+  const text = await formatComponentProps({ slug: "menu" });
+  assert.match(text, /^menu boolean props, one list for each of Menu, MenuItem, MenuLabel\./);
+  const section = (name: string) => text.split(`\n\n${name}:\n`)[1].split("\n\n")[0];
+  assert.match(section("Menu"), /^Size: xs sm md\* lg xl$/m);
+  assert.match(section("MenuItem"), /^Size: xs sm\* md lg xl$/m);
+  assert.match(section("MenuLabel"), /^Appearance: primary accent secondary\* /m);
+  assert.match(await formatComponentProps({ slug: "avatar" }), /\n\nAvatarGroup:\n/);
+});
