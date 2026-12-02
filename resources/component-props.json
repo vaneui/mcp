@@ -4627,7 +4627,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     },
     {
@@ -5223,30 +5223,6 @@
       "component": "Breadcrumb"
     },
     {
-      "prop": "filled",
-      "category": "Variant",
-      "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color",
-      "isCommon": false,
-      "component": "Breadcrumb"
-    },
-    {
-      "prop": "outline",
-      "category": "Variant",
-      "isDefault": true,
-      "description": "Outline variant - transparent background with border and colored text (default)",
-      "isCommon": false,
-      "component": "Breadcrumb"
-    },
-    {
-      "prop": "ghost",
-      "category": "Variant",
-      "isDefault": false,
-      "description": "Ghost variant - transparent background, no border, appearance-colored text, tinted hover background",
-      "isCommon": false,
-      "component": "Breadcrumb"
-    },
-    {
       "prop": "margin",
       "category": "Margin",
       "isDefault": false,
@@ -5505,7 +5481,7 @@
     {
       "prop": "whitespaceNowrap",
       "category": "Whitespace",
-      "isDefault": true,
+      "isDefault": false,
       "description": "No wrap - text stays on single line",
       "isCommon": true,
       "component": "BreadcrumbItem"
@@ -22372,7 +22348,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -23417,7 +23393,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     },
     {
@@ -27258,7 +27234,7 @@
       "prop": "clampHeight",
       "category": "Clamp Height",
       "isDefault": false,
-      "description": "Clamp to a size-dependent maximum height (uses --max-height CSS variable)",
+      "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
       "isCommon": true,
       "component": "Menu"
     },
@@ -34041,7 +34017,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -35366,7 +35342,7 @@
       "prop": "clampHeight",
       "category": "Clamp Height",
       "isDefault": false,
-      "description": "Clamp to a size-dependent maximum height (uses --max-height CSS variable)",
+      "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
       "isCommon": true
     }
   ],
@@ -39800,7 +39776,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -40464,7 +40440,7 @@
     {
       "prop": "wFit",
       "category": "Width",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Set width to fit-content",
       "isCommon": true,
       "component": "SegmentedControl"
@@ -47077,7 +47053,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -48374,7 +48350,7 @@
       "prop": "autosize",
       "category": "Autosize",
       "isDefault": false,
-      "description": "Grow and shrink with the content, with no resize handle (field-sizing: content)",
+      "description": "Grow and shrink with the content, with no resize handle (field-sizing: content); `rows` sets the minimum height",
       "isCommon": false
     }
   ],
@@ -49419,7 +49395,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only)",
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -50744,7 +50720,7 @@
       "prop": "clampHeight",
       "category": "Clamp Height",
       "isDefault": false,
-      "description": "Clamp to a size-dependent maximum height (uses --max-height CSS variable)",
+      "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
       "isCommon": true
     }
   ]
