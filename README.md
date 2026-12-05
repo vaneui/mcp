@@ -257,7 +257,7 @@ Point a client at the local build with `node /absolute/path/to/vaneui-mcp/dist/s
 
 ### Re-syncing the corpus (maintainers)
 
-`.github/workflows/sync-corpus.yml` re-syncs the corpus once a day (and on manual dispatch) from vaneui/vaneui at `prod` (the released library) and vaneui/web at `main` (the deployed docs). It runs the strict sync and the tests, and when `resources/` changed it opens one pull request from the `chore/sync-corpus` branch, or updates the open one. Review that the diff is content drift only, then merge. It needs the repository setting **Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests"**. Checks do not start by themselves on a pull request that GitHub Actions opened: close and reopen it to run them (the workflow has already run the tests on that corpus).
+`.github/workflows/sync-corpus.yml` re-syncs the corpus once a day (and on manual dispatch) from vaneui/vaneui at `prod` (the released library) and vaneui/web at `main` (the deployed docs). It runs the strict sync and the tests, and when `resources/` changed it commits the new corpus to `main` as `chore: re-sync the docs corpus`, with a link to the run that tested it. It opens no pull request, so it needs no repository setting or token beyond the workflow's own. If `main` moved while the sync ran, it commits nothing and the next run syncs again. The commit publishes nothing: the corpus reaches npm with the next release.
 
 To re-sync by hand, the sync scripts expect `vaneui/` and `vaneui-web/` as **sibling folders** of this repo (resolved as `../vaneui` and `../vaneui-web`). Override with `VANEUI_PATH` / `VANEUI_WEB_PATH` env vars if they live elsewhere. Build `vaneui/` first (`npm ci && npm run build`), because the prop table is read from its `dist/`, and run `npm install` in `vaneui-web/`, because its include helper loads `@vaneui/md` from there. A missing or cyclic include stops the sync.
 
@@ -274,7 +274,7 @@ npm run build:full  # re-sync resources/ from the sibling repos, then build
    - Component reference: `vaneui-web/app/docs/data/<category>/<slug>.md` (with frontmatter).
    - Narrative guide: `vaneui-web/app/docs/data/{getting-started,customization,reference}/`.
    - Usage rule: `vaneui/.claude/rules/<slug>.md`. A new file ships only after its name is added to `CONSUMER_RULE_FILES` in `scripts/consumer-docs.ts`; a new `CLAUDE.md` section only after its title is added to `CONSUMER_CLAUDE_SECTIONS`.
-2. `npm run build:full` to regenerate `resources/` and recompile, or wait for the sync workflow's pull request.
+2. `npm run build:full` to regenerate `resources/` and recompile, or wait for the sync workflow's commit.
 3. Commit the regenerated `resources/` alongside the source edit, and restart your MCP client.
 
 Record anything a user of the server will notice in [CHANGELOG.md](./CHANGELOG.md).
