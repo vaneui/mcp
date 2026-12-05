@@ -9,6 +9,12 @@ commits.
 
 ## Unreleased
 
+### Changed
+
+- The daily corpus sync commits the re-synced docs to `main` when the tests pass on them. It
+  opened a pull request before, which needed GitHub Actions to be allowed to create and
+  approve pull requests in the repository.
+
 ## 1.3.10
 
 `2026-12-02`
