@@ -9,6 +9,11 @@ commits.
 
 ## Unreleased
 
+### Changed
+
+- The README links the server's [Glama](https://glama.ai/mcp/servers/vaneui/mcp) listing: a
+  score badge, a short section on trying the tools online, and an entry under Links.
+
 ## 1.3.11
 
 `2026-12-06`

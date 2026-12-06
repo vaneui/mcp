@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/@vaneui/mcp?color=cb3837&logo=npm)](https://www.npmjs.com/package/@vaneui/mcp)
 [![license](https://img.shields.io/npm/l/@vaneui/mcp)](./LICENSE)
 [![Model Context Protocol](https://img.shields.io/badge/MCP-server-blue)](https://modelcontextprotocol.io)
+[![vaneui/mcp MCP server](https://glama.ai/mcp/servers/vaneui/mcp/badges/score.svg)](https://glama.ai/mcp/servers/vaneui/mcp)
 
 A [Model Context Protocol](https://modelcontextprotocol.io) server that exposes the [VaneUI](https://vaneui.com) documentation to AI coding agents. Any MCP-aware client (Claude Code, Claude Desktop, Cursor, VS Code, etc.) can search the docs and read the section that answers the question, so your agent writes correct VaneUI code without you pasting rules into prompts by hand.
 
@@ -100,6 +101,10 @@ After adding the server and restarting your client:
 
 - The client should list a server named **`vaneui`** with the tools `search_docs`, `get_doc` and `get_component_props` (and the `vaneui://docs/*` resources).
 - To smoke-test the server directly, run `npx -y @vaneui/mcp` in a terminal. It starts and waits on stdio (no output is normal for an MCP stdio server; press Ctrl+C to exit).
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/vaneui/mcp). The listing shows its three tools and their quality score, and Glama's [MCP Inspector](https://glama.ai/mcp/inspector) lets you call them online before you install anything.
 
 ## Tools
 
@@ -211,6 +216,7 @@ The corpus holds what helps a project that uses VaneUI. The rule files the vaneu
 - [Use VaneUI with AI coding assistants](https://vaneui.com/docs/getting-started/ai-assistants) on vaneui.com
 - [VaneUI documentation](https://vaneui.com/docs)
 - [`@vaneui/ui` on npm](https://www.npmjs.com/package/@vaneui/ui)
+- [VaneUI MCP server on Glama](https://glama.ai/mcp/servers/vaneui/mcp)
 - [Changelog](https://github.com/vaneui/mcp/blob/main/CHANGELOG.md)
 
 ---
