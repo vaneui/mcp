@@ -169,7 +169,7 @@ test("get_component_props takes the same slug spellings and suggests on a miss",
 
   const miss = await call("get_component_props", { slug: "ModalHeader" });
   assert.equal(miss.isError, true);
-  assert.match(miss.text, /^get_component_props failed: Unknown component slug "ModalHeader"\. Did you mean: modal\? Known slugs: common, alert, /);
+  assert.match(miss.text, /^get_component_props failed: Unknown component slug "ModalHeader"\. Did you mean: modal\? Known slugs: common, accordion, alert, /);
 });
 
 test("the server rejects a call without a slug or with a limit out of range", async () => {

@@ -61,7 +61,7 @@ test("getComponentProps still returns the raw rows", async () => {
 });
 
 test("an unknown slug names the known ones, common included", async () => {
-  await assert.rejects(formatComponentProps({ slug: "nope" }), /Known slugs: common, alert, /);
+  await assert.rejects(formatComponentProps({ slug: "nope" }), /Known slugs: common, accordion, alert, /);
 });
 
 test("a component slug may be written as a component name, a file name or a docs link", async () => {
@@ -75,7 +75,7 @@ test("a component slug may be written as a component name, a file name or a docs
 });
 
 test("an unknown slug suggests the closest components before the full list", async () => {
-  await assert.rejects(formatComponentProps({ slug: "grid3" }), /Unknown component slug "grid3"\. Did you mean: grid\? Known slugs: common, alert, /);
+  await assert.rejects(formatComponentProps({ slug: "grid3" }), /Unknown component slug "grid3"\. Did you mean: grid\? Known slugs: common, accordion, alert, /);
   await assert.rejects(formatComponentProps({ slug: "menu-item" }), /Did you mean: menu\? Known slugs: /);
   await assert.rejects(formatComponentProps({ slug: "buton" }), /Did you mean: button\? Known slugs: /);
 });

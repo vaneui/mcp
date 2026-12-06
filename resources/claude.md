@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-VaneUI (`@vaneui/ui`, v1.8.5) is a React component library with 40+ customizable React components (50+ named exports including sub-components). Built with TypeScript, React 19, Tailwind CSS v4, and Rollup. Uses a boolean props API (`<Button primary lg filled>`) and CSS variable-based theming via `ThemeProvider`.
+VaneUI (`@vaneui/ui`, v1.8.6) is a React component library with 40+ customizable React components (50+ named exports including sub-components). Built with TypeScript, React 19, Tailwind CSS v4, and Rollup. Uses a boolean props API (`<Button primary lg filled>`) and CSS variable-based theming via `ThemeProvider`.
 
 ## Component Inventory
 
@@ -12,7 +12,7 @@ VaneUI (`@vaneui/ui`, v1.8.5) is a React component library with 40+ customizable
 | **Form** | Input, Textarea, Select, Checkbox, Radio (+ RadioGroup), Switch, SegmentedControl (+ SegmentedControlItem), Label, Field | `ui` (Field is `layout`) |
 | **Overlay / Floating** | Overlay, Modal (+ Header/Body/Footer), Popup, Tooltip | `layout` |
 | **Menu / Nav** | Menu (+ Item/Label), NavLink, Breadcrumb (+ BreadcrumbItem), ModalCloseButton, PopupTrigger | `ui` |
-| **Layout** | Card (+ Header/Body/Footer), Section, Container, Row, Col, Stack, Grid2–6, Divider, Img, Alert, Table (+ Thead/Tbody/Tfoot/Tr/Th/Td/Caption) | `layout` |
+| **Layout** | Card (+ Header/Body/Footer), Section, Container, Row, Col, Stack, Grid2–6, Divider, Img, Alert, Accordion (+ AccordionItem), Table (+ Thead/Tbody/Tfoot/Tr/Th/Td/Caption) | `layout` |
 | **Typography** | Text, Title, SectionTitle, PageTitle, Link, List, ListItem, Blockquote | `ui` |
 
 ## Prop System (Boolean Flags)
@@ -24,7 +24,7 @@ Props are grouped into **mutually exclusive categories** — only one value per 
 | **size** | `xs`, `sm` (default for Button, IconButton, Input, Textarea, Select, Field, Label, NavLink, MenuItem, MenuLabel, Tooltip, Badge, Table, Breadcrumb, SegmentedControl), `md` (default for others), `lg`, `xl` |
 | **appearance** | `primary`, `accent`, `secondary`, `tertiary`, `success`, `danger`, `warning`, `info` |
 | **variant** | `filled`, `outline` (default), `ghost` |
-| **shape** | `pill`, `rounded` (default), `sharp` |
+| **shape** | `pill`, `rounded` (default), `sharp`, `squircle` (`corner-shape: squircle` at 1.8x the rounded radius where supported, else `rounded`; `vane-squircle rounded-(--br-squircle)`, SQUIRCLE in `rules.css`) |
 | **display** | `flex`, `inlineFlex`, `block`, `inline`, `grid`, etc. |
 | **flexDirection** | `row`, `column`, `rowReverse`, `columnReverse` |
 | **fontWeight** | `fontThin` through `fontBlack` |
@@ -32,11 +32,13 @@ Props are grouped into **mutually exclusive categories** — only one value per 
 
 Additional toggle props: `gap`/`noGap` (`gapXs`–`gapXl` fix the step at every size), `padding`/`noPadding`, `shadow`/`noShadow` (`shadowXs`–`shadowXl` fix the size), `insetRing`/`noInsetRing`, `border`/`noBorder`, `underline`, `uppercase`, `italic`, `fontBold`, `fontSemibold`, `fontMono`, `transparent`, `responsiveSizing`, `sticky`, `flexWrap`, `itemsCenter`, `justifyBetween`, `srOnly` (typography and Label; a Label around its control hides only its text), etc.
 
-Layout extras: `divided` (Grid2–6: 1px lines instead of the gap), `strongBorder` (border in the appearance's strong color), `pointerEvents*` and `whitespace*` on layout components. NavLink takes `indicatorStart` (rail, accent mark when active or `aria-selected`) or `indicatorBottom` (tab bar). `aspectSquare`/`aspectVideo`/`aspectAuto` on Img, Card, Row, Col and Stack.
+Layout extras: `divided` (Grid2–6: 1px lines instead of the gap), `strongBorder` (border in the appearance's strong color), `pointerEvents*` and `whitespace*` on layout components. NavLink takes `indicatorStart` (rail, accent mark when active or `aria-selected`) or `indicatorBottom` (tab bar). `glide` on Row and Col draws one pill for the NavLinks that are its direct children: it slides to the link under the pointer or keyboard focus and rests on the current one (`aria-current="page"` or `aria-selected`), in each link's own tint; the links' own tints turn transparent and their rails, bars and focus rings stay. Two anchor layers in `rules.css` (`.vane-glide`), inside `@supports (anchor-name: --a)`; a popup on a link keeps the pill's anchor through `--vane-anchor-name` (`utils/anchorName.ts`). `aspectSquare`/`aspectVideo`/`aspectAuto` on Img, Card, Row, Col and Stack.
 
-Component extras: SegmentedControl takes `value`/`defaultValue`/`onChange`/`name`/`disabled`/`readOnly`/`required`/`invalid` like RadioGroup, and a segment's `className` and `style` go to its `<label>` while `ref` and the other attributes go to its radio. `startSection`/`endSection` on Input (Select takes `startSection`; Field passes both to the control it renders), Textarea `autosize` and `resizeY` (default)/`resizeX`/`resize`/`resizeNone`, Table `striped`/`hoverable`, Badge `dot`, Progress `indeterminate`.
+Component extras: Accordion/AccordionItem on native `<details>`: items share a generated `name` (so one stays open) unless `multiple`; `title`, `defaultOpen`, controlled `open` + `onOpenChange(open)`, `disabled`; the height animates through `::details-content` where supported. SegmentedControl takes `value`/`defaultValue`/`onChange`/`name`/`disabled`/`readOnly`/`required`/`invalid` like RadioGroup, and a segment's `className` and `style` go to its `<label>` while `ref` and the other attributes go to its radio. With anchor positioning the control draws the selected surface as its sliding `::before` (anchor `--vane-segment`, scoped to the control) and the selected segment turns transparent; a segment with its own appearance, size, variant or shape, or a disabled one, paints itself (rules in `@supports (anchor-name: --a)` in `rules.css`). `startSection`/`endSection` on Input (Select takes `startSection`; Field passes both to the control it renders), `autosize` on Textarea (height), Input and Select (width: content width up to the container, the wrapper fits the field; `AutosizeWidthClassMapper` drops the base width class), Textarea `resizeY` (default)/`resizeX`/`resize`/`resizeNone`, Table `striped`/`hoverable`, Badge `dot`, Progress `indeterminate`.
 
-Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-busy` and `inert`; the unlayered SKELETON rules in `rules.css` then draw it and every component inside it as a placeholder (text as line-through bars, the box components as solid shapes, containers keep their surface). The pass-down is CSS only, so children carry no attribute. An empty text component draws one default bar (12ch, `--skeleton-text-width`) and an empty Button, Badge, Chip, Code, Kbd or Mark the room of a 6ch label (`--skeleton-label-width`), so no filler text is needed. `Skeleton` is the plain box for areas with no component. On `Modal` and `Popup` the attributes go to the content instead (the Modal's body, footer and title through `ModalContext`, the Popup's scroll box), the dialog only gets `aria-busy`, so it stays focusable and closable; its initial focus runs again when `skeleton` turns off.
+Scroll effects (CSS scroll-driven animations behind `@supports`, no script; the SCROLL EFFECTS section of `rules.css`, registered properties prefixed `--vane-`): Mark `scrollHighlight` sweeps its highlight in on a `view()` timeline (full highlight without support or with reduced motion). Progress `scrollProgress` fills with the page scroll (`scroll(root block)`), needs no `value`, renders `aria-hidden` with no role or value, and is hidden without support. `scrollShadow` on Section, Container, Row, Col, Stack and Card (not Grid) fades `--scroll-shadow` (the md layout shadow) in over the first 32px of page scroll, keeping the component's own box-shadow; none without support. `scrollFade` on Col, Stack, Row, Card, ModalBody and Popup (Menu dropdowns by default, `menuPopupDefaults`) masks the scroll box's edges on a `scroll(self)` timeline (inline axis on a row, the Popup's inner `.vane-popup-scroll`), `--scroll-fade-size` long (1.5rem); the box needs a height and overflow; no fade without support.
+
+Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-busy` and `inert`; the unlayered SKELETON rules in `rules.css` then draw it and every component inside it as a placeholder (text as line-through bars, the box components as solid shapes, containers keep their surface). The pass-down is CSS only, so children carry no attribute. An empty text component draws one default bar (`random(8ch, 16ch)` per element, 12ch without `random()`; `--skeleton-text-width` sets one length) and an empty Button, Badge, Chip, Code, Kbd or Mark the room of a 6ch label (`--skeleton-label-width`), so no filler text is needed. `Skeleton` is the plain box for areas with no component. On `Modal` and `Popup` the attributes go to the content instead (the Modal's body, footer and title through `ModalContext`, the Popup's scroll box), the dialog only gets `aria-busy`, so it stays focusable and closable; its initial focus runs again when `skeleton` turns off.
 
 **Breakpoints** (layout components): `mobileStack`, `tabletStack`, `desktopStack`
 **Hide**: `mobileHide`, `tabletHide`, `desktopHide`; **Show** (only below the width): `mobileShow`, `tabletShow`, `desktopShow`
@@ -56,7 +58,7 @@ Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-bu
 | **Badge** | sm, secondary (neutral default; color via success/danger/…), outline, pill, fontSemibold |
 | **Chip** | md, secondary (not primary!), outline, rounded, fontSans |
 | **NavLink** | sm, primary, outline, rounded, noBorder, noShadow, noInsetRing, wFull, textLeft, focusVisible |
-| **Progress** | md, primary, pill, transition, overflowHidden, wFull, noMargin (`value` required unless `indeterminate`, `max` 100). Fill sub-theme `progress.fill`: filled, wFull, hFull |
+| **Progress** | md, primary, pill, transition, overflowHidden, wFull, noMargin (`value` required unless `indeterminate` or `scrollProgress`, `max` 100). Fill sub-theme `progress.fill`: filled, wFull, hFull |
 | **Link** | md, underline, fontSans, cursorPointer, inheritSize, wFit, focusVisible (link color by default; no appearance or variant default) |
 | **Input** | sm, primary, outline, rounded, wFull, insetRing, focusVisible |
 | **Textarea** | the Input defaults plus resizeY |
@@ -64,6 +66,7 @@ Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-bu
 | **Skeleton** | md, rounded, block, wFull, skeleton (aria-hidden; one line of text tall at its size) |
 | **Breadcrumb** | sm, secondary, fontSans (`breadcrumb.main`; no variant: `filled`/`outline`/`ghost` are deprecated and ignored). Parts: `breadcrumb.list` (flex, flexWrap, itemsCenter, gap), `breadcrumb.item` (focusVisible, transition; a long item wraps), `breadcrumb.separator` |
 | **SegmentedControl** | sm, primary, outline, rounded, inlineFlex, itemsStretch, padding, wFit (`segmentedControl.main`, a neutral track as tall as a Button; `wFull` fills the width). `segmentedControl.item`: sm, primary, outline, rounded, inlineFlex, itemsCenter, justifyCenter, relative, padding, gap, fontSans, fontMedium, cursorPointer, transition, whitespaceNowrap. The control's size, appearance, variant and shape reach the segments |
+| **Accordion** | md, flex, column, primary, outline, rounded, border, overflowHidden (`accordion.main`, a Card split into rows; one item open at a time unless `multiple`). Parts: `accordion.item` (the `<details>`, md), `accordion.summary` (flex, itemsCenter, justifyBetween, gap, padding, fontMedium, cursorPointer, transition, focusVisible), `accordion.content` (flex, column, gap, padding), `accordion.chevron`. The Accordion's size reaches the parts by context |
 | **Icon** | md, inlineFlex, itemsCenter, justifyCenter, outline, rounded, noPadding, noBorder, noInsetRing, noShadow, noShrink, noTransition, wFit |
 | **Checkbox** | md, primary, border, rounded, filled, focusVisible, cursorPointer |
 | **Label** | sm, flex, column, itemsStart, gap, inheritAppearance, fontMedium (use `row` for inline controls like Checkbox) |

@@ -1,4 +1,1382 @@
 {
+  "accordion": [
+    {
+      "prop": "xs",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Extra small size",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "sm",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Small size",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "md",
+      "category": "Size",
+      "isDefault": true,
+      "description": "Medium size (default)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "lg",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Large size",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "xl",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Extra large size",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "desktopHide",
+      "category": "Hide",
+      "isDefault": false,
+      "description": "Hide element on desktop devices and below (max-desktop: 80rem)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "tabletHide",
+      "category": "Hide",
+      "isDefault": false,
+      "description": "Hide element on tablet devices and below (max-tablet: 64rem)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "mobileHide",
+      "category": "Hide",
+      "isDefault": false,
+      "description": "Hide element on mobile devices and below (max-mobile: 48rem)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "desktopShow",
+      "category": "Show",
+      "isDefault": false,
+      "description": "Show element only on desktop and below, below 1280px (hidden from 80rem up)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "tabletShow",
+      "category": "Show",
+      "isDefault": false,
+      "description": "Show element only on tablet and below, below 1024px (hidden from 64rem up)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "mobileShow",
+      "category": "Show",
+      "isDefault": false,
+      "description": "Show element only on mobile, below 768px (hidden from 48rem up)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "skeleton",
+      "category": "Skeleton",
+      "isDefault": false,
+      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "itemsStart",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to start (top/left)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "itemsEnd",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to end (bottom/right)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "itemsCenter",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to center",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "itemsBaseline",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to baseline",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "itemsStretch",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Stretch items to fill container",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyStart",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Pack items toward the start of the main axis",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyEnd",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Pack items toward the end of the main axis",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyCenter",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Center items along the main axis",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyBetween",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Distribute items with space between them",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyAround",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Distribute items with space around them",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyEvenly",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Distribute items with equal space around them",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyStretch",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Stretch items to fill the main axis",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "justifyBaseline",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Align items along their baseline on main axis",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "relative",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Relative positioning",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "absolute",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Absolute positioning",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "fixed",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Fixed positioning",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "sticky",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Sticky positioning at the top edge; set --sticky-top to stick below a fixed header",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "static",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Static positioning",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "inline",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline display - flows with text",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "block",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Block display - takes full width, new line",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "inlineBlock",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline-block display - inline but with block properties",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "flex",
+      "category": "Display",
+      "isDefault": true,
+      "description": "Flex display - flexbox container",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "inlineFlex",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline-flex display - inline flexbox container",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "grid",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Grid display - CSS grid container",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "inlineGrid",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline-grid display - inline grid container",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "contents",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Contents display - element's box is removed, children display as if parent didn't exist",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "table",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Table display - behaves like table element",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "tableCell",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Table-cell display - behaves like td element",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "hidden",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Hidden display - element is not visible",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowAuto",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Auto overflow - show scrollbars if needed",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowHidden",
+      "category": "Overflow",
+      "isDefault": true,
+      "description": "Hidden overflow - clip content without scrollbars",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowClip",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Clip overflow - hard clip without scrollbars",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowVisible",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Visible overflow - content extends beyond bounds",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowScroll",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Scroll overflow - always show scrollbars",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowXAuto",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Auto overflow on X-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowYAuto",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Auto overflow on Y-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowXHidden",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Hidden overflow on X-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowYHidden",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Hidden overflow on Y-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowXClip",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Clip overflow on X-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowYClip",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Clip overflow on Y-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowXVisible",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Visible overflow on X-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowYVisible",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Visible overflow on Y-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowXScroll",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Scroll overflow on X-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "overflowYScroll",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Scroll overflow on Y-axis only",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "row",
+      "category": "Flex Direction",
+      "isDefault": false,
+      "description": "Flex direction row (horizontal)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "column",
+      "category": "Flex Direction",
+      "isDefault": true,
+      "description": "Flex direction column (vertical)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "rowReverse",
+      "category": "Flex Direction",
+      "isDefault": false,
+      "description": "Flex direction row-reverse",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "columnReverse",
+      "category": "Flex Direction",
+      "isDefault": false,
+      "description": "Flex direction column-reverse",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "margin",
+      "category": "Margin",
+      "isDefault": false,
+      "description": "Enable margin on all sides",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "marginX",
+      "category": "Margin",
+      "isDefault": false,
+      "description": "Enable only horizontal (inline) margin",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "marginY",
+      "category": "Margin",
+      "isDefault": false,
+      "description": "Enable only vertical (block) margin",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "marginT",
+      "category": "Margin",
+      "isDefault": false,
+      "description": "Enable only top margin",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "marginB",
+      "category": "Margin",
+      "isDefault": false,
+      "description": "Enable only bottom margin",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "noMargin",
+      "category": "Margin",
+      "isDefault": false,
+      "description": "Disable margin (reset to 0)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "primary",
+      "category": "Appearance",
+      "isDefault": true,
+      "description": "Primary color appearance (gray)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "accent",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Accent color appearance (rose)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "secondary",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Secondary color appearance (gray)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "tertiary",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Tertiary color appearance",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "success",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Success color appearance (green)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "danger",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Danger color appearance (red)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "warning",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Warning color appearance (amber)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "info",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Info color appearance (cyan)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "inheritAppearance",
+      "category": "Appearance",
+      "isDefault": false,
+      "description": "Inherit appearance from parent — suppresses own data-appearance/data-variant, uses parent's CSS variables",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "border",
+      "category": "Border",
+      "isDefault": true,
+      "description": "Enable border on all sides",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderT",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on top",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderB",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on bottom",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderL",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on left",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderR",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on right",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderX",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on left and right",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderY",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on top and bottom",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderStart",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on the inline-start side (left in LTR, right in RTL)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "borderEnd",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Enable border on the inline-end side (right in LTR, left in RTL)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "noBorder",
+      "category": "Border",
+      "isDefault": false,
+      "description": "Disable all borders",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "shadow",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Enable drop shadow at the component's size",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "shadowXs",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Extra-small drop shadow, whatever the component's size",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "shadowSm",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Small drop shadow, whatever the component's size",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "shadowMd",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Medium drop shadow, whatever the component's size",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "shadowLg",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Large drop shadow, whatever the component's size",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "shadowXl",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Extra-large drop shadow, whatever the component's size",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "noShadow",
+      "category": "Shadow",
+      "isDefault": false,
+      "description": "Disable drop shadow",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "insetRing",
+      "category": "Ring",
+      "isDefault": false,
+      "description": "Enable the inset ring — emits ring-inset",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "noInsetRing",
+      "category": "Ring",
+      "isDefault": false,
+      "description": "Disable the inset ring",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "pill",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Fully rounded corners (circular)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "sharp",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "No rounded corners (square)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "rounded",
+      "category": "Shape",
+      "isDefault": true,
+      "description": "Medium rounded corners (default)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "strongBorder",
+      "category": "Strong Border",
+      "isDefault": false,
+      "description": "Paint the border in the appearance's strong color instead of its soft one",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "filled",
+      "category": "Variant",
+      "isDefault": false,
+      "description": "Filled variant - solid background with contrasting text color",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "outline",
+      "category": "Variant",
+      "isDefault": true,
+      "description": "Outline variant - transparent background with border and colored text (default)",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "ghost",
+      "category": "Variant",
+      "isDefault": false,
+      "description": "Ghost variant - transparent background, no border, appearance-colored text, tinted hover background",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "wFull",
+      "category": "Width",
+      "isDefault": false,
+      "description": "Set width to 100%",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "wFit",
+      "category": "Width",
+      "isDefault": false,
+      "description": "Set width to fit-content",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "wAuto",
+      "category": "Width",
+      "isDefault": false,
+      "description": "Set width to auto",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "wScreen",
+      "category": "Width",
+      "isDefault": false,
+      "description": "Set width to 100vw (viewport width), removes max-width constraint",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "desktopWFull",
+      "category": "Responsive Width",
+      "isDefault": false,
+      "description": "Set width to 100% on desktop and below, below 1280px (max-desktop: 80rem)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "tabletWFull",
+      "category": "Responsive Width",
+      "isDefault": false,
+      "description": "Set width to 100% on tablet and below, below 1024px (max-tablet: 64rem)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "mobileWFull",
+      "category": "Responsive Width",
+      "isDefault": false,
+      "description": "Set width to 100% on mobile, below 768px (max-mobile: 48rem)",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "hFit",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to fit-content",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "hFull",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100%",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "hAuto",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to auto",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "hScreen",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "transparent",
+      "category": "Transparent",
+      "isDefault": false,
+      "description": "Disable background color - makes component background transparent",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
+      "prop": "multiple",
+      "category": "Multiple",
+      "isDefault": false,
+      "description": "Several items can be open at once; by default opening one closes the others",
+      "isCommon": false,
+      "component": "Accordion"
+    },
+    {
+      "prop": "xs",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Extra small size",
+      "isCommon": false,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "sm",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Small size",
+      "isCommon": false,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "md",
+      "category": "Size",
+      "isDefault": true,
+      "description": "Medium size (default)",
+      "isCommon": false,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "lg",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Large size",
+      "isCommon": false,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "xl",
+      "category": "Size",
+      "isDefault": false,
+      "description": "Extra large size",
+      "isCommon": false,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "desktopHide",
+      "category": "Hide",
+      "isDefault": false,
+      "description": "Hide element on desktop devices and below (max-desktop: 80rem)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "tabletHide",
+      "category": "Hide",
+      "isDefault": false,
+      "description": "Hide element on tablet devices and below (max-tablet: 64rem)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "mobileHide",
+      "category": "Hide",
+      "isDefault": false,
+      "description": "Hide element on mobile devices and below (max-mobile: 48rem)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "desktopShow",
+      "category": "Show",
+      "isDefault": false,
+      "description": "Show element only on desktop and below, below 1280px (hidden from 80rem up)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "tabletShow",
+      "category": "Show",
+      "isDefault": false,
+      "description": "Show element only on tablet and below, below 1024px (hidden from 64rem up)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "mobileShow",
+      "category": "Show",
+      "isDefault": false,
+      "description": "Show element only on mobile, below 768px (hidden from 48rem up)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "skeleton",
+      "category": "Skeleton",
+      "isDefault": false,
+      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "isCommon": false,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "itemsStart",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to start (top/left)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "itemsEnd",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to end (bottom/right)",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "itemsCenter",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to center",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "itemsBaseline",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Align items to baseline",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "itemsStretch",
+      "category": "Items",
+      "isDefault": false,
+      "description": "Stretch items to fill container",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyStart",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Pack items toward the start of the main axis",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyEnd",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Pack items toward the end of the main axis",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyCenter",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Center items along the main axis",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyBetween",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Distribute items with space between them",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyAround",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Distribute items with space around them",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyEvenly",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Distribute items with equal space around them",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyStretch",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Stretch items to fill the main axis",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "justifyBaseline",
+      "category": "Justify",
+      "isDefault": false,
+      "description": "Align items along their baseline on main axis",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "relative",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Relative positioning",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "absolute",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Absolute positioning",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "fixed",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Fixed positioning",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "sticky",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Sticky positioning at the top edge; set --sticky-top to stick below a fixed header",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "static",
+      "category": "Position",
+      "isDefault": false,
+      "description": "Static positioning",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "inline",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline display - flows with text",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "block",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Block display - takes full width, new line",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "inlineBlock",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline-block display - inline but with block properties",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "flex",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Flex display - flexbox container",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "inlineFlex",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline-flex display - inline flexbox container",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "grid",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Grid display - CSS grid container",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "inlineGrid",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Inline-grid display - inline grid container",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "contents",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Contents display - element's box is removed, children display as if parent didn't exist",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "table",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Table display - behaves like table element",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "tableCell",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Table-cell display - behaves like td element",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "hidden",
+      "category": "Display",
+      "isDefault": false,
+      "description": "Hidden display - element is not visible",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowAuto",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Auto overflow - show scrollbars if needed",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowHidden",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Hidden overflow - clip content without scrollbars",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowClip",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Clip overflow - hard clip without scrollbars",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowVisible",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Visible overflow - content extends beyond bounds",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowScroll",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Scroll overflow - always show scrollbars",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowXAuto",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Auto overflow on X-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowYAuto",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Auto overflow on Y-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowXHidden",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Hidden overflow on X-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowYHidden",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Hidden overflow on Y-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowXClip",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Clip overflow on X-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowYClip",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Clip overflow on Y-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowXVisible",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Visible overflow on X-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowYVisible",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Visible overflow on Y-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowXScroll",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Scroll overflow on X-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "overflowYScroll",
+      "category": "Overflow",
+      "isDefault": false,
+      "description": "Scroll overflow on Y-axis only",
+      "isCommon": true,
+      "component": "AccordionItem"
+    },
+    {
+      "prop": "disabled",
+      "category": "Disabled",
+      "isDefault": false,
+      "description": "Disable the component — reduces opacity, changes cursor to not-allowed, and prevents interaction",
+      "isCommon": false,
+      "component": "AccordionItem"
+    }
+  ],
   "alert": [
     {
       "prop": "textLeft",
@@ -824,6 +2202,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -1679,6 +3064,14 @@
       "category": "Shape",
       "isDefault": false,
       "description": "Medium rounded corners (default)",
+      "isCommon": false,
+      "component": "Avatar"
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "Avatar"
     },
@@ -3079,6 +4472,13 @@
       "category": "Shape",
       "isDefault": false,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -6334,6 +7734,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "fontThin",
       "category": "Font Weight",
       "isDefault": false,
@@ -7631,6 +9038,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "strongBorder",
       "category": "Strong Border",
       "isDefault": false,
@@ -7943,6 +9357,20 @@
       "category": "Aspect",
       "isDefault": false,
       "description": "The content's own ratio (aspect-ratio: auto)",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollShadow",
+      "category": "Scroll Shadow",
+      "isDefault": false,
+      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": false,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
       "isCommon": false
     },
     {
@@ -8624,6 +10052,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -9571,6 +11006,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -10819,6 +12261,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -12126,6 +13575,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "strongBorder",
       "category": "Strong Border",
       "isDefault": false,
@@ -12382,6 +13838,27 @@
       "category": "Aspect",
       "isDefault": false,
       "description": "The content's own ratio (aspect-ratio: auto)",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollShadow",
+      "category": "Scroll Shadow",
+      "isDefault": false,
+      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": false,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "isCommon": false
+    },
+    {
+      "prop": "glide",
+      "category": "Glide",
+      "isDefault": false,
+      "description": "One pill slides to the NavLink under the pointer or keyboard focus and rests on the current one",
       "isCommon": false
     },
     {
@@ -13150,6 +14627,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
@@ -13441,6 +14925,13 @@
       "category": "Text Align",
       "isDefault": false,
       "description": "Align text to the reading-direction end (right in LTR, left in RTL)",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollShadow",
+      "category": "Scroll Shadow",
+      "isDefault": false,
+      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
       "isCommon": false
     }
   ],
@@ -14862,6 +16353,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
@@ -15830,6 +17328,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
@@ -16396,6 +17901,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -17413,6 +18925,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -18545,6 +20064,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
@@ -19464,6 +20990,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "fontThin",
       "category": "Font Weight",
       "isDefault": false,
@@ -19972,6 +21505,13 @@
       "category": "Read Only",
       "isDefault": false,
       "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "isCommon": false
+    },
+    {
+      "prop": "autosize",
+      "category": "Autosize",
+      "isDefault": false,
+      "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
       "isCommon": false
     }
   ],
@@ -20723,6 +22263,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -25228,6 +26775,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "fontThin",
       "category": "Font Weight",
       "isDefault": false,
@@ -25722,6 +27276,13 @@
       "category": "Inherit Size",
       "isDefault": false,
       "description": "Keep own font-size; do not inherit from parent",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollHighlight",
+      "category": "Scroll Highlight",
+      "isDefault": false,
+      "description": "The highlight sweeps in from the inline start as the mark scrolls into view; without scroll-driven animations, or with reduced motion, it shows in full",
       "isCommon": false
     }
   ],
@@ -26935,6 +28496,14 @@
       "component": "Menu"
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false,
+      "component": "Menu"
+    },
+    {
       "prop": "padding",
       "category": "Padding",
       "isDefault": false,
@@ -27236,6 +28805,14 @@
       "isDefault": false,
       "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
       "isCommon": true,
+      "component": "Menu"
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": true,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "isCommon": false,
       "component": "Menu"
     },
     {
@@ -28091,6 +29668,14 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false,
+      "component": "MenuItem"
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "MenuItem"
     },
@@ -29515,6 +31100,14 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false,
+      "component": "MenuLabel"
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "MenuLabel"
     },
@@ -31061,6 +32654,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "padding",
       "category": "Padding",
       "isDefault": false,
@@ -31949,6 +33549,13 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -35080,6 +36687,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "padding",
       "category": "Padding",
       "isDefault": true,
@@ -35344,6 +36958,13 @@
       "isDefault": false,
       "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
       "isCommon": true
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": false,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "isCommon": false
     }
   ],
   "progress": [
@@ -35464,6 +37085,13 @@
       "category": "Shape",
       "isDefault": false,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -35744,6 +37372,13 @@
       "category": "Margin",
       "isDefault": true,
       "description": "Disable margin (reset to 0)",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollProgress",
+      "category": "Scroll Progress",
+      "isDefault": false,
+      "description": "The fill follows the page's scroll position, empty at the top and full at the bottom; decorative (hidden from assistive tech), and hidden in browsers without scroll-driven animations",
       "isCommon": false
     }
   ],
@@ -36411,6 +38046,13 @@
       "category": "Shape",
       "isDefault": false,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -37438,6 +39080,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "strongBorder",
       "category": "Strong Border",
       "isDefault": false,
@@ -37676,6 +39325,20 @@
       "isCommon": false
     },
     {
+      "prop": "scrollShadow",
+      "category": "Scroll Shadow",
+      "isDefault": false,
+      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": false,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "isCommon": false
+    },
+    {
       "prop": "focusVisible",
       "category": "Focus Visible",
       "isDefault": false,
@@ -37688,6 +39351,13 @@
       "isDefault": false,
       "description": "Disable focus-visible outline",
       "isCommon": true
+    },
+    {
+      "prop": "glide",
+      "category": "Glide",
+      "isDefault": false,
+      "description": "One pill slides to the NavLink under the pointer or keyboard focus and rests on the current one",
+      "isCommon": false
     }
   ],
   "section": [
@@ -38427,6 +40097,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "strongBorder",
       "category": "Strong Border",
       "isDefault": false,
@@ -38733,6 +40410,13 @@
       "isDefault": false,
       "description": "Preserve whitespace incl. trailing spaces, wrap text (white-space: break-spaces)",
       "isCommon": true
+    },
+    {
+      "prop": "scrollShadow",
+      "category": "Scroll Shadow",
+      "isDefault": false,
+      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "isCommon": false
     }
   ],
   "section-title": [
@@ -40350,6 +42034,14 @@
       "component": "SegmentedControl"
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false,
+      "component": "SegmentedControl"
+    },
+    {
       "prop": "padding",
       "category": "Padding",
       "isDefault": true,
@@ -41050,6 +42742,14 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false,
+      "component": "SegmentedControlItem"
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "SegmentedControlItem"
     },
@@ -42205,6 +43905,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "fontThin",
       "category": "Font Weight",
       "isDefault": false,
@@ -42714,6 +44421,13 @@
       "isDefault": false,
       "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
       "isCommon": false
+    },
+    {
+      "prop": "autosize",
+      "category": "Autosize",
+      "isDefault": false,
+      "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
+      "isCommon": false
     }
   ],
   "skeleton": [
@@ -43194,6 +44908,14 @@
       "category": "Shape",
       "isDefault": true,
       "description": "Medium rounded corners (default)",
+      "isCommon": false,
+      "component": "Skeleton"
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "Skeleton"
     },
@@ -44475,6 +46197,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "strongBorder",
       "category": "Strong Border",
       "isDefault": false,
@@ -44710,6 +46439,20 @@
       "category": "Aspect",
       "isDefault": false,
       "description": "The content's own ratio (aspect-ratio: auto)",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollShadow",
+      "category": "Scroll Shadow",
+      "isDefault": false,
+      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "isCommon": false
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": false,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
       "isCommon": false
     },
     {
@@ -45391,6 +47134,13 @@
       "category": "Shape",
       "isDefault": false,
       "description": "Medium rounded corners (default)",
+      "isCommon": false
+    },
+    {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
     {
@@ -47808,6 +49558,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "fontThin",
       "category": "Font Weight",
       "isDefault": false,
@@ -48319,6 +50076,13 @@
       "isCommon": false
     },
     {
+      "prop": "autosize",
+      "category": "Autosize",
+      "isDefault": false,
+      "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
+      "isCommon": false
+    },
+    {
       "prop": "resizeY",
       "category": "Resize",
       "isDefault": true,
@@ -48344,13 +50108,6 @@
       "category": "Resize",
       "isDefault": false,
       "description": "No resize handle",
-      "isCommon": false
-    },
-    {
-      "prop": "autosize",
-      "category": "Autosize",
-      "isDefault": false,
-      "description": "Grow and shrink with the content, with no resize handle (field-sizing: content); `rows` sets the minimum height",
       "isCommon": false
     }
   ],
@@ -50458,6 +52215,13 @@
       "isCommon": false
     },
     {
+      "prop": "squircle",
+      "category": "Shape",
+      "isDefault": false,
+      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "isCommon": false
+    },
+    {
       "prop": "padding",
       "category": "Padding",
       "isDefault": false,
@@ -50722,6 +52486,13 @@
       "isDefault": false,
       "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
       "isCommon": true
+    },
+    {
+      "prop": "scrollFade",
+      "category": "Scroll Fade",
+      "isDefault": false,
+      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "isCommon": false
     }
   ]
 }
