@@ -9,8 +9,18 @@ commits.
 
 ## Unreleased
 
+## 1.3.11
+
+`2026-12-06`
+
 ### Changed
 
+- Docs corpus re-synced for `@vaneui/ui` 1.8.6. A new `accordion` page and props list cover
+  `Accordion` and `AccordionItem`. The component pages add the `squircle` shape, seed colours
+  (`--seed-accent` and the other appearances), the scroll effects (`scrollHighlight` on Mark,
+  `scrollProgress` on Progress, `scrollShadow` and `scrollFade` on layout boxes), `glide` on
+  Row and Col, the sliding SegmentedControl surface, `autosize` on Input and Select, the
+  `:user-invalid` look of fields, and Modal, Overlay and Popup in the browser's top layer.
 - The daily corpus sync commits the re-synced docs to `main` when the tests pass on them. It
   opened a pull request before, which needed GitHub Actions to be allowed to create and
   approve pull requests in the repository.
