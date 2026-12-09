@@ -9,8 +9,17 @@ commits.
 
 ## Unreleased
 
+## 1.3.12
+
+`2026-12-09`
+
 ### Changed
 
+- Docs corpus re-synced for `@vaneui/ui` 1.9.0. The component pages and props lists add cell
+  alignment on `Table` and its parts (`alignTop`, `alignMiddle`, `alignBottom`, `alignBaseline`),
+  `tabularNums` / `proportionalNums`, `minW0`, and `divided` on `Row`, `Col` and `Stack`; the
+  Text page covers the `truncate` fix, and the NavLink page the straight indicator bar on rounded
+  links. The prop-to-class map lists `min-w-0`, `align-*` and `tabular-nums`.
 - The README links the server's [Glama](https://glama.ai/mcp/servers/vaneui/mcp) listing: a
   score badge, a short section on trying the tools online, and an entry under Links.
 
