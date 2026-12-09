@@ -4984,6 +4984,20 @@
       "isDefault": false,
       "description": "Status dot before the text, in the text color; with no children only the dot shows",
       "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
     }
   ],
   "blockquote": [
@@ -5230,6 +5244,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
       "isCommon": false
     },
     {
@@ -9371,6 +9399,27 @@
       "category": "Scroll Fade",
       "isDefault": false,
       "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "isCommon": false
+    },
+    {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
       "isCommon": false
     },
     {
@@ -13862,6 +13911,34 @@
       "isCommon": false
     },
     {
+      "prop": "divided",
+      "category": "Divided",
+      "isDefault": false,
+      "description": "Draw 1px divider-colored lines between the children instead of the gap (a Grid also draws them around its cells)",
+      "isCommon": false
+    },
+    {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
+    },
+    {
       "prop": "focusVisible",
       "category": "Focus Visible",
       "isDefault": false,
@@ -14800,6 +14877,27 @@
       "isDefault": false,
       "description": "Preserve whitespace incl. trailing spaces, wrap text (white-space: break-spaces)",
       "isCommon": true
+    },
+    {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
     },
     {
       "prop": "desktopStack",
@@ -17503,10 +17601,31 @@
       "isCommon": true
     },
     {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
+    },
+    {
       "prop": "divided",
       "category": "Divided",
       "isDefault": false,
-      "description": "Draw 1px divider-colored lines between and around cells (replaces the gap)",
+      "description": "Draw 1px divider-colored lines between the children instead of the gap (a Grid also draws them around its cells)",
       "isCommon": false
     }
   ],
@@ -24146,6 +24265,20 @@
       "isCommon": false
     },
     {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
+    },
+    {
       "prop": "xs",
       "category": "Size",
       "isDefault": false,
@@ -25209,6 +25342,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
       "isCommon": false
     },
     {
@@ -34830,6 +34977,20 @@
       "isCommon": false
     },
     {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
+    },
+    {
       "prop": "xs",
       "category": "Size",
       "isDefault": false,
@@ -39339,6 +39500,27 @@
       "isCommon": false
     },
     {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
+    },
+    {
       "prop": "focusVisible",
       "category": "Focus Visible",
       "isDefault": false,
@@ -39357,6 +39539,13 @@
       "category": "Glide",
       "isDefault": false,
       "description": "One pill slides to the NavLink under the pointer or keyboard focus and rests on the current one",
+      "isCommon": false
+    },
+    {
+      "prop": "divided",
+      "category": "Divided",
+      "isDefault": false,
+      "description": "Draw 1px divider-colored lines between the children instead of the gap (a Grid also draws them around its cells)",
       "isCommon": false
     }
   ],
@@ -40417,6 +40606,27 @@
       "isDefault": false,
       "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
       "isCommon": false
+    },
+    {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
     }
   ],
   "section-title": [
@@ -40663,6 +40873,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
       "isCommon": false
     },
     {
@@ -46456,6 +46680,27 @@
       "isCommon": false
     },
     {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
+    },
+    {
       "prop": "focusVisible",
       "category": "Focus Visible",
       "isDefault": false,
@@ -46468,6 +46713,13 @@
       "isDefault": false,
       "description": "Disable focus-visible outline",
       "isCommon": true
+    },
+    {
+      "prop": "divided",
+      "category": "Divided",
+      "isDefault": false,
+      "description": "Draw 1px divider-colored lines between the children instead of the gap (a Grid also draws them around its cells)",
+      "isCommon": false
     }
   ],
   "switch": [
@@ -47760,6 +48012,48 @@
       "isDefault": false,
       "description": "The body row under the pointer takes a hover background",
       "isCommon": false
+    },
+    {
+      "prop": "alignTop",
+      "category": "Vertical Align",
+      "isDefault": false,
+      "description": "Align cell content to the top of the row (the default)",
+      "isCommon": false
+    },
+    {
+      "prop": "alignMiddle",
+      "category": "Vertical Align",
+      "isDefault": false,
+      "description": "Center cell content vertically in the row",
+      "isCommon": false
+    },
+    {
+      "prop": "alignBottom",
+      "category": "Vertical Align",
+      "isDefault": false,
+      "description": "Align cell content to the bottom of the row",
+      "isCommon": false
+    },
+    {
+      "prop": "alignBaseline",
+      "category": "Vertical Align",
+      "isDefault": false,
+      "description": "Align the first text line of the cells in a row on one baseline",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
+      "isCommon": false
     }
   ],
   "text": [
@@ -48006,6 +48300,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
       "isCommon": false
     },
     {
@@ -50355,6 +50663,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "tabularNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Give every digit the same width, so numbers in a column or a live counter line up and do not shift",
+      "isCommon": false
+    },
+    {
+      "prop": "proportionalNums",
+      "category": "Font Variant Numeric",
+      "isDefault": false,
+      "description": "Use the font's own digit widths (undoes tabularNums set on an ancestor)",
       "isCommon": false
     },
     {
