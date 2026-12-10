@@ -9,6 +9,18 @@ commits.
 
 ## Unreleased
 
+## 1.3.13
+
+`2026-12-10`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.10.0, the new default look. The component pages
+  and props lists show `squircle` as the default shape, `fontMedium` on Button and Badge, checked
+  toggles in the accent colour, a neutral Alert strip, app-screen heading sizes at `md`, label
+  and help text at the size of the control text, Tooltip text 2px under its Button's, the
+  `prefers-contrast: more` colours and the 24px targets of Checkbox, Radio and Switch.
+
 ## 1.3.12
 
 `2026-12-09`
