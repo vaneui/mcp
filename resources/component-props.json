@@ -771,7 +771,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "Accordion"
@@ -779,7 +779,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "Accordion"
@@ -1990,7 +1990,7 @@
     {
       "prop": "primary",
       "category": "Appearance",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Primary color appearance (gray)",
       "isCommon": false
     },
@@ -2039,7 +2039,7 @@
     {
       "prop": "info",
       "category": "Appearance",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Info color appearance (cyan)",
       "isCommon": false
     },
@@ -2200,14 +2200,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -2950,7 +2950,7 @@
     {
       "prop": "border",
       "category": "Border",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Enable border on all sides",
       "isCommon": true,
       "component": "Avatar"
@@ -3022,7 +3022,7 @@
     {
       "prop": "noBorder",
       "category": "Border",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Disable all borders",
       "isCommon": true,
       "component": "Avatar"
@@ -4512,14 +4512,14 @@
     {
       "prop": "fontMedium",
       "category": "Font Weight",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Medium font weight (500) — emits font-medium",
       "isCommon": false
     },
     {
       "prop": "fontSemibold",
       "category": "Font Weight",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Semibold font weight (600) — emits font-semibold",
       "isCommon": false
     },
@@ -7757,14 +7757,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -7799,14 +7799,14 @@
     {
       "prop": "fontMedium",
       "category": "Font Weight",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Medium font weight (500) — emits font-medium",
       "isCommon": false
     },
     {
       "prop": "fontSemibold",
       "category": "Font Weight",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Semibold font weight (600) — emits font-semibold",
       "isCommon": false
     },
@@ -9061,14 +9061,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -9875,14 +9875,14 @@
     {
       "prop": "primary",
       "category": "Appearance",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Primary color appearance (gray)",
       "isCommon": false
     },
     {
       "prop": "accent",
       "category": "Appearance",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Accent color appearance (rose)",
       "isCommon": false
     },
@@ -10099,14 +10099,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -11053,14 +11053,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -12308,14 +12308,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -18018,14 +18018,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -19042,14 +19042,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -20178,14 +20178,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -21104,14 +21104,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -22219,7 +22219,7 @@
     {
       "prop": "border",
       "category": "Border",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Enable border on all sides",
       "isCommon": true
     },
@@ -22282,7 +22282,7 @@
     {
       "prop": "noBorder",
       "category": "Border",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Disable all borders",
       "isCommon": true
     },
@@ -22380,14 +22380,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -22422,14 +22422,14 @@
     {
       "prop": "fontMedium",
       "category": "Font Weight",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Medium font weight (500) — emits font-medium",
       "isCommon": false
     },
     {
       "prop": "fontSemibold",
       "category": "Font Weight",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Semibold font weight (600) — emits font-semibold",
       "isCommon": false
     },
@@ -22527,7 +22527,7 @@
     {
       "prop": "fontSans",
       "category": "Font Family",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Sans-serif font family (default) — emits font-sans",
       "isCommon": false
     },
@@ -22541,7 +22541,7 @@
     {
       "prop": "fontMono",
       "category": "Font Family",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Monospace font family — emits font-mono",
       "isCommon": false
     },
@@ -28637,7 +28637,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "Menu"
@@ -28645,7 +28645,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "Menu"
@@ -29813,7 +29813,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "MenuItem"
@@ -29821,7 +29821,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "MenuItem"
@@ -31245,7 +31245,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "MenuLabel"
@@ -31253,7 +31253,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "MenuLabel"
@@ -32796,14 +32796,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -33694,14 +33694,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -36843,14 +36843,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -37981,14 +37981,14 @@
     {
       "prop": "primary",
       "category": "Appearance",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Primary color appearance (gray)",
       "isCommon": false
     },
     {
       "prop": "accent",
       "category": "Appearance",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Accent color appearance (rose)",
       "isCommon": false
     },
@@ -42252,7 +42252,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "SegmentedControl"
@@ -42260,7 +42260,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "SegmentedControl"
@@ -42964,7 +42964,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "SegmentedControlItem"
@@ -42972,7 +42972,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "SegmentedControlItem"
@@ -44124,14 +44124,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -45130,7 +45130,7 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false,
       "component": "Skeleton"
@@ -45138,7 +45138,7 @@
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false,
       "component": "Skeleton"
@@ -47160,14 +47160,14 @@
     {
       "prop": "primary",
       "category": "Appearance",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Primary color appearance (gray)",
       "isCommon": false
     },
     {
       "prop": "accent",
       "category": "Appearance",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Accent color appearance (rose)",
       "isCommon": false
     },
@@ -47631,7 +47631,7 @@
     {
       "prop": "primary",
       "category": "Appearance",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Primary color appearance (gray)",
       "isCommon": false
     },
@@ -47645,7 +47645,7 @@
     {
       "prop": "secondary",
       "category": "Appearance",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Secondary color appearance (gray)",
       "isCommon": false
     },
@@ -49861,14 +49861,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
@@ -52532,14 +52532,14 @@
     {
       "prop": "rounded",
       "category": "Shape",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Medium rounded corners (default)",
       "isCommon": false
     },
     {
       "prop": "squircle",
       "category": "Shape",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
       "isCommon": false
     },
