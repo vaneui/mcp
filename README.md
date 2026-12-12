@@ -218,6 +218,7 @@ The corpus holds what helps a project that uses VaneUI. The rule files the vaneu
 - [`@vaneui/ui` on npm](https://www.npmjs.com/package/@vaneui/ui)
 - [VaneUI MCP server on Glama](https://glama.ai/mcp/servers/vaneui/mcp)
 - [Changelog](https://github.com/vaneui/mcp/blob/main/CHANGELOG.md)
+- Contact: [hello@vaneui.com](mailto:hello@vaneui.com)
 
 ---
 
