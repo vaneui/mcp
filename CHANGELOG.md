@@ -9,8 +9,16 @@ commits.
 
 ## Unreleased
 
+## 1.3.14
+
+`2026-12-14`
+
 ### Changed
 
+- Docs corpus re-synced for `@vaneui/ui` 1.11.0. The Input and Select pages and the usage guide
+  say that `flex1`, `flexAuto` and `flexNone` go to the wrapper box of an Input with a section and
+  of a Select, so those fields grow in a `Row` like a plain Input. The code samples of 17 more
+  pages drop props that repeat a default and use props in place of utility classes.
 - The package's `author` field names VaneUI with the contact address
   [hello@vaneui.com](mailto:hello@vaneui.com) and https://vaneui.com, so npm and package tools show
   where to write, and the README lists it under Links. Before, the `author` field was `VaneUI` alone.
