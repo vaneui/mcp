@@ -9,6 +9,18 @@ commits.
 
 ## Unreleased
 
+## 1.3.15
+
+`2026-12-14`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.12.0. The Grid page, the props lists, the usage guide,
+  the responsive sections guide and the Tailwind-to-props reference cover `noCollapse` (a grid keeps
+  its column count at every width) and `autoFit` (columns fitted to the grid's own width, at least
+  `--grid-min` wide), and say that `Grid4` drops to 2 columns below 1024px. Before, it kept the columns on a
+  phone with a `max-mobile:grid-cols-*` class and listed 3 tablet columns for `Grid4`.
+
 ## 1.3.14
 
 `2026-12-14`
