@@ -17627,6 +17627,20 @@
       "isDefault": false,
       "description": "Draw 1px divider-colored lines between the children instead of the gap (a Grid also draws them around its cells)",
       "isCommon": false
+    },
+    {
+      "prop": "noCollapse",
+      "category": "Grid Columns",
+      "isDefault": false,
+      "description": "Keep the column count at every width: no drop to fewer columns below 1024px and 768px",
+      "isCommon": false
+    },
+    {
+      "prop": "autoFit",
+      "category": "Grid Columns",
+      "isDefault": false,
+      "description": "Fit the columns to the grid's own width: as many as are at least --grid-min wide (12rem), at most the grid's count",
+      "isCommon": false
     }
   ],
   "icon": [
