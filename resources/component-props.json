@@ -905,6 +905,14 @@
       "component": "Accordion"
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true,
+      "component": "Accordion"
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -2377,6 +2385,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -4944,6 +4959,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -5244,6 +5266,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "textBalance",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Even out the line lengths of a heading or a short paragraph (text-wrap: balance)",
+      "isCommon": false
+    },
+    {
+      "prop": "textPretty",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Avoid a lone word on the last line of a paragraph (text-wrap: pretty)",
       "isCommon": false
     },
     {
@@ -5653,6 +5689,34 @@
       "isCommon": true
     },
     {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
+    },
+    {
       "prop": "primary",
       "category": "Appearance",
       "isDefault": false,
@@ -6014,6 +6078,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -8231,6 +8302,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -9248,6 +9326,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "cursorPointer",
       "category": "Cursor",
       "isDefault": false,
@@ -9406,6 +9491,13 @@
       "category": "Min W",
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
       "isCommon": false
     },
     {
@@ -10279,6 +10371,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -10304,6 +10403,13 @@
       "category": "Read Only",
       "isDefault": false,
       "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "isCommon": false
+    },
+    {
+      "prop": "srOnly",
+      "category": "Sr Only",
+      "isDefault": false,
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -11524,6 +11630,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -12782,6 +12895,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -12814,6 +12934,55 @@
       "category": "Inherit Size",
       "isDefault": false,
       "description": "Keep own font-size; do not inherit from parent",
+      "isCommon": false
+    },
+    {
+      "prop": "truncate",
+      "category": "Truncate",
+      "isDefault": false,
+      "description": "Single line truncation with ellipsis",
+      "isCommon": false
+    },
+    {
+      "prop": "lineClamp2",
+      "category": "Truncate",
+      "isDefault": false,
+      "description": "Truncate at 2 lines with ellipsis",
+      "isCommon": false
+    },
+    {
+      "prop": "lineClamp3",
+      "category": "Truncate",
+      "isDefault": false,
+      "description": "Truncate at 3 lines with ellipsis",
+      "isCommon": false
+    },
+    {
+      "prop": "lineClamp4",
+      "category": "Truncate",
+      "isDefault": false,
+      "description": "Truncate at 4 lines with ellipsis",
+      "isCommon": false
+    },
+    {
+      "prop": "lineClamp5",
+      "category": "Truncate",
+      "isDefault": false,
+      "description": "Truncate at 5 lines with ellipsis",
+      "isCommon": false
+    },
+    {
+      "prop": "noTruncate",
+      "category": "Truncate",
+      "isDefault": false,
+      "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "minW0",
+      "category": "Min W",
+      "isDefault": false,
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
       "isCommon": false
     }
   ],
@@ -13757,6 +13926,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -13923,6 +14099,62 @@
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
       "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "isCommon": false
+    },
+    {
+      "prop": "cursorPointer",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Pointer cursor - indicates clickable element",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorDefault",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Default cursor - standard arrow",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorNotAllowed",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Not-allowed cursor - indicates disabled state",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorNone",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "No cursor - hides the cursor",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorText",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Text cursor - indicates selectable text",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorMove",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Move cursor - indicates draggable element",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorWait",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Wait cursor - indicates loading/processing",
+      "isCommon": true
     },
     {
       "prop": "tabularNums",
@@ -14809,6 +15041,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -14883,6 +15122,13 @@
       "category": "Min W",
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
       "isCommon": false
     },
     {
@@ -15630,6 +15876,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -15642,6 +15895,34 @@
       "isDefault": false,
       "description": "Enable responsive sizing - uses breakpoint-specific classes for font size, padding, and gap",
       "isCommon": true
+    },
+    {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
     }
   ],
   "field": [
@@ -16574,6 +16855,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -17531,6 +17819,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -17605,6 +17900,13 @@
       "category": "Min W",
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
       "isCommon": false
     },
     {
@@ -18279,6 +18581,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -19530,6 +19839,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -20355,6 +20671,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -21606,6 +21929,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -21646,6 +21976,48 @@
       "isDefault": false,
       "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
       "isCommon": false
+    },
+    {
+      "prop": "alignSelfAuto",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Use the parent's align-items value (align-self: auto)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfStart",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to the start of the cross axis (align-self: flex-start)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfEnd",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to the end of the cross axis (align-self: flex-end)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfCenter",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Center this item on the cross axis (align-self: center)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfStretch",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Stretch this item to fill the cross axis (align-self: stretch)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfBaseline",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to its baseline (align-self: baseline)",
+      "isCommon": true
     }
   ],
   "kbd": [
@@ -22868,6 +23240,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -24011,6 +24390,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "responsiveSizing",
       "category": "Responsive Sizing",
       "isDefault": false,
@@ -24276,6 +24662,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "textBalance",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Even out the line lengths of a heading or a short paragraph (text-wrap: balance)",
+      "isCommon": false
+    },
+    {
+      "prop": "textPretty",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Avoid a lone word on the last line of a paragraph (text-wrap: pretty)",
       "isCommon": false
     },
     {
@@ -24685,6 +25085,34 @@
       "isCommon": true
     },
     {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
+    },
+    {
       "prop": "primary",
       "category": "Appearance",
       "isDefault": false,
@@ -25046,6 +25474,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -26126,6 +26561,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -27402,6 +27844,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -28825,6 +29274,14 @@
       "component": "Menu"
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true,
+      "component": "Menu"
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -30369,6 +30826,14 @@
       "component": "MenuItem"
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true,
+      "component": "MenuItem"
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -31801,6 +32266,14 @@
       "component": "MenuLabel"
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true,
+      "component": "MenuLabel"
+    },
+    {
       "prop": "responsiveSizing",
       "category": "Responsive Sizing",
       "isDefault": false,
@@ -32945,6 +33418,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -34182,6 +34662,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -34730,6 +35217,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -34988,6 +35482,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "textBalance",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Even out the line lengths of a heading or a short paragraph (text-wrap: balance)",
+      "isCommon": false
+    },
+    {
+      "prop": "textPretty",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Avoid a lone word on the last line of a paragraph (text-wrap: pretty)",
       "isCommon": false
     },
     {
@@ -35397,6 +35905,34 @@
       "isCommon": true
     },
     {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
+    },
+    {
       "prop": "primary",
       "category": "Appearance",
       "isDefault": false,
@@ -35758,6 +36294,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -37006,6 +37549,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -38399,6 +38949,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -38424,6 +38981,13 @@
       "category": "Read Only",
       "isDefault": false,
       "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "isCommon": false
+    },
+    {
+      "prop": "srOnly",
+      "category": "Sr Only",
+      "isDefault": false,
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -39367,6 +39931,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -39519,6 +40090,62 @@
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
       "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "isCommon": false
+    },
+    {
+      "prop": "cursorPointer",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Pointer cursor - indicates clickable element",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorDefault",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Default cursor - standard arrow",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorNotAllowed",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Not-allowed cursor - indicates disabled state",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorNone",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "No cursor - hides the cursor",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorText",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Text cursor - indicates selectable text",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorMove",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Move cursor - indicates draggable element",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorWait",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Wait cursor - indicates loading/processing",
+      "isCommon": true
     },
     {
       "prop": "tabularNums",
@@ -40503,6 +41130,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "textLeft",
       "category": "Text Align",
       "isDefault": false,
@@ -40626,6 +41260,13 @@
       "category": "Min W",
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
       "isCommon": false
     },
     {
@@ -40887,6 +41528,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "textBalance",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Even out the line lengths of a heading or a short paragraph (text-wrap: balance)",
+      "isCommon": false
+    },
+    {
+      "prop": "textPretty",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Avoid a lone word on the last line of a paragraph (text-wrap: pretty)",
       "isCommon": false
     },
     {
@@ -41296,6 +41951,34 @@
       "isCommon": true
     },
     {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
+    },
+    {
       "prop": "primary",
       "category": "Appearance",
       "isDefault": false,
@@ -41657,6 +42340,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -44626,6 +45316,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -44666,6 +45363,48 @@
       "isDefault": false,
       "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
       "isCommon": false
+    },
+    {
+      "prop": "alignSelfAuto",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Use the parent's align-items value (align-self: auto)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfStart",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to the start of the cross axis (align-self: flex-start)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfEnd",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to the end of the cross axis (align-self: flex-end)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfCenter",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Center this item on the cross axis (align-self: center)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfStretch",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Stretch this item to fill the cross axis (align-self: stretch)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfBaseline",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to its baseline (align-self: baseline)",
+      "isCommon": true
     }
   ],
   "skeleton": [
@@ -45242,6 +45981,14 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true,
+      "component": "Skeleton"
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true,
       "component": "Skeleton"
     },
@@ -46547,6 +47294,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -46699,6 +47453,62 @@
       "isDefault": false,
       "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
       "isCommon": false
+    },
+    {
+      "prop": "minHDvh",
+      "category": "Min H",
+      "isDefault": false,
+      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "isCommon": false
+    },
+    {
+      "prop": "cursorPointer",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Pointer cursor - indicates clickable element",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorDefault",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Default cursor - standard arrow",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorNotAllowed",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Not-allowed cursor - indicates disabled state",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorNone",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "No cursor - hides the cursor",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorText",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Text cursor - indicates selectable text",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorMove",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Move cursor - indicates draggable element",
+      "isCommon": true
+    },
+    {
+      "prop": "cursorWait",
+      "category": "Cursor",
+      "isDefault": false,
+      "description": "Wait cursor - indicates loading/processing",
+      "isCommon": true
     },
     {
       "prop": "tabularNums",
@@ -47578,6 +48388,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -47603,6 +48420,13 @@
       "category": "Read Only",
       "isDefault": false,
       "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "isCommon": false
+    },
+    {
+      "prop": "srOnly",
+      "category": "Sr Only",
+      "isDefault": false,
+      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
     }
   ],
@@ -48317,6 +49141,20 @@
       "isCommon": false
     },
     {
+      "prop": "textBalance",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Even out the line lengths of a heading or a short paragraph (text-wrap: balance)",
+      "isCommon": false
+    },
+    {
+      "prop": "textPretty",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Avoid a lone word on the last line of a paragraph (text-wrap: pretty)",
+      "isCommon": false
+    },
+    {
       "prop": "tabularNums",
       "category": "Font Variant Numeric",
       "isDefault": false,
@@ -48723,6 +49561,34 @@
       "isCommon": true
     },
     {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
+    },
+    {
       "prop": "primary",
       "category": "Appearance",
       "isDefault": false,
@@ -49084,6 +49950,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -50363,6 +51236,13 @@
       "isCommon": true
     },
     {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "isCommon": true
+    },
+    {
       "prop": "transparent",
       "category": "Transparent",
       "isDefault": false,
@@ -50403,6 +51283,48 @@
       "isDefault": false,
       "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
       "isCommon": false
+    },
+    {
+      "prop": "alignSelfAuto",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Use the parent's align-items value (align-self: auto)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfStart",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to the start of the cross axis (align-self: flex-start)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfEnd",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to the end of the cross axis (align-self: flex-end)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfCenter",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Center this item on the cross axis (align-self: center)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfStretch",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Stretch this item to fill the cross axis (align-self: stretch)",
+      "isCommon": true
+    },
+    {
+      "prop": "alignSelfBaseline",
+      "category": "Align Self",
+      "isDefault": false,
+      "description": "Align this item to its baseline (align-self: baseline)",
+      "isCommon": true
     },
     {
       "prop": "resizeY",
@@ -50677,6 +51599,20 @@
       "category": "Truncate",
       "isDefault": false,
       "description": "Remove truncation",
+      "isCommon": false
+    },
+    {
+      "prop": "textBalance",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Even out the line lengths of a heading or a short paragraph (text-wrap: balance)",
+      "isCommon": false
+    },
+    {
+      "prop": "textPretty",
+      "category": "Text Wrap",
+      "isDefault": false,
+      "description": "Avoid a lone word on the last line of a paragraph (text-wrap: pretty)",
       "isCommon": false
     },
     {
@@ -51086,6 +52022,34 @@
       "isCommon": true
     },
     {
+      "prop": "flex1",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Take up remaining space (= `flex-1`, i.e. `flex: 1 1 0%`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexAuto",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Grow but respect intrinsic size (= `flex-auto`, i.e. `flex: 1 1 auto`)",
+      "isCommon": false
+    },
+    {
+      "prop": "flexNone",
+      "category": "Flex",
+      "isDefault": false,
+      "description": "Don't grow and don't shrink (= `flex-none`, i.e. `flex: none`)",
+      "isCommon": false
+    },
+    {
+      "prop": "noShrink",
+      "category": "Shrink",
+      "isDefault": false,
+      "description": "Prevent the flex item from shrinking below its content size (= `shrink-0`)",
+      "isCommon": false
+    },
+    {
       "prop": "primary",
       "category": "Appearance",
       "isDefault": false,
@@ -51447,6 +52411,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
@@ -52695,6 +53666,13 @@
       "category": "Height",
       "isDefault": false,
       "description": "Set height to 100vh (viewport height), removes max-height constraint",
+      "isCommon": true
+    },
+    {
+      "prop": "hDvh",
+      "category": "Height",
+      "isDefault": false,
+      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
       "isCommon": true
     },
     {
