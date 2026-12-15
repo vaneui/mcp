@@ -9,6 +9,20 @@ commits.
 
 ## Unreleased
 
+## 1.3.16
+
+`2026-12-15`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.12.1. The props lists, the usage guide, the
+  Tailwind-to-props reference and the Text, Divider, Section, Code, Radio, Input and Select pages
+  cover `minHDvh` and `hDvh` (a box at least, or exactly, as tall as the visible viewport),
+  `textBalance` and `textPretty`, `flex1` and `noShrink` on the typography components and
+  `Divider`, `truncate` and `minW0` on `Code`, `alignSelf*` on `Input`, `Select` and `Textarea`,
+  the cursor props on `Row`, `Col` and `Stack`, and `srOnly` on `Checkbox`, `Radio` and `Switch`.
+  Before, it listed `min-h-dvh`, `text-balance`, `flex-1` and the other classes for these.
+
 ## 1.3.15
 
 `2026-12-14`
