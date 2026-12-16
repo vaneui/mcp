@@ -12750,7 +12750,7 @@
     {
       "prop": "whitespaceNowrap",
       "category": "Whitespace",
-      "isDefault": true,
+      "isDefault": false,
       "description": "No wrap - text stays on single line",
       "isCommon": true
     },

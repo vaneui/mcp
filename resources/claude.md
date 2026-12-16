@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-VaneUI (`@vaneui/ui`, v1.12.1) is a React component library with 40+ customizable React components (50+ named exports including sub-components). Built with TypeScript, React 19, Tailwind CSS v4, and Rollup. Uses a boolean props API (`<Button primary lg filled>`) and CSS variable-based theming via `ThemeProvider`.
+VaneUI (`@vaneui/ui`, v1.13.1) is a React component library with 40+ customizable React components (50+ named exports including sub-components). Built with TypeScript, React 19, Tailwind CSS v4, and Rollup. Uses a boolean props API (`<Button primary lg filled>`) and CSS variable-based theming via `ThemeProvider`.
 
 ## Component Inventory
 
@@ -65,7 +65,7 @@ Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-bu
 | **Avatar** | md, secondary, outline, pill, noBorder, inlineFlex, itemsCenter, justifyCenter, overflowHidden, relative, noShrink, noInsetRing, fontMedium. AvatarGroup: md, flex, row, itemsCenter |
 | **Skeleton** | md, squircle, block, wFull, skeleton (aria-hidden; one line of text tall at its size) |
 | **Breadcrumb** | sm, secondary, fontSans (`breadcrumb.main`; no variant: `filled`/`outline`/`ghost` are deprecated and ignored). Parts: `breadcrumb.list` (flex, flexWrap, itemsCenter, gap), `breadcrumb.item` (focusVisible, transition; a long item wraps), `breadcrumb.separator` |
-| **SegmentedControl** | sm, primary, outline, squircle, inlineFlex, itemsStretch, padding, wFit (`segmentedControl.main`, a neutral track as tall as a Button; `wFull` fills the width). `segmentedControl.item`: sm, primary, outline, squircle, inlineFlex, itemsCenter, justifyCenter, relative, padding, gap, fontSans, fontMedium, cursorPointer, transition, whitespaceNowrap. The control's size, appearance, variant and shape reach the segments |
+| **SegmentedControl** | sm, primary, outline, squircle, inlineFlex, itemsStretch, padding, wFit (`segmentedControl.main`, a neutral track as tall as a Button; `wFull` fills the width). `segmentedControl.item`: sm, primary, outline, squircle, inlineFlex, itemsCenter, justifyCenter, relative, padding, gap, fontSans, fontMedium, cursorPointer, transition, whitespaceNowrap. The control's size, appearance, variant and shape reach the segments. It never runs past its container: the segments shrink and a label without room ends in an ellipsis |
 | **Accordion** | md, flex, column, primary, outline, squircle, border, overflowHidden (`accordion.main`, a Card split into rows; one item open at a time unless `multiple`). Parts: `accordion.item` (the `<details>`, md), `accordion.summary` (flex, itemsCenter, justifyBetween, gap, padding, fontMedium, cursorPointer, transition, focusVisible), `accordion.content` (flex, column, gap, padding), `accordion.chevron`. The Accordion's size reaches the parts by context |
 | **Icon** | md, inlineFlex, itemsCenter, justifyCenter, outline, squircle, noPadding, noBorder, noInsetRing, noShadow, noShrink, noTransition, wFit |
 | **Checkbox** | md, accent (checked controls take the accent; Radio and Switch too), border, squircle, filled, focusVisible, cursorPointer |

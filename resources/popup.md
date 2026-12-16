@@ -111,7 +111,7 @@ return (
 );
 ```
 
-When the requested placement would overflow the viewport, Popup falls back through `flip-block → flip-inline → shift → clamp` and exposes the resolved placement via the `data-placement` attribute.
+When the requested placement would overflow the viewport, a popup aligned to an edge of its anchor (`placeBottomStart` and the others) tries the other side, the other edge, then both, so in a corner of the screen it opens above its anchor on the other side; a centered one (`placeTop`, `placeBottom`) flips to the other side and then shifts along it. The resolved placement is in the `data-placement` attribute. The edge-aligned order needs `@vaneui/ui` 1.13.0 or later.
 
 ## Popups taller than the room
 
@@ -140,19 +140,19 @@ const sharpRef = useRef<HTMLButtonElement>(null);
 const filledRef = useRef<HTMLButtonElement>(null);
 
 return (
-  <Row flexWrap>
-    <Button ref={xsRef}>xs</Button>
-    <Popup xs defaultOpen anchorRef={xsRef}><Text xs>Extra small frame</Text></Popup>
-
+  <Col gapXl itemsStart paddingY>
     <Button ref={xlRef}>xl</Button>
-    <Popup xl defaultOpen anchorRef={xlRef}><Text>Extra large frame</Text></Popup>
+    <Popup xl defaultOpen placeRight anchorRef={xlRef}><Text>Extra large frame</Text></Popup>
+
+    <Button ref={xsRef}>xs</Button>
+    <Popup xs defaultOpen placeRight anchorRef={xsRef}><Text xs>Extra small frame</Text></Popup>
 
     <Button ref={sharpRef}>sharp</Button>
-    <Popup sharp defaultOpen anchorRef={sharpRef}><Text>Sharp corners</Text></Popup>
+    <Popup sharp defaultOpen placeRight anchorRef={sharpRef}><Text>Sharp corners</Text></Popup>
 
     <Button ref={filledRef}>filled info</Button>
-    <Popup filled info defaultOpen anchorRef={filledRef}><Text>Filled info surface</Text></Popup>
-  </Row>
+    <Popup filled info defaultOpen placeRight anchorRef={filledRef}><Text>Filled info surface</Text></Popup>
+  </Col>
 );
 ```
 

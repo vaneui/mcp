@@ -13,9 +13,9 @@ Stack holds a group of items and keeps them clear of its own edges: unlike [Col]
 
 ```tsx demo
 <Stack>
-  <div className="p-4 bg-gray-100 rounded">Item 1</div>
-  <div className="p-4 bg-gray-100 rounded">Item 2</div>
-  <div className="p-4 bg-gray-100 rounded">Item 3</div>
+  <Card sm>Item 1</Card>
+  <Card sm>Item 2</Card>
+  <Card sm>Item 3</Card>
 </Stack>
 ```
 
@@ -33,15 +33,15 @@ Use `Stack` when the column owns its own breathing room. Use `Col` when an outer
   <Col flex1>
     <Text fontSemibold>Stack (padded by default)</Text>
     <Stack className="border-2 border-dashed border-gray-300">
-      <div className="p-3 bg-gray-100 rounded">Item 1</div>
-      <div className="p-3 bg-gray-100 rounded">Item 2</div>
+      <Card xs>Item 1</Card>
+      <Card xs>Item 2</Card>
     </Stack>
   </Col>
   <Col flex1>
     <Text fontSemibold>Col (no padding)</Text>
     <Col className="border-2 border-dashed border-gray-300">
-      <div className="p-3 bg-gray-100 rounded">Item 1</div>
-      <div className="p-3 bg-gray-100 rounded">Item 2</div>
+      <Card xs>Item 1</Card>
+      <Card xs>Item 2</Card>
     </Col>
   </Col>
 </Row>
@@ -56,15 +56,15 @@ Use `row` for horizontal layout. Default is `column` (vertical).
   <Col flex1>
     <Text fontSemibold>column (default)</Text>
     <Stack className="border-2 border-dashed border-gray-300">
-      <div className="p-3 bg-gray-100 rounded">Item 1</div>
-      <div className="p-3 bg-gray-100 rounded">Item 2</div>
+      <Card xs>Item 1</Card>
+      <Card xs>Item 2</Card>
     </Stack>
   </Col>
   <Col flex1>
     <Text fontSemibold>row</Text>
     <Stack row className="border-2 border-dashed border-gray-300">
-      <div className="p-3 bg-gray-100 rounded">Item 1</div>
-      <div className="p-3 bg-gray-100 rounded">Item 2</div>
+      <Card xs>Item 1</Card>
+      <Card xs>Item 2</Card>
     </Stack>
   </Col>
 </Row>
@@ -75,31 +75,31 @@ Use `row` for horizontal layout. Default is `column` (vertical).
 Use size props (`xs`, `sm`, `md`, `lg`, `xl`) to scale gap and padding together, or `noGap` to remove the gap.
 
 ```tsx demo
-<Row itemsStart>
-  <Stack xs flex1 className="border-2 border-dashed border-gray-300">
+<Row sm itemsStart flexWrap>
+  <Stack xs className="border-2 border-dashed border-gray-300">
     <Text fontSemibold>xs</Text>
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
   </Stack>
-  <Stack sm flex1 className="border-2 border-dashed border-gray-300">
+  <Stack sm className="border-2 border-dashed border-gray-300">
     <Text fontSemibold>sm</Text>
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
   </Stack>
-  <Stack flex1 className="border-2 border-dashed border-gray-300">
+  <Stack className="border-2 border-dashed border-gray-300">
     <Text fontSemibold>md (default)</Text>
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
   </Stack>
-  <Stack lg flex1 className="border-2 border-dashed border-gray-300">
+  <Stack lg className="border-2 border-dashed border-gray-300">
     <Text fontSemibold>lg</Text>
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
   </Stack>
-  <Stack xl flex1 className="border-2 border-dashed border-gray-300">
+  <Stack xl className="border-2 border-dashed border-gray-300">
     <Text fontSemibold>xl</Text>
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
   </Stack>
 </Row>
 ```
@@ -109,28 +109,28 @@ Use size props (`xs`, `sm`, `md`, `lg`, `xl`) to scale gap and padding together,
 `padding` is on by default. The padding value scales with the size prop. Use `noPadding` to remove it entirely.
 
 ```tsx demo
-<Row itemsStart>
-  <Stack xs filled secondary flex1>
+<Row itemsStart flexWrap>
+  <Stack xs filled secondary flex1 className="min-w-36">
     <Text fontSemibold>xs padding</Text>
     <Card xs>Item</Card>
   </Stack>
-  <Stack sm filled secondary flex1>
+  <Stack sm filled secondary flex1 className="min-w-36">
     <Text fontSemibold>sm padding</Text>
     <Card xs>Item</Card>
   </Stack>
-  <Stack filled secondary flex1>
+  <Stack filled secondary flex1 className="min-w-36">
     <Text fontSemibold>md padding (default)</Text>
     <Card xs>Item</Card>
   </Stack>
-  <Stack lg filled secondary flex1>
+  <Stack lg filled secondary flex1 className="min-w-36">
     <Text fontSemibold>lg padding</Text>
     <Card xs>Item</Card>
   </Stack>
-  <Stack xl filled secondary flex1>
+  <Stack xl filled secondary flex1 className="min-w-36">
     <Text fontSemibold>xl padding</Text>
     <Card xs>Item</Card>
   </Stack>
-  <Stack noPadding filled secondary flex1>
+  <Stack noPadding filled secondary flex1 className="min-w-36">
     <Text fontSemibold>noPadding</Text>
     <Card xs>Item</Card>
   </Stack>
@@ -142,90 +142,90 @@ Use size props (`xs`, `sm`, `md`, `lg`, `xl`) to scale gap and padding together,
 Stack has no `items` default, so children stretch to fill the width. Override with `itemsStart`, `itemsCenter`, `itemsEnd`, `itemsBaseline`, or `itemsStretch`.
 
 ```tsx demo
-<Row itemsStart>
-  <Stack flex1 className="border-2 border-dashed border-gray-300">
+<Row itemsStart flexWrap>
+  <Stack flex1 className="min-w-32 border-2 border-dashed border-gray-300">
     <Text fontSemibold>default (stretch)</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack itemsStart flex1 className="border-2 border-dashed border-gray-300">
+  <Stack itemsStart flex1 className="min-w-32 border-2 border-dashed border-gray-300">
     <Text fontSemibold>itemsStart</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack itemsCenter flex1 className="border-2 border-dashed border-gray-300">
+  <Stack itemsCenter flex1 className="min-w-32 border-2 border-dashed border-gray-300">
     <Text fontSemibold>itemsCenter</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack itemsEnd flex1 className="border-2 border-dashed border-gray-300">
+  <Stack itemsEnd flex1 className="min-w-32 border-2 border-dashed border-gray-300">
     <Text fontSemibold>itemsEnd</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
 </Row>
 ```
 
 ## Justify (main axis)
 
-Control vertical distribution with `justifyStart`, `justifyEnd`, `justifyCenter`, `justifyBetween`, `justifyAround`, or `justifyEvenly`. The Stack needs a fixed height for these to have any effect.
+Control vertical distribution with `justifyStart`, `justifyEnd`, `justifyCenter`, `justifyBetween`, `justifyAround`, or `justifyEvenly`. The Stack needs a fixed height for these to have any effect, and `flexNoWrap`: a Stack wraps by default, so a child that does not fit the height moves into a second column.
 
 ```tsx demo
-<Row itemsStart>
-  <Stack justifyStart flex1 className="h-48 border-2 border-dashed border-gray-300">
+<Row itemsStart flexWrap>
+  <Stack justifyStart flexNoWrap flex1 className="min-w-44 h-56 border-2 border-dashed border-gray-300">
     <Text fontSemibold>justifyStart</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack justifyCenter flex1 className="h-48 border-2 border-dashed border-gray-300">
+  <Stack justifyCenter flexNoWrap flex1 className="min-w-44 h-56 border-2 border-dashed border-gray-300">
     <Text fontSemibold>justifyCenter</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack justifyEnd flex1 className="h-48 border-2 border-dashed border-gray-300">
+  <Stack justifyEnd flexNoWrap flex1 className="min-w-44 h-56 border-2 border-dashed border-gray-300">
     <Text fontSemibold>justifyEnd</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack justifyBetween flex1 className="h-48 border-2 border-dashed border-gray-300">
+  <Stack justifyBetween flexNoWrap flex1 className="min-w-44 h-56 border-2 border-dashed border-gray-300">
     <Text fontSemibold>justifyBetween</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack justifyAround flex1 className="h-48 border-2 border-dashed border-gray-300">
+  <Stack justifyAround flexNoWrap flex1 className="min-w-44 h-56 border-2 border-dashed border-gray-300">
     <Text fontSemibold>justifyAround</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
-  <Stack justifyEvenly flex1 className="h-48 border-2 border-dashed border-gray-300">
+  <Stack justifyEvenly flexNoWrap flex1 className="min-w-44 h-56 border-2 border-dashed border-gray-300">
     <Text fontSemibold>justifyEvenly</Text>
-    <div className="p-2 bg-gray-100 rounded">A</div>
-    <div className="p-2 bg-gray-100 rounded">B</div>
+    <Card xs>A</Card>
+    <Card xs>B</Card>
   </Stack>
 </Row>
 ```
 
 ## Wrap behavior
 
-`flexWrap` is on by default. In a horizontal Stack, items wrap to the next line when they would overflow the container. Use `flexNoWrap` to force everything onto a single line.
+`flexWrap` is on by default. In a horizontal Stack, items wrap to the next line when they would overflow the container. Use `flexNoWrap` to force everything onto a single line: the items shrink as far as their content allows, and `overflowXAuto` scrolls the rest.
 
 ```tsx demo
 <Col>
   <Text fontSemibold>flexWrap (default): items wrap when they overflow</Text>
-  <Stack row className="max-w-md border-2 border-dashed border-gray-300">
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
-    <div className="p-3 bg-gray-100 rounded">Item 3</div>
-    <div className="p-3 bg-gray-100 rounded">Item 4</div>
-    <div className="p-3 bg-gray-100 rounded">Item 5</div>
+  <Stack row className="max-w-xs border-2 border-dashed border-gray-300">
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
+    <Card xs>Item 3</Card>
+    <Card xs>Item 4</Card>
+    <Card xs>Item 5</Card>
   </Stack>
-  <Text fontSemibold>flexNoWrap: items shrink to fit</Text>
-  <Stack row flexNoWrap className="max-w-md border-2 border-dashed border-gray-300">
-    <div className="p-3 bg-gray-100 rounded">Item 1</div>
-    <div className="p-3 bg-gray-100 rounded">Item 2</div>
-    <div className="p-3 bg-gray-100 rounded">Item 3</div>
-    <div className="p-3 bg-gray-100 rounded">Item 4</div>
-    <div className="p-3 bg-gray-100 rounded">Item 5</div>
+  <Text fontSemibold>flexNoWrap: items shrink to fit one line</Text>
+  <Stack row flexNoWrap overflowXAuto className="max-w-xs border-2 border-dashed border-gray-300">
+    <Card xs>Item 1</Card>
+    <Card xs>Item 2</Card>
+    <Card xs>Item 3</Card>
+    <Card xs>Item 4</Card>
+    <Card xs>Item 5</Card>
   </Stack>
 </Col>
 ```
@@ -235,12 +235,12 @@ Control vertical distribution with `justifyStart`, `justifyEnd`, `justifyCenter`
 Use `filled` or `outline` with appearance props for styled containers. Stack defaults to `sharp`: pair with `rounded` or `pill` for curved corners.
 
 ```tsx demo
-<Row itemsStart>
-  <Stack filled primary rounded flex1>
+<Row itemsStart flexWrap>
+  <Stack filled primary rounded flex1 className="min-w-40">
     <Card sm>Filled Primary</Card>
     <Card sm>Item 2</Card>
   </Stack>
-  <Stack border success rounded flex1>
+  <Stack border success rounded flex1 className="min-w-40">
     <Card sm success>Outline Success</Card>
     <Card sm success>Item 2</Card>
   </Stack>
@@ -252,16 +252,16 @@ Use `filled` or `outline` with appearance props for styled containers. Stack def
 Use `textLeft`, `textCenter`, `textRight`, or `textJustify` to control text alignment within the stack.
 
 ```tsx demo
-<Row itemsStart>
-  <Stack textLeft flex1 className="border-2 border-dashed border-gray-300">
+<Row itemsStart flexWrap>
+  <Stack textLeft flex1 className="min-w-40 border-2 border-dashed border-gray-300">
     <Text fontSemibold>Left Aligned</Text>
     <Text>Content aligned to the left.</Text>
   </Stack>
-  <Stack textCenter flex1 className="border-2 border-dashed border-gray-300">
+  <Stack textCenter flex1 className="min-w-40 border-2 border-dashed border-gray-300">
     <Text fontSemibold>Center Aligned</Text>
     <Text>Content centered within the stack.</Text>
   </Stack>
-  <Stack textRight flex1 className="border-2 border-dashed border-gray-300">
+  <Stack textRight flex1 className="min-w-40 border-2 border-dashed border-gray-300">
     <Text fontSemibold>Right Aligned</Text>
     <Text>Content aligned to the right.</Text>
   </Stack>
@@ -274,14 +274,14 @@ Use `mobileStack` or `tabletStack` on a horizontal Stack to switch back to a col
 
 ```tsx demo
 <Stack row tabletStack>
-  <Col flex1 className="p-4 bg-primary-100 rounded">
+  <Card flex1>
     <Text fontSemibold>Column 1</Text>
     <Text>Horizontal on desktop, stacked on tablet and below.</Text>
-  </Col>
-  <Col flex1 className="p-4 bg-primary-100 rounded">
+  </Card>
+  <Card flex1>
     <Text fontSemibold>Column 2</Text>
     <Text>Resize to see the responsive behavior.</Text>
-  </Col>
+  </Card>
 </Stack>
 ```
 
@@ -342,15 +342,15 @@ import { Stack, PageTitle, Text, Button } from '@vaneui/ui';
 
 ```tsx demo
 <Stack divided noPadding flexNoWrap>
-  <Row paddingY justifyBetween>
+  <Row paddingY justifyBetween flexWrap>
     <Text>Invoices</Text>
     <Badge success>Paid</Badge>
   </Row>
-  <Row paddingY justifyBetween>
+  <Row paddingY justifyBetween flexWrap>
     <Text>Payment method</Text>
     <Text secondary>Visa ending 4242</Text>
   </Row>
-  <Row paddingY justifyBetween>
+  <Row paddingY justifyBetween flexWrap>
     <Text>Billing email</Text>
     <Text secondary>billing@northwind.example</Text>
   </Row>
@@ -362,7 +362,7 @@ import { Stack, PageTitle, Text, Button } from '@vaneui/ui';
 `scrollShadow` fades a drop shadow in over the first 32px of page scroll, which suits a sticky Stack with a surface such as `primary`. `scrollFade` masks the edges of a scrolling Stack where more content is scrolled away. The Stack needs a height, `overflowYAuto` and `flexNoWrap`, because a Stack wraps by default. Both use CSS scroll-driven animations (Chrome 115, Safari 26, Firefox 159); a browser without them renders the Stack as without the props. Both need `@vaneui/ui` 1.8.6 or later.
 
 ```tsx demo
-<Stack scrollFade overflowYAuto flexNoWrap noPadding className="h-40 w-56">
+<Stack scrollFade overflowYAuto flexNoWrap noPadding className="h-40 w-56 max-w-full">
   <Text>Item 1</Text>
   <Text>Item 2</Text>
   <Text>Item 3</Text>

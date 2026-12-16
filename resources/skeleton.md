@@ -81,7 +81,7 @@ For a bar closer to the loaded length, pass placeholder text of about that lengt
 
 ## Bars for text that has not loaded yet
 
-A text with nothing in it yet draws one bar 8 to 16 characters long (`random(8ch, 16ch)`) and one line tall, at the text's own size. Each element gets its own length, so a column of placeholders reads as lines of text, and a bar keeps its length while the page lives. Browsers without `random()` (before Chrome 156, Firefox 161 and Safari 26.2) draw 12 characters. Before `@vaneui/ui` 1.8.6 every bar was 12 characters. An empty Button, Badge, Chip, Code, Kbd or Mark takes the room of a 6-character label, at its usual height. This covers a Text, Title, Link, ListItem, Blockquote, table cell, NavLink, MenuItem or BreadcrumbItem whose data is still `undefined`:
+A text with nothing in it yet draws one bar 8 to 16 characters long (`random(8ch, 16ch)`) and one line tall, at the text's own size. A bar is never wider than its container, so in a narrow Card it stops at the Card's padding (from `@vaneui/ui` 1.13.0; before, a long bar could stick out of a `w-80` Card on a 320px screen). Each element gets its own length, so a column of placeholders reads as lines of text, and a bar keeps its length while the page lives. Browsers without `random()` (before Chrome 156, Firefox 161 and Safari 26.2) draw 12 characters. Before `@vaneui/ui` 1.8.6 every bar was 12 characters. An empty Button, Badge, Chip, Code, Kbd or Mark takes the room of a 6-character label, at its usual height. This covers a Text, Title, Link, ListItem, Blockquote, table cell, NavLink, MenuItem or BreadcrumbItem whose data is still `undefined`:
 
 ```tsx demo
 <Card skeleton className="w-80 max-w-full">
@@ -138,7 +138,7 @@ The prop works the same on any container, so a table or a sidebar keeps its rows
 
 ```tsx demo
 <Row tabletStack itemsStart>
-  <Col skeleton noGap className="w-56">
+  <Col skeleton noGap className="w-56 max-w-full">
     <NavLink href="#home" active>Dashboard</NavLink>
     <NavLink href="#projects">Projects</NavLink>
     <NavLink href="#settings">Settings</NavLink>
@@ -159,8 +159,8 @@ The prop works the same on any container, so a table or a sidebar keeps its rows
 
 ```tsx demo
 <Row itemsStart flexWrap>
-  <Skeleton aspectVideo className="w-64"/>
-  <Col className="w-64">
+  <Skeleton aspectVideo className="w-64 max-w-full"/>
+  <Col className="w-64 max-w-full">
     <Skeleton xs/>
     <Skeleton/>
     <Skeleton xl/>
@@ -205,7 +205,7 @@ The fill is a light shade of the secondary text color, mixed into the page surfa
 
 ```tsx demo
 <ThemeProvider themeDefaults={{ skeleton: { pill: true, sm: true } }}>
-  <Col className="w-64">
+  <Col className="w-64 max-w-full">
     <Skeleton/>
     <Skeleton className="w-1/2"/>
   </Col>
