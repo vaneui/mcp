@@ -9,6 +9,22 @@ commits.
 
 ## Unreleased
 
+## 1.3.17
+
+`2026-12-16`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.13.1. The Code page and the usage guide say that Code
+  wraps with the sentence around it (a token longer than the line breaks anywhere, and a token in
+  a table cell keeps its whole width), with `whitespaceNowrap` to keep it on one line. The
+  SegmentedControl page says the control never runs past its container: the segments shrink and a
+  label without room ends in an ellipsis. The Menu page covers `aria-current="page"` on a
+  `MenuItem` and a menu that keeps the width of its longest item. The CSS variables page lists
+  `--color-border-toggle`, `--color-bg-toggle` and `--color-bg-toggle-knob`, and the field pages
+  give the placeholder contrast on a filled field. Before, the corpus said that Code does not wrap
+  and listed `--color-border-form` as the edge of Checkbox, Radio and Switch.
+
 ## 1.3.16
 
 `2026-12-15`

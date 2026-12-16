@@ -8,12 +8,12 @@
     "url": "https://github.com/vaneui/mcp",
     "source": "github"
   },
-  "version": "1.3.16",
+  "version": "1.3.17",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@vaneui/mcp",
-      "version": "1.3.16",
+      "version": "1.3.17",
       "transport": {
         "type": "stdio"
       }
