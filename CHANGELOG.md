@@ -9,6 +9,21 @@ commits.
 
 ## Unreleased
 
+## 1.3.18
+
+`2026-12-17`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.13.2. The usage guide and the Menu, Popup and Tooltip
+  pages say which ARIA the trigger of a `Menu` or `PopupTrigger` gets for the element it renders: a
+  button or link gets `aria-haspopup`, `aria-expanded` and `aria-controls`; a text field, textarea
+  or select only `aria-controls`, with the popup named after the field's label, and
+  `role="combobox"` adds `aria-expanded`; a `Badge`, `Avatar` or `Card` only `aria-controls` and a
+  development warning, so it belongs inside an `IconButton` or `Button`. They also say that a
+  `Tooltip` around a whole `Menu` or `PopupTrigger` moves onto its trigger. Before, the corpus said
+  every Menu trigger gets `aria-haspopup` and `aria-expanded`.
+
 ## 1.3.17
 
 `2026-12-16`
