@@ -9,6 +9,26 @@ commits.
 
 ## Unreleased
 
+## 1.3.19
+
+`2026-12-19`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.14.0. The typography, `Label`,
+  `List` and `Blockquote` pages and the variant inheritance guide say that on a filled Card,
+  Section or Alert whatever paints no surface of its own takes the fill's text color, and ghost
+  components take its hover and pressed colors too. `Text`, the titles, `NavLink`, `MenuItem` and
+  the table cells default to `textStart`, and the props data marks it as the default. The Modal,
+  Popup, Tooltip and dark mode pages say that an overlay takes the direction, `lang`, theme, seed
+  colors, corner scales and fonts of the place it opens from. The Menu, Popup and Tooltip pages
+  cover Tab through an open popup. The Switch page and the `readOnly` description say a read-only
+  field paints the muted gray of a disabled one. The Select page says the styled list needs
+  `appearance: base-select` and `overflow-clip-margin`, the Accordion page that the height
+  animation needs `::details-content` and `interpolate-size`, and the Label and Field pages give
+  the order in which a parent's size and a provider default settle a control's size. Before, the
+  corpus described `@vaneui/ui` 1.13.2.
+
 ## 1.3.18
 
 `2026-12-17`
