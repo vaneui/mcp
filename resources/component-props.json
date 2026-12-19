@@ -10402,7 +10402,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
       "isCommon": false
     },
     {
@@ -21967,7 +21967,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
       "isCommon": false
     },
     {
@@ -30484,7 +30484,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false,
       "component": "MenuItem"
@@ -30516,7 +30516,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false,
       "component": "MenuItem"
@@ -31924,7 +31924,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false,
       "component": "MenuLabel"
@@ -31956,7 +31956,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false,
       "component": "MenuLabel"
@@ -34363,7 +34363,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false
     },
@@ -34391,7 +34391,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false
     },
@@ -35403,7 +35403,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false
     },
@@ -35431,7 +35431,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false
     },
@@ -38980,7 +38980,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
       "isCommon": false
     },
     {
@@ -41449,7 +41449,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false
     },
@@ -41477,7 +41477,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false
     },
@@ -45354,7 +45354,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
       "isCommon": false
     },
     {
@@ -48419,7 +48419,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
       "isCommon": false
     },
     {
@@ -49059,7 +49059,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false
     },
@@ -49087,7 +49087,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false
     },
@@ -51274,7 +51274,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only — mutes it (lighter than disabled) and sets a default cursor; the value stays selectable and submittable",
+      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
       "isCommon": false
     },
     {
@@ -51520,7 +51520,7 @@
     {
       "prop": "textLeft",
       "category": "Text Align",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Align text to left (physical side, does not flip under RTL)",
       "isCommon": false
     },
@@ -51548,7 +51548,7 @@
     {
       "prop": "textStart",
       "category": "Text Align",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Align text to the reading-direction start (left in LTR, right in RTL)",
       "isCommon": false
     },
