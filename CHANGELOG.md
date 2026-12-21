@@ -9,6 +9,29 @@ commits.
 
 ## Unreleased
 
+## 1.3.20
+
+`2026-12-21`
+
+### Added
+
+- Nine Foundations pages from vaneui.com in the docs corpus: `principles`, `color`,
+  `typography`, `spacing-and-layout`, `shape`, `elevation`, `motion`, `accessibility` and
+  `writing-ui-text`. They give the rules behind the defaults with the numbers that back them
+  (contrast ratios, the type and spacing scales, radii, shadows, durations) and the UI text rules.
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.15.0. The component pages gain sections on choosing
+  between related components, what to do and avoid, and keyboard and screen reader support. The
+  Modal page's "Accessibility and advanced props" section is now "Modal keyboard and screen reader
+  support" (section id `modal-keyboard-and-screen-reader-support`). The pages describe the 1.15.0
+  role tokens (`--color-surface`, `--color-ink`, `--color-line`, `--color-selected` and the chart
+  copies), the text roles on `Text` (`lead`, `label`, `caption`, `metric`), `data-theme="system"`,
+  the motion and elevation tokens, `@vaneui/ui/tokens.json`, and the contrast the colors keep:
+  hover and pressed steps with text at 4.5:1, a pressed step past the hover step, field edges at
+  3:1. Before, the corpus described `@vaneui/ui` 1.14.0.
+
 ## 1.3.19
 
 `2026-12-19`
