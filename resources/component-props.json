@@ -50000,6 +50000,34 @@
       "isDefault": false,
       "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
       "isCommon": false
+    },
+    {
+      "prop": "lead",
+      "category": "Text Role",
+      "isDefault": false,
+      "description": "Intro paragraph under a heading: large secondary text (lg secondary)",
+      "isCommon": false
+    },
+    {
+      "prop": "label",
+      "category": "Text Role",
+      "isDefault": false,
+      "description": "Short name above or beside a value: small medium-weight text (sm fontMedium)",
+      "isCommon": false
+    },
+    {
+      "prop": "caption",
+      "category": "Text Role",
+      "isDefault": false,
+      "description": "Fine print, a timestamp or a note under an image: extra-small secondary text (xs secondary)",
+      "isCommon": false
+    },
+    {
+      "prop": "metric",
+      "category": "Text Role",
+      "isDefault": false,
+      "description": "A KPI figure: extra-large semibold text with tabular digits (xl fontSemibold tabularNums)",
+      "isCommon": false
     }
   ],
   "textarea": [
