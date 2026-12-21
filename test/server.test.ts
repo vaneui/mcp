@@ -70,7 +70,7 @@ test("get_doc with only a slug returns the intro and the section list, not the s
   assert.match(text, /\n\nUse Modal when the user has to finish or dismiss a task/);
   assert.match(text, /^Sections \(call get_doc again with one of these ids as `section`\):$/m);
   assert.match(text, /^- basic-usage: Basic usage$/m);
-  assert.match(text, /^- accessibility-and-advanced-props: Accessibility and advanced props$/m);
+  assert.match(text, /^- modal-keyboard-and-screen-reader-support: Modal keyboard and screen reader support$/m);
   assert.doesNotMatch(text, /```/);
   assert.doesNotMatch(text, /^---$/m);
   const whole = readFileSync(new URL("modal.md", resourcesDir), "utf8");
@@ -83,8 +83,8 @@ test("the section list shows nested headings under their parent", async () => {
 });
 
 test("get_doc with a section returns that section in full, value props and code included", async () => {
-  const text = await getDoc({ slug: "modal", section: "accessibility-and-advanced-props" });
-  assert.match(text, /^Modal > Accessibility and advanced props \(slug "modal", section "accessibility-and-advanced-props"\)\n\n## Accessibility and advanced props\n/);
+  const text = await getDoc({ slug: "modal", section: "modal-keyboard-and-screen-reader-support" });
+  assert.match(text, /^Modal > Modal keyboard and screen reader support \(slug "modal", section "modal-keyboard-and-screen-reader-support"\)\n\n## Modal keyboard and screen reader support\n/);
   assert.match(text, /`focusTrap`/);
   assert.doesNotMatch(text, /^## Customizing$/m);
 
