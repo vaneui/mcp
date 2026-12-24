@@ -56,7 +56,7 @@ Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-bu
 | **Col** | md, column, flex, gap, noPadding, noBorder, noInsetRing, outline, sharp |
 | **Stack** | md, flex, column, flexWrap, gap, padding, noBorder, noInsetRing, outline, sharp |
 | **Badge** | sm, secondary (neutral default; color via success/danger/…), outline, pill, fontMedium |
-| **Chip** | md, secondary (not primary!), outline, squircle, fontSans |
+| **Chip** | md, secondary (not primary!), outline, squircle, fontSans, fontMedium |
 | **NavLink** | sm, primary, outline, squircle, noBorder, noShadow, noInsetRing, wFull, textStart, focusVisible |
 | **Progress** | md, primary, pill, transition, overflowHidden, wFull, noMargin (`value` required unless `indeterminate` or `scrollProgress`, `max` 100). Fill sub-theme `progress.fill`: accent, filled, wFull, hFull (the fill takes the track's appearance only when one is set; in the dark scheme it paints the appearance's text color, and on a filled surface the value takes the fill's text color on a tint of it, `--vane-fill-ink` in `rules.css`, which also gives the edges of toggles on a fill) |
 | **Link** | md, underline, fontSans, cursorPointer, inheritSize, wFit, focusVisible (link color by default; no appearance or variant default) |
@@ -66,14 +66,14 @@ Loading placeholders: `skeleton` on any component sets `data-skeleton`, `aria-bu
 | **Skeleton** | md, squircle, block, wFull, skeleton (aria-hidden; one line of text tall at its size) |
 | **Breadcrumb** | sm, secondary, fontSans (`breadcrumb.main`; no variant: `filled`/`outline`/`ghost` are deprecated and ignored). Parts: `breadcrumb.list` (flex, flexWrap, itemsCenter, gap), `breadcrumb.item` (focusVisible, transition; a long item wraps), `breadcrumb.separator` |
 | **SegmentedControl** | sm, primary, outline, squircle, inlineFlex, itemsStretch, padding, wFit (`segmentedControl.main`, a neutral track as tall as a Button; `wFull` fills the width). `segmentedControl.item`: sm, primary, outline, squircle, inlineFlex, itemsCenter, justifyCenter, relative, padding, gap, fontSans, fontMedium, cursorPointer, transition, whitespaceNowrap. The control's size, appearance, variant and shape reach the segments. It never runs past its container: the segments shrink and a label without room ends in an ellipsis |
-| **Accordion** | md, flex, column, primary, outline, squircle, border, overflowHidden (`accordion.main`, a Card split into rows; one item open at a time unless `multiple`). Parts: `accordion.item` (the `<details>`, md), `accordion.summary` (flex, itemsCenter, justifyBetween, gap, padding, fontMedium, fontSans, cursorPointer, transition, focusVisible), `accordion.content` (flex, column, gap, padding), `accordion.chevron`. The Accordion's size reaches the parts by context |
+| **Accordion** | md, flex, column, primary, outline, squircle, border, overflowHidden (`accordion.main`, a Card split into rows; one item open at a time unless `multiple`). Parts: `accordion.item` (the `<details>`, md), `accordion.summary` (flex, itemsCenter, justifyBetween, gap, padding, responsiveSizing, fontMedium, fontSans, cursorPointer, transition, focusVisible), `accordion.content` (flex, column, gap, padding, responsiveSizing), `accordion.chevron`. The Accordion's size reaches the parts by context |
 | **Icon** | md, inlineFlex, itemsCenter, justifyCenter, outline, squircle, noPadding, noBorder, noInsetRing, noShadow, noShrink, noTransition, wFit |
 | **Checkbox** | md, accent (checked controls take the accent; Radio and Switch too), border, squircle, filled, focusVisible, cursorPointer |
 | **Alert** | md, primary (a neutral strip; a status appearance colors its icon and title, or the text of a plain message), outline, squircle, border, padding, gap, flex, row, itemsStart, wFull |
 | **Table** | sm, primary, outline, wFull, noBorder, fontSans. Th: fontMedium, borderB |
 | **Kbd** | md, secondary, outline, squircle, fontSans, fontMedium, noBorder (a flat gray key) |
 | **Label** | sm, flex, column, itemsStart, gap, inheritAppearance, fontMedium (use `row` for inline controls like Checkbox) |
-| **Modal** | md, wFull, flex, column, overflowAuto, relative, noPadding, gap, squircle, shadow, primary, outline |
+| **Modal** | md, wFull, flex, column, overflowAuto, relative, noPadding, gap, squircle, shadow, primary, outline. A ModalCloseButton without a label inside it is square and one size below it (xs, xs, sm, md, lg) |
 | **Container** | md, wFull, flex, column, itemsCenter, gap, noPadding, outline, sharp |
 | **Section** | md, wFull, flex, column, itemsStart, gap, padding, noBorder, noInsetRing, noShadow, outline, sharp, responsiveSizing |
 | **Typography** (Text, Title, etc.) | md, inheritAppearance (not primary!), outline |

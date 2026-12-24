@@ -11194,14 +11194,14 @@
     {
       "prop": "fontNormal",
       "category": "Font Weight",
-      "isDefault": true,
+      "isDefault": false,
       "description": "Normal font weight (400) — emits font-normal",
       "isCommon": false
     },
     {
       "prop": "fontMedium",
       "category": "Font Weight",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Medium font weight (500) — emits font-medium",
       "isCommon": false
     },
@@ -19407,7 +19407,7 @@
     {
       "prop": "fontMedium",
       "category": "Font Weight",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Medium font weight (500) — emits font-medium",
       "isCommon": false
     },
@@ -31772,7 +31772,7 @@
     {
       "prop": "fontMedium",
       "category": "Font Weight",
-      "isDefault": false,
+      "isDefault": true,
       "description": "Medium font weight (500) — emits font-medium",
       "isCommon": false,
       "component": "MenuLabel"
