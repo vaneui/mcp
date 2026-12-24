@@ -9,6 +9,11 @@ commits.
 
 ## Unreleased
 
+### Changed
+
+- `get_component_props` lists a prop that `@vaneui/ui` renamed once, under its new name. The old names
+  stay in the docs, on the Common Props page.
+
 ## 1.3.20
 
 `2026-12-21`
