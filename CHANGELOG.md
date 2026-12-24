@@ -9,6 +9,20 @@ commits.
 
 ## Unreleased
 
+## 1.3.21
+
+`2026-12-24`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.16.0 and 1.16.1. The pages describe the one scale
+  for surface padding, corners and control sizes (a Card and a Modal pad 12 to 40px from `xs`
+  to `xl`, surfaces take 8 to 16px corners, controls are 24 to 48px tall) and the hover and
+  pressed steps that move one lightness step from a part's resting color. `css-variables` gains
+  the section `where-the-hover-and-pressed-tokens-are-painted`, which lists the components that
+  still paint those tokens as written. The fill rules on the typography, Label, Table and Color
+  pages now hold inside any filled component, not only a filled Card, Section or Alert.
+
 ## 1.3.20
 
 `2026-12-21`
