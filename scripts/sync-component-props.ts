@@ -9,6 +9,7 @@
 //                             it takes and its defaults
 //   - ComponentKeys        -> which props belong to a given category
 //   - PropDescriptions     -> human-readable description per prop
+//   - DeprecatedKeys       -> old names of renamed props, left out of the rows
 //
 // Component-key resolution: each component MD page in vaneui-web has a
 // frontmatter `componentKey: <camelCaseKey>` line. We collect every MD under
@@ -59,6 +60,8 @@ type KeyLists = Record<string, readonly string[] | undefined>;
 interface VaneuiIndexModule {
   ComponentCategories?: KeyLists;
   ComponentKeys?: KeyLists;
+  /** Renamed props, old name to new. Missing before the first rename. */
+  DeprecatedKeys?: Record<string, string>;
   defaultTheme?: Record<string, unknown>;
 }
 
@@ -204,6 +207,7 @@ async function main(): Promise<void> {
   const ComponentCategories = mod.ComponentCategories;
   const ComponentKeys = mod.ComponentKeys;
   const defaultTheme = mod.defaultTheme;
+  const oldNames = new Set(Object.keys(mod.DeprecatedKeys ?? {}));
   const PropDescriptions = propsMod.PropDescriptions;
 
   if (!ComponentCategories || !ComponentKeys || !defaultTheme || !PropDescriptions) {
@@ -243,7 +247,8 @@ async function main(): Promise<void> {
         break;
       }
       for (const catKey of node.categories) {
-        const propKeys = ComponentKeys[catKey] ?? [];
+        // ComponentKeys lists a renamed prop under both names: one row, for the new one
+        const propKeys = (ComponentKeys[catKey] ?? []).filter((prop) => !oldNames.has(prop));
         const catMeta = PropDescriptions[catKey];
         const categoryName = catMeta?.name ?? catKey;
         const propDescs = catMeta?.props ?? {};
