@@ -9,10 +9,19 @@ commits.
 
 ## Unreleased
 
+## 1.3.22
+
+`2026-12-25`
+
 ### Changed
 
-- `get_component_props` lists a prop that `@vaneui/ui` renamed once, under its new name. The old names
-  stay in the docs, on the Common Props page.
+- Docs corpus re-synced for `@vaneui/ui` 1.17.0. The pages and examples write the new prop names:
+  `as` (it was `tag`), `prefix` and `suffix` (`startSection` and `endSection`), `content` on
+  `PopupTrigger` (`popup`), `laptopHide` and the other `laptop*` props (`desktop*`), `flexNowrap`
+  (`flexNoWrap`) and `radioGroup` on `Field` (`radiogroup`). The Common Props page lists the old names.
+- `get_component_props` lists a prop that `@vaneui/ui` renamed once, under its new name.
+- The foundations pages are rewritten in shorter words, and the tokens and their code sit on one new
+  page, `design-tokens`.
 
 ## 1.3.21
 
