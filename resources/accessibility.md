@@ -54,7 +54,7 @@ The two buttons below look the same. The difference is what a screen reader says
   <Col>
     <Card>
       <Row>
-        <IconButton aria-label="Delete invoice"><Trash2 /></IconButton>
+        <IconButton aria-label="Delete invoice"><Trash /></IconButton>
         <Text sm secondary>Read aloud: &quot;Delete invoice, button&quot;</Text>
       </Row>
     </Card>
@@ -66,7 +66,7 @@ The two buttons below look the same. The difference is what a screen reader says
   <Col>
     <Card>
       <Row>
-        <IconButton aria-label="Button"><Trash2 /></IconButton>
+        <IconButton aria-label="Button"><Trash /></IconButton>
         <Text sm secondary>Read aloud: &quot;Button, button&quot;</Text>
       </Row>
     </Card>
@@ -177,7 +177,7 @@ Screen reader users often move from link to link and hear each one out of its se
 
 ## Checks to run on each screen
 
-- Use one `PageTitle` per page, then `SectionTitle`, then `Title`, without skipping a level. Set the level with `tag` and the look with a size prop.
+- Use one `PageTitle` per page, then `SectionTitle`, then `Title`, without skipping a level. Set the level with `as` and the look with a size prop.
 - Press Tab through the screen. Focus follows the reading order, stays visible and gets stuck nowhere outside a dialog.
 - Zoom to 200% and narrow the window to 320px. Nothing overlaps or scrolls sideways.
 - Inside a form, give a button that does not submit `type="button"`.

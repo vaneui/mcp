@@ -57,10 +57,10 @@ Place SVG icons directly inside `MenuItem`. They are automatically flex-aligned 
 
 ```tsx demo
 <Menu trigger={<Button>File</Button>}>
-  <MenuItem><Edit size={14} /> Edit</MenuItem>
+  <MenuItem><Pencil size={14} /> Edit</MenuItem>
   <MenuItem><Copy size={14} /> Duplicate</MenuItem>
   <Divider />
-  <MenuItem danger><Trash2 size={14} /> Delete</MenuItem>
+  <MenuItem danger><Trash size={14} /> Delete</MenuItem>
 </Menu>
 ```
 
@@ -106,7 +106,7 @@ Set `disabled` on a `MenuItem` to prevent interaction. Disabled items are skippe
 
 ## Items as links
 
-Pass `href` to render a `MenuItem` as an anchor tag. For client-side navigation in a Next.js app, also pass `tag={Link}`.
+Pass `href` to render a `MenuItem` as an anchor tag. For client-side navigation in a Next.js app, also pass `as={Link}`.
 
 ```tsx demo
 <Menu trigger={<Button>Navigate</Button>}>

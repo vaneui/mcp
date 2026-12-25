@@ -49,14 +49,6 @@
       "component": "Accordion"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Accordion"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -77,14 +69,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "Accordion"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "Accordion"
     },
@@ -873,14 +857,6 @@
       "component": "Accordion"
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Accordion"
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -1001,14 +977,6 @@
       "component": "AccordionItem"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "AccordionItem"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -1029,14 +997,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "AccordionItem"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "AccordionItem"
     },
@@ -1539,13 +1499,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -1564,13 +1517,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -1917,13 +1863,6 @@
       "isCommon": true
     },
     {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "flexWrapReverse",
       "category": "Wrap",
       "isDefault": false,
@@ -2040,13 +1979,6 @@
       "category": "Breakpoint",
       "isDefault": false,
       "description": "Stack into a column at laptop width and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": false
-    },
-    {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
       "isCommon": false
     },
     {
@@ -2414,13 +2346,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -2534,14 +2459,6 @@
       "component": "Avatar"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Avatar"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -2562,14 +2479,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "Avatar"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "Avatar"
     },
@@ -3350,14 +3259,6 @@
       "component": "AvatarGroup"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "AvatarGroup"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -3378,14 +3279,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "AvatarGroup"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "AvatarGroup"
     },
@@ -3890,13 +3783,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -3915,13 +3801,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -4265,13 +4144,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -5045,13 +4917,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -5474,13 +5339,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -5499,13 +5357,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -6188,13 +6039,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -6406,14 +6250,6 @@
       "component": "Breadcrumb"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Breadcrumb"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -6434,14 +6270,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "Breadcrumb"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "Breadcrumb"
     },
@@ -7298,13 +7126,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -7323,13 +7144,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -7673,13 +7487,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -8453,13 +8260,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -8630,13 +8430,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -8655,13 +8448,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -9008,13 +8794,6 @@
       "isCommon": true
     },
     {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "flexWrapReverse",
       "category": "Wrap",
       "isDefault": false,
@@ -9131,13 +8910,6 @@
       "category": "Breakpoint",
       "isDefault": false,
       "description": "Stack into a column at laptop width and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": false
-    },
-    {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
       "isCommon": false
     },
     {
@@ -9512,13 +9284,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -9808,13 +9573,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -9833,13 +9591,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -10578,13 +10329,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -10713,13 +10457,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -10738,13 +10475,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -11088,13 +10818,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -11865,13 +11588,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -12003,13 +11719,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -12028,13 +11737,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -12378,13 +12080,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -13155,13 +12850,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -13342,13 +13030,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -13367,13 +13048,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -13717,13 +13391,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -14168,13 +13835,6 @@
       "isCommon": false
     },
     {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
-      "isCommon": false
-    },
-    {
       "prop": "tabletStack",
       "category": "Breakpoint",
       "isDefault": false,
@@ -14221,13 +13881,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -14576,13 +14229,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -14601,13 +14247,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -14951,13 +14590,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -15367,13 +14999,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -15525,13 +15150,6 @@
       "category": "Breakpoint",
       "isDefault": false,
       "description": "Stack into a column at laptop width and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": false
-    },
-    {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
       "isCommon": false
     },
     {
@@ -15705,13 +15323,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -15730,13 +15341,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -16230,13 +15834,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -16372,13 +15969,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -16397,13 +15987,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -16747,13 +16330,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -17191,13 +16767,6 @@
       "isCommon": false
     },
     {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
-      "isCommon": false
-    },
-    {
       "prop": "tabletStack",
       "category": "Breakpoint",
       "isDefault": false,
@@ -17244,13 +16813,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -17399,13 +16961,6 @@
       "isDefault": false,
       "description": "Render a radio group; pass the radios as children",
       "isCommon": false
-    },
-    {
-      "prop": "radiogroup",
-      "category": "Control",
-      "isDefault": false,
-      "description": "Deprecated. Use `radioGroup`. The same prop under its old name.",
-      "isCommon": false
     }
   ],
   "grid": [
@@ -17452,13 +17007,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -17477,13 +17025,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -17827,13 +17368,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -18243,13 +17777,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -18623,13 +18150,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -18648,13 +18168,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -19029,13 +18542,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -19157,13 +18663,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -19182,13 +18681,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -19532,13 +19024,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -20312,13 +19797,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -20447,13 +19925,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -20472,13 +19943,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -21168,13 +20632,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -21282,13 +20739,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -21307,13 +20757,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -21657,13 +21100,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -22451,13 +21887,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -22635,13 +22064,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -22660,13 +22082,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -23010,13 +22425,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -23790,13 +23198,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -24170,13 +23571,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -24195,13 +23589,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -24545,13 +23932,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -24968,13 +24348,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -25362,13 +24735,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -25387,13 +24753,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -26073,13 +25432,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -26603,13 +25955,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -26628,13 +25973,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -27184,13 +26522,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -27340,13 +26671,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -27365,13 +26689,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -27715,13 +27032,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -28495,13 +27805,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -28923,14 +28226,6 @@
       "component": "Menu"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Menu"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -28951,14 +28246,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "Menu"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "Menu"
     },
@@ -29351,14 +28638,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true,
-      "component": "Menu"
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true,
       "component": "Menu"
     },
@@ -29947,14 +29226,6 @@
       "component": "Menu"
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Menu"
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -30211,14 +29482,6 @@
       "component": "MenuItem"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "MenuItem"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -30239,14 +29502,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "MenuItem"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "MenuItem"
     },
@@ -30639,14 +29894,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true,
-      "component": "MenuItem"
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true,
       "component": "MenuItem"
     },
@@ -31527,14 +30774,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true,
-      "component": "MenuItem"
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true,
       "component": "MenuItem"
     },
@@ -31683,14 +30922,6 @@
       "component": "MenuLabel"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "MenuLabel"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -31711,14 +30942,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "MenuLabel"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "MenuLabel"
     },
@@ -32111,14 +31334,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true,
-      "component": "MenuLabel"
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true,
       "component": "MenuLabel"
     },
@@ -32999,14 +32214,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true,
-      "component": "MenuLabel"
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true,
       "component": "MenuLabel"
     },
@@ -33388,13 +32595,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -33413,13 +32613,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -33763,13 +32956,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -34193,13 +33379,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -34307,13 +33486,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -34332,13 +33504,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -34682,13 +33847,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -35462,13 +34620,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -35611,13 +34762,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -35636,13 +34780,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -36038,13 +35175,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -36425,13 +35555,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -36450,13 +35573,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -37139,13 +36255,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -37526,13 +36635,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -37551,13 +36653,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -37901,13 +36996,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -38422,13 +37510,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -38893,13 +37974,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -38942,13 +38016,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -38967,13 +38034,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -39091,13 +38151,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -39116,13 +38169,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -39861,13 +38907,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -39996,13 +39035,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -40021,13 +39053,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -40374,13 +39399,6 @@
       "isCommon": true
     },
     {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "flexWrapReverse",
       "category": "Wrap",
       "isDefault": false,
@@ -40497,13 +39515,6 @@
       "category": "Breakpoint",
       "isDefault": false,
       "description": "Stack into a column at laptop width and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": false
-    },
-    {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
       "isCommon": false
     },
     {
@@ -40875,13 +39886,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -41230,13 +40234,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -41255,13 +40252,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -41605,13 +40595,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -42035,13 +41018,6 @@
       "isCommon": false
     },
     {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
-      "isCommon": false
-    },
-    {
       "prop": "tabletStack",
       "category": "Breakpoint",
       "isDefault": false,
@@ -42109,13 +41085,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -42632,13 +41601,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -42657,13 +41619,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -43346,13 +42301,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -43494,14 +42442,6 @@
       "component": "SegmentedControl"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "SegmentedControl"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -43522,14 +42462,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "SegmentedControl"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "SegmentedControl"
     },
@@ -44158,14 +43090,6 @@
       "component": "SegmentedControl"
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "SegmentedControl"
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -44230,14 +43154,6 @@
       "component": "SegmentedControlItem"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "SegmentedControlItem"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -44258,14 +43174,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "SegmentedControlItem"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "SegmentedControlItem"
     },
@@ -45218,13 +44126,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -45243,13 +44144,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -45593,13 +44487,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -46387,13 +45274,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -46577,14 +45457,6 @@
       "component": "Skeleton"
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Skeleton"
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -46605,14 +45477,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true,
-      "component": "Skeleton"
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true,
       "component": "Skeleton"
     },
@@ -47073,14 +45937,6 @@
       "component": "Skeleton"
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true,
-      "component": "Skeleton"
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -47414,13 +46270,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -47439,13 +46288,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -47556,13 +46398,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -47581,13 +46416,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -47934,13 +46762,6 @@
       "isCommon": true
     },
     {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "flexWrapReverse",
       "category": "Wrap",
       "isDefault": false,
@@ -48057,13 +46878,6 @@
       "category": "Breakpoint",
       "isDefault": false,
       "description": "Stack into a column at laptop width and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": false
-    },
-    {
-      "prop": "desktopStack",
-      "category": "Breakpoint",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopStack`. The same prop under its old name.",
       "isCommon": false
     },
     {
@@ -48438,13 +47252,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -48783,13 +47590,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -48808,13 +47608,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -49553,13 +48346,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -49870,13 +48656,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -50010,13 +48789,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -50035,13 +48807,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -50446,13 +49211,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -50471,13 +49229,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -51160,13 +49911,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -51330,13 +50074,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -51355,13 +50092,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -51705,13 +50435,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -52496,13 +51219,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -52984,13 +51700,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -53009,13 +51718,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -53698,13 +52400,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletWFull",
       "category": "Responsive Width",
       "isDefault": false,
@@ -54085,13 +52780,6 @@
       "isCommon": true
     },
     {
-      "prop": "desktopHide",
-      "category": "Hide",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopHide`. The same prop under its old name.",
-      "isCommon": true
-    },
-    {
       "prop": "tabletHide",
       "category": "Hide",
       "isDefault": false,
@@ -54110,13 +52798,6 @@
       "category": "Show",
       "isDefault": false,
       "description": "Show element only on laptop and below, below 1280px (hidden from 80rem up)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopShow",
-      "category": "Show",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopShow`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -54460,13 +53141,6 @@
       "category": "Wrap",
       "isDefault": false,
       "description": "Force flex items to stay on single line (may overflow)",
-      "isCommon": true
-    },
-    {
-      "prop": "flexNoWrap",
-      "category": "Wrap",
-      "isDefault": false,
-      "description": "Deprecated. Use `flexNowrap`. The same prop under its old name.",
       "isCommon": true
     },
     {
@@ -54978,13 +53652,6 @@
       "category": "Responsive Width",
       "isDefault": false,
       "description": "Set width to 100% on laptop and below, below 1280px (max-desktop: 80rem)",
-      "isCommon": true
-    },
-    {
-      "prop": "desktopWFull",
-      "category": "Responsive Width",
-      "isDefault": false,
-      "description": "Deprecated. Use `laptopWFull`. The same prop under its old name.",
       "isCommon": true
     },
     {

@@ -125,7 +125,7 @@ Use breakpoint props to change layout on different screen sizes:
 Available breakpoint props:
 - `mobileStack`: Column on mobile and below (below 48rem)
 - `tabletStack`: Column on tablet and below (below 64rem)
-- `desktopStack`: Column on desktop and below (below 80rem)
+- `laptopStack`: Column on a laptop and smaller (below 80rem)
 
 ## Typography
 
@@ -192,14 +192,14 @@ Display images with VaneUI styling using the [Img](/docs/layout-components/img) 
 
 ## Icons
 
-Wrap any SVG with the [Icon](/docs/basic-components/icon) component to inherit the parent's font color and scale with the size system. The icons in these examples (`Star`, `AlertCircle`, `Heart`, `Check`) are SVG components from the `react-feather` package:
+Wrap any SVG with the [Icon](/docs/basic-components/icon) component to inherit the parent's font color and scale with the size system. The icons in these examples (`Star`, `CircleExclamationPoint`, `Heart`, `Check`) are SVG components from the `lucide-react` package. Where VaneUI has a component of the same name, use the icon by its suffixed name: `MenuIcon` next to `Menu`, `LinkIcon` next to `Link`.
 
 ```tsx demo
 <Row>
   <Icon sm><Star /></Icon>
   <Icon><Star /></Icon>
   <Icon lg success><Star /></Icon>
-  <Text danger><Icon><AlertCircle /></Icon> Inline with text</Text>
+  <Text danger><Icon><CircleExclamationPoint /></Icon> Inline with text</Text>
 </Row>
 ```
 
@@ -211,7 +211,7 @@ By default `Icon` renders as a bare glyph that inherits color from its parent. A
 <Row>
   <Icon padding pill primary filled><Heart /></Icon>
   <Icon padding pill success border><Check /></Icon>
-  <Icon padding danger filled insetRing><AlertCircle /></Icon>
+  <Icon padding danger filled insetRing><CircleExclamationPoint /></Icon>
 </Row>
 ```
 
@@ -245,10 +245,10 @@ return (
 
 ### PopupTrigger
 
-Use `PopupTrigger` as a convenience wrapper that manages open/close state for `Popup` automatically. Pass the popup content via the `popup` prop and the trigger element as children:
+Use `PopupTrigger` as a convenience wrapper that manages open/close state for `Popup` automatically. Pass the popup content via the `content` prop and the trigger element as children:
 
 ```tsx demo
-<PopupTrigger popup={<Card sm shadow><Text sm>Popup content</Text></Card>}>
+<PopupTrigger content={<Card sm shadow><Text sm>Popup content</Text></Card>}>
   <Button>Toggle Popup</Button>
 </PopupTrigger>
 ```
@@ -259,7 +259,7 @@ Use `PopupTrigger` as a convenience wrapper that manages open/close state for `P
 
 ```tsx demo
 <PopupTrigger
-  popup={<Text sm>Anchored below, aligned to the start edge</Text>}
+  content={<Text sm>Anchored below, aligned to the start edge</Text>}
   popupProps={{ placeBottomStart: true }}
 >
   <Button>Open below start</Button>
@@ -277,7 +277,7 @@ Hide components below a breakpoint, or show them only below one:
   <Text>Always visible</Text>
   <Text mobileHide>Hidden on mobile (below 48rem)</Text>
   <Text tabletHide>Hidden on tablet (below 64rem)</Text>
-  <Text desktopHide>Hidden on desktop (below 80rem)</Text>
+  <Text laptopHide>Hidden on a laptop and smaller (below 80rem)</Text>
   <Text mobileShow>Shown only on mobile (below 48rem)</Text>
   <Text tabletShow>Shown only below tablet width (64rem)</Text>
 </Stack>
@@ -294,13 +294,13 @@ Make a component full width below a breakpoint while it keeps its own width abov
 
 ## Custom HTML tags
 
-Use the `tag` prop to render different HTML elements:
+Use the `as` prop to render different HTML elements:
 
 ```tsx hide
 <div>
-  <Text tag="h1">Heading rendered as h1</Text>
-  <Text tag="span">Text rendered as span</Text>
-  <Button tag="a" href="/link">Button rendered as anchor</Button>
+  <Text as="h1">Heading rendered as h1</Text>
+  <Text as="span">Text rendered as span</Text>
+  <Button as="a" href="/link">Button rendered as anchor</Button>
 </div>
 ```
 
