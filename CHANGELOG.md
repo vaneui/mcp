@@ -9,6 +9,19 @@ commits.
 
 ## Unreleased
 
+## 1.3.23
+
+`2026-12-27`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.19.0: the tinted `Alert` and its tighter corners, and the
+  warning colors, text levels, shadows and gray ramp of 1.18.0.
+- `list_docs`, `search_docs` and `get_doc` have five new pages: All Tokens, Chart Colors, Icons, For
+  Designers and Roadmap.
+- The token pages give each token as a table row: its value in light and dark, the contrast of a text
+  color and what uses it.
+
 ## 1.3.22
 
 `2026-12-25`
