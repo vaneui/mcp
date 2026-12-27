@@ -13,8 +13,10 @@
 // sections that are not on the allow-list are left out and named in the log.
 // Each vaneui-web page is written with its `{% include "x.md" %}` tags expanded
 // through vaneui-web's own helper (lib/docs/includes.mjs, which needs that
-// checkout's node_modules), so a resource holds the page as vaneui.com renders
-// it. Files and directories whose name starts with `_` are partials that pages
+// checkout's node_modules), and each `reference` fence, which the site draws with
+// components, is written as the tables of its data, through the function behind
+// the site's own `.md` pages (lib/reference/markdown.ts). So a resource holds the
+// page as vaneui.com renders it. Files and directories whose name starts with `_` are partials that pages
 // include, never pages, so they get no resource of their own.
 // Filenames are globally unique across categories, so the corpus is flat:
 // `resources/button.md`, `resources/installation.md`, `resources/common-props.md`,
@@ -34,6 +36,7 @@
 //
 // Run via: npm run sync  (lenient)  or  npm run sync:strict  (strict). Node 24
 // runs this TypeScript file directly (type stripping), no build step needed.
+import { createRequire } from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join, resolve, basename } from "node:path";
 import { mkdir, copyFile, rm, readdir, access, writeFile } from "node:fs/promises";
@@ -44,6 +47,17 @@ import { CONSUMER_CLAUDE_SECTIONS, CONSUMER_RULE_FILES, keepSections, selectFile
 // null when the file does not exist.
 interface IncludesHelper {
   readDocMarkdown(file: string, options: { dataDir: string }): string | null;
+}
+
+// The part of vaneui-web's lib/reference/markdown.ts this script calls. It throws
+// for a fence that names no block.
+interface ReferenceHelper {
+  expandReferenceFences(markdown: string): string;
+}
+
+// The part of tsx (tsx/cjs/api) this script calls: it loads one TypeScript file.
+interface TsxApi {
+  require(file: string, parentUrl: string): unknown;
 }
 
 // Returns the text a resource gets for one source markdown file.
@@ -129,6 +143,20 @@ async function syncMd(rootLabel: string, files: string[], read?: ReadMarkdown): 
   return written;
 }
 
+// vaneui-web's reference helper is TypeScript written for its bundler (imports
+// without extensions), which Node cannot load, so it goes through that checkout's tsx.
+async function loadReferenceHelper(): Promise<ReferenceHelper["expandReferenceFences"]> {
+  const helper = join(WEB_ROOT, "lib", "reference", "markdown.ts");
+  if (!(await pathExists(helper))) {
+    fail(`[sync] vaneui-web: missing ${helper}; pages are copied without the tables of their reference fences`);
+    return (markdown) => markdown;
+  }
+  const webRequire = createRequire(join(WEB_ROOT, "package.json"));
+  const tsx = webRequire("tsx/cjs/api") as TsxApi;
+  const { expandReferenceFences } = tsx.require(helper, import.meta.url) as ReferenceHelper;
+  return expandReferenceFences;
+}
+
 async function main(): Promise<void> {
   // Start clean so removed source files don't linger in resources/.
   await rm(RESOURCES_DIR, { recursive: true, force: true });
@@ -190,13 +218,14 @@ async function main(): Promise<void> {
   // vaneui-web's include helper resolves @vaneui/md/include from its own
   // node_modules. A missing include throws, which stops the sync.
   const includesHelper = join(WEB_ROOT, "lib", "docs", "includes.mjs");
+  const expandReferenceFences = await loadReferenceHelper();
   let readPage: ReadMarkdown | undefined;
   if (await pathExists(includesHelper)) {
     const { readDocMarkdown }: IncludesHelper = await import(pathToFileURL(includesHelper).href);
     readPage = (file) => {
       const text = readDocMarkdown(file, { dataDir: webDocsRoot });
       if (text === null) throw new Error(`[sync] vaneui-web: ${file} disappeared during the sync`);
-      return text;
+      return expandReferenceFences(text);
     };
   } else {
     fail(`[sync] vaneui-web: missing ${includesHelper}; pages are copied without expanding their includes`);

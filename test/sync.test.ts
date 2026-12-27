@@ -103,3 +103,14 @@ test("the committed corpus carries no contributor instructions", () => {
     }
   }
 });
+
+// The site draws these blocks with components. Without its tables a page tells a reader nothing.
+test("no page ships a `reference` fence instead of its tables", () => {
+  const unexpanded = pages.filter((file) => /^\s*```reference\b/m.test(read(file)));
+  assert.deepEqual(unexpanded, []);
+});
+
+test("the token pages hold their values", () => {
+  assert.match(read("design-tokens.md"), /^\| `--color-text-danger` \| #[0-9a-f]{6}/im);
+  assert.match(read("all-tokens.md"), /^\| .*--color-text-danger/m);
+});
