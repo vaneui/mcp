@@ -1,4 +1,6 @@
-Every foundation in VaneUI rests on CSS variables, called tokens, that the components read. This page is the code reference for them: what each token sets, how to read it from your own elements and how to change it. For how to use each foundation on a screen, start with its own page: [Color](/docs/foundations/color), [Typography](/docs/foundations/typography), [Spacing and Layout](/docs/foundations/spacing-and-layout), [Shape](/docs/foundations/shape), [Elevation](/docs/foundations/elevation) and [Motion](/docs/foundations/motion).
+To search every design token and copy its name, see [All Tokens](/docs/foundations/all-tokens). The same data is in `@vaneui/ui/tokens.json`.
+
+Every foundation in VaneUI rests on CSS variables, called design tokens, that the components read. This page is the code reference for them: what each token sets, how to read it from your own elements and how to change it. For how to use each foundation on a screen, start with its own page: [Color](/docs/foundations/color), [Typography](/docs/foundations/typography), [Spacing and Layout](/docs/foundations/spacing-and-layout), [Shape](/docs/foundations/shape), [Elevation](/docs/foundations/elevation) and [Motion](/docs/foundations/motion).
 
 To set tokens for a whole app or one part of it, see [CSS variables](/docs/customization/css-variables), [Dark mode](/docs/customization/dark-mode) and [Using ThemeProvider](/docs/customization/using-theme-provider).
 
@@ -22,45 +24,211 @@ Use the props, not hex values: a color written as `className="bg-red-500"` skips
 
 ### Tokens behind each color role
 
-Every appearance reads a family of tokens: text, background, hover, active, filled background, filled hover, filled active, border and focus. Form fields and toggles have their own.
+Every appearance reads ten tokens: its text, a tint for outline surfaces, the hover and pressed steps on that tint, the filled background with its own hover and pressed steps, the text on the fill, a border and a focus ring. The chips are painted with the live tokens, light mode first and dark mode second. A text token shows as the letters "Aa" on the surface it is read on.
+
+Each cell is the token its column names for the row's appearance: text `--color-text-<appearance>`, tint `--color-bg-<appearance>`, hover `--color-bg-hover-<appearance>`, pressed `--color-bg-active-<appearance>`, filled `--color-bg-filled-<appearance>`, filled hover `--color-bg-filled-hover-<appearance>`, filled pressed `--color-bg-filled-active-<appearance>`, text on filled `--color-text-filled-<appearance>`, border `--color-border-<appearance>`, focus `--color-focus-<appearance>`.
+
+**Light**
+
+| Appearance | Text | Tint | Hover | Pressed | Filled | Filled hover | Filled pressed | Text on filled | Border | Focus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| primary | #0a0a0a | #ffffff | #f5f5f5 | #ededed | #171717 | #262626 | #333333 | #fafafa | #e5e5e5 | #155dfc |
+| secondary | #525252 | #fafafa | #ededed | #e5e5e5 | #525252 | #404040 | #333333 | #fafafa | #e5e5e5 | #155dfc |
+| tertiary | #646464 | #f5f5f5 | #ededed | #e5e5e5 | #737373 | #646464 | #525252 | #fafafa | #e5e5e5 | #155dfc |
+| accent | #1143e2 | #eff6ff | #dbeafe | #bedbff | #155dfc | #1447e6 | #193cb8 | #ffffff | #8ec5ff | #155dfc |
+| success | #006c48 | #ecfdf5 | #d0fae5 | #a4f4cf | #007a55 | #006045 | #004f3b | #d0fae5 | #5ee9b5 | #009966 |
+| danger | #b10000 | #ffecec | #ffe2e2 | #ffc9c9 | #e7000b | #c10007 | #9f0712 | #ffffff | #ffa2a2 | #e7000b |
+| warning | #844600 | #fffbeb | #fef3c6 | #fee685 | #ffd230 | #ffb900 | #fe9a00 | #461901 | #ffd230 | #a65f00 |
+| info | #006888 | #ecfeff | #cefafe | #a2f4fd | #007595 | #005f78 | #104e64 | #cefafe | #53eafd | #0092b8 |
+
+**Dark**
+
+| Appearance | Text | Tint | Hover | Pressed | Filled | Filled hover | Filled pressed | Text on filled | Border | Focus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| primary | #fafafa | #0a0a0a | #262626 | #333333 | #e5e5e5 | #d4d4d4 | #bebebe | #171717 | #262626 | #51a2ff |
+| secondary | #bebebe | #171717 | #2c2c2c | #404040 | #646464 | #404040 | #333333 | #fafafa | #262626 | #51a2ff |
+| tertiary | #a1a1a1 | #262626 | #2c2c2c | #333333 | #737373 | #646464 | #525252 | #fafafa | #262626 | #51a2ff |
+| accent | #51a2ff | #162456 | #192c6b | #1a3077 | #155dfc | #1447e6 | #193cb8 | #ffffff | #1447e6 | #51a2ff |
+| success | #00d492 | #002c22 | #004f3b | #00543e | #007a55 | #006045 | #004f3b | #d0fae5 | #007a55 | #00d492 |
+| danger | #ff6467 | #460809 | #580c0e | #600f10 | #e7000b | #c10007 | #9f0712 | #ffffff | #c10007 | #ff6467 |
+| warning | #ffb900 | #432004 | #733e0a | #7c430d | #ffd230 | #ffb900 | #fe9a00 | #461901 | #a65f00 | #ffb900 |
+| info | #00d3f2 | #053345 | #104e64 | #0c546b | #007595 | #005f78 | #104e64 | #cefafe | #007595 | #00d3f2 |
+
+Pick an appearance to see each of its tokens with its hex value in both schemes, what paints it and, for a text token, its contrast on the surface it sits on. The copy button puts the token's `var()` on the clipboard.
+
+**primary**: everyday ink and main actions
 
 | Token | Light | Dark | Used by |
-|-------|-------|------|---------|
-| `--color-text-primary` | neutral-950 | neutral-50 | Body text, headings |
-| `--color-text-secondary` | neutral 51% | neutral-400 | Descriptions and help text |
-| `--color-text-accent` | blue, lightness 47.8% | blue-400 | Accent text and outline controls |
-| `--color-text-link` | blue-600 | blue-400 | `Link` |
-| `--color-bg-primary` | white | neutral-950 | The page, primary surfaces |
-| `--color-bg-raised` | unset (page color) | neutral-900 | Card, Modal, Popup in dark mode |
-| `--color-bg-secondary` | neutral-50 | neutral-900 | Secondary surfaces |
-| `--color-bg-hover-primary` | neutral-100 | neutral-800 | Hover on primary controls |
-| `--color-bg-filled-primary` | neutral-900 | neutral-200 | Filled primary Button |
-| `--color-bg-filled-accent` | blue-600 | blue-600 | Filled accent controls |
-| `--color-border-primary` | neutral-200 | neutral 28% | Card and Divider edges |
-| `--color-border-form` | neutral 63% | neutral 58% | Input, Textarea, Select edges |
-| `--color-border-toggle` | neutral 62% | neutral 55% | Checkbox, Radio, Switch edges |
-| `--color-bg-form` | white | neutral-950 (page color) | Default fields and toggles |
-| `--color-focus-primary` | blue-600 | blue-400 | Focus ring on neutral controls |
+| --- | --- | --- | --- |
+| `--color-text-primary` | #0a0a0a (19.79:1 on page, 19.79:1 on tint) | #fafafa (18.96:1 on page, 18.96:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-primary` | #ffffff | #0a0a0a | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-primary` | #f5f5f5 | #262626 | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-primary` | #ededed | #333333 | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-primary` | #171717 | #e5e5e5 | The background of a filled component |
+| `--color-bg-filled-hover-primary` | #262626 | #d4d4d4 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-primary` | #333333 | #bebebe | The hue of the pressed step on a filled component |
+| `--color-text-filled-primary` | #fafafa (17.17:1 on fill) | #171717 (14.23:1 on fill) | Text and icons on the filled background |
+| `--color-border-primary` | #e5e5e5 | #262626 | The edge of an outline surface or control |
+| `--color-focus-primary` | #155dfc | #51a2ff | The focus ring around a control |
 
-The neutral appearances draw their focus ring in blue from their own focus tokens (`--color-focus-primary`, `--color-focus-secondary` and `--color-focus-tertiary`), not from the accent. Text on a filled surface has its own tokens (`--color-text-filled-*`): near-white on the neutral fills, white on accent and danger, a light tint of the appearance on the rest. In dark mode a filled primary Button inverts to a light fill with dark text.
+**secondary**: help text and quiet actions
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-secondary` | #525252 (7.81:1 on page, 7.48:1 on tint) | #bebebe (10.65:1 on page, 9.64:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-secondary` | #fafafa | #171717 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-secondary` | #ededed | #2c2c2c | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-secondary` | #e5e5e5 | #404040 | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-secondary` | #525252 | #646464 | The background of a filled component |
+| `--color-bg-filled-hover-secondary` | #404040 | #404040 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-secondary` | #333333 | #333333 | The hue of the pressed step on a filled component |
+| `--color-text-filled-secondary` | #fafafa (7.48:1 on fill) | #fafafa (5.66:1 on fill) | Text and icons on the filled background |
+| `--color-border-secondary` | #e5e5e5 | #262626 | The edge of an outline surface or control |
+| `--color-focus-secondary` | #155dfc | #51a2ff | The focus ring around a control |
+
+**tertiary**: quieter gray surfaces
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-tertiary` | #646464 (5.91:1 on page, 5.42:1 on tint) | #a1a1a1 (7.66:1 on page, 5.85:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-tertiary` | #f5f5f5 | #262626 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-tertiary` | #ededed | #2c2c2c | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-tertiary` | #e5e5e5 | #333333 | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-tertiary` | #737373 | #737373 | The background of a filled component |
+| `--color-bg-filled-hover-tertiary` | #646464 | #646464 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-tertiary` | #525252 | #525252 | The hue of the pressed step on a filled component |
+| `--color-text-filled-tertiary` | #fafafa (4.54:1 on fill) | #fafafa (4.54:1 on fill) | Text and icons on the filled background |
+| `--color-border-tertiary` | #e5e5e5 | #262626 | The edge of an outline surface or control |
+| `--color-focus-tertiary` | #155dfc | #51a2ff | The focus ring around a control |
+
+**accent**: checked, on, current
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-accent` | #1143e2 (7.17:1 on page, 6.59:1 on tint) | #51a2ff (7.5:1 on page, 5.6:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-accent` | #eff6ff | #162456 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-accent` | #dbeafe | #192c6b | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-accent` | #bedbff | #1a3077 | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-accent` | #155dfc | #155dfc | The background of a filled component |
+| `--color-bg-filled-hover-accent` | #1447e6 | #1447e6 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-accent` | #193cb8 | #193cb8 | The hue of the pressed step on a filled component |
+| `--color-text-filled-accent` | #ffffff (5.24:1 on fill) | #ffffff (5.24:1 on fill) | Text and icons on the filled background |
+| `--color-border-accent` | #8ec5ff | #1447e6 | The edge of an outline surface or control |
+| `--color-focus-accent` | #155dfc | #51a2ff | The focus ring around a control |
+
+**success**: done, paid, healthy
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-success` | #006c48 (6.48:1 on page, 6.15:1 on tint) | #00d492 (10.21:1 on page, 7.83:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-success` | #ecfdf5 | #002c22 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-success` | #d0fae5 | #004f3b | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-success` | #a4f4cf | #00543e | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-success` | #007a55 | #007a55 | The background of a filled component |
+| `--color-bg-filled-hover-success` | #006045 | #006045 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-success` | #004f3b | #004f3b | The hue of the pressed step on a filled component |
+| `--color-text-filled-success` | #d0fae5 (4.72:1 on fill) | #d0fae5 (4.72:1 on fill) | Text and icons on the filled background |
+| `--color-border-success` | #5ee9b5 | #007a55 | The edge of an outline surface or control |
+| `--color-focus-success` | #009966 | #00d492 | The focus ring around a control |
+
+**danger**: errors, overdue, delete
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-danger` | #b10000 (7.31:1 on page, 6.43:1 on tint) | #ff6467 (6.85:1 on page, 5.59:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-danger` | #ffecec | #460809 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-danger` | #ffe2e2 | #580c0e | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-danger` | #ffc9c9 | #600f10 | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-danger` | #e7000b | #e7000b | The background of a filled component |
+| `--color-bg-filled-hover-danger` | #c10007 | #c10007 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-danger` | #9f0712 | #9f0712 | The hue of the pressed step on a filled component |
+| `--color-text-filled-danger` | #ffffff (4.76:1 on fill) | #ffffff (4.76:1 on fill) | Text and icons on the filled background |
+| `--color-border-danger` | #ffa2a2 | #c10007 | The edge of an outline surface or control |
+| `--color-focus-danger` | #e7000b | #ff6467 | The focus ring around a control |
+
+**warning**: needs attention soon
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-warning` | #844600 (7.34:1 on page, 7.08:1 on tint) | #ffb900 (11.49:1 on page, 8.42:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-warning` | #fffbeb | #432004 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-warning` | #fef3c6 | #733e0a | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-warning` | #fee685 | #7c430d | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-warning` | #ffd230 | #ffd230 | The background of a filled component |
+| `--color-bg-filled-hover-warning` | #ffb900 | #ffb900 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-warning` | #fe9a00 | #fe9a00 | The hue of the pressed step on a filled component |
+| `--color-text-filled-warning` | #461901 (10.36:1 on fill) | #461901 (10.36:1 on fill) | Text and icons on the filled background |
+| `--color-border-warning` | #ffd230 | #a65f00 | The edge of an outline surface or control |
+| `--color-focus-warning` | #a65f00 | #ffb900 | The focus ring around a control |
+
+**info**: tips and work in progress
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-info` | #006888 (6.29:1 on page, 6.05:1 on tint) | #00d3f2 (10.93:1 on page, 7.4:1 on tint) | Text and icons of an outline or ghost component |
+| `--color-bg-info` | #ecfeff | #053345 | The background of an outline surface, such as a `Card` |
+| `--color-bg-hover-info` | #cefafe | #104e64 | The hue of the step under the pointer on an outline or ghost component |
+| `--color-bg-active-info` | #a2f4fd | #0c546b | The hue of the pressed step on an outline or ghost component |
+| `--color-bg-filled-info` | #007595 | #007595 | The background of a filled component |
+| `--color-bg-filled-hover-info` | #005f78 | #005f78 | The hue of the step under the pointer on a filled component |
+| `--color-bg-filled-active-info` | #104e64 | #104e64 | The hue of the pressed step on a filled component |
+| `--color-text-filled-info` | #cefafe (4.7:1 on fill) | #cefafe (4.7:1 on fill) | Text and icons on the filled background |
+| `--color-border-info` | #53eafd | #007595 | The edge of an outline surface or control |
+| `--color-focus-info` | #0092b8 | #00d3f2 | The focus ring around a control |
+
+The neutral appearances draw their focus ring in blue from their own focus tokens (`--color-focus-primary`, `--color-focus-secondary` and `--color-focus-tertiary`), not from the accent. Text on a filled surface has its own tokens (`--color-text-filled-*`): near-white on the neutral fills, white on accent and danger, a light tint of the appearance on success and info, and a dark brown (amber-950) on the amber warning fill. In dark mode a filled primary Button inverts to a light fill with dark text.
 
 Most pressable parts take only the hue and direction of their hover and pressed colors from the hover and active tokens, and step from their own resting color, so the pressed step goes on from the hover step. A few components still paint the tokens as written, so keep them at 4.5:1 against the text on them: [CSS variables](/docs/customization/css-variables#where-the-hover-and-pressed-tokens-are-painted) lists where.
 
 The outline `primary` `Input`, `Textarea` and `Select` paint `--color-bg-form`, and so do the `Checkbox` and `Radio` box and the outline or ghost `Switch` track. An app that sets `--color-bg-primary` to recolor those fields sets `--color-bg-form` too.
 
+### Link, field and toggle tokens
+
+Links, fields, toggles, dividers and the raised background of dark mode have tokens of their own, outside the eight appearances.
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-text-link` | #155dfc (5.24:1 on page) | #51a2ff (7.5:1 on page) | The text of a `Link`, apart from the accent |
+| `--color-text-filled-link` | #dbeafe | #eff6ff | Link text on a filled surface, for your own elements: a `Link` on a fill takes the fill's text color |
+| `--color-bg-raised` | #ffffff | #171717 | A primary `Card`, `Modal`, `Popup`, the open `Select` list and an outline `Button` in dark mode. Light mode leaves it unset, so they take the page color |
+| `--color-bg-form` | #ffffff | #0a0a0a | An outline `primary` `Input`, `Textarea` and `Select`, the box of a `Checkbox` or `Radio` and the track of an outline or ghost `Switch` |
+| `--color-border-form` | #737373 | #7a7a7a | The 3:1 line of an outline `Input`, `Textarea` or `Select` in a neutral appearance |
+| `--color-border-toggle` | #737373 | #737373 | The 3:1 edge of an unchecked `Checkbox`, `Radio` or `Switch`, and the knob of an outline `Switch` |
+| `--color-bg-toggle` | #737373 | #646464 | The track of a filled `Switch` (the default) while it is off |
+| `--color-bg-toggle-knob` | #ffffff | #d4d4d4 | The knob of a filled `Switch` |
+| `--color-divider-segment` | #d4d4d4 | #333333 | The divider between the segments of a `SegmentedControl` |
+| `--color-divider-filled` | #ffffff at 15% | #a1a1a1 at 35% | Dividers and table row rules on a filled surface |
+
 ### Role tokens for your own elements
 
 A page's own elements can read the colors the components paint by what they are, not by appearance. Each resolves in the scheme around it (a dark subtree, a `"system"` region) and under `prefers-contrast: more`.
 
-| Token | What it is |
-|-------|-----------|
-| `--color-surface` | The page, a primary `Section` |
-| `--color-surface-raised`, `--color-surface-overlay` | A primary `Card`; a `Popup`, Menu dropdown or `Modal` (one step lighter than the page in dark mode) |
-| `--color-ink`, `--color-ink-secondary`, `--color-ink-tertiary` | Primary, secondary and tertiary text |
-| `--color-ink-placeholder` | The placeholder of an outline or read-only `primary` field (the default `Input`), and of a ghost one off a fill. Other fields mix their own text color a step toward their surface |
-| `--color-line`, `--color-line-strong` | A `Divider`; the edge of an unchecked `Checkbox`, `Radio` or `Switch` |
-| `--color-selected`, `--color-on-selected` | A checked accent `Checkbox` and its mark |
-| `--color-chart-1` to `--color-chart-8` | A copy of the series colors of `@vaneui/charts`, light and dark |
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-surface` | #ffffff | #0a0a0a | The page, a primary `Section` |
+| `--color-surface-raised` | #ffffff | #171717 | A primary `Card`, one step lighter than the page in dark mode |
+| `--color-surface-overlay` | #ffffff | #171717 | A `Popup`, Menu dropdown or `Modal`, one step lighter than the page in dark mode |
+| `--color-ink` | #0a0a0a (19.79:1 on surface) | #fafafa (18.96:1 on surface) | Primary text |
+| `--color-ink-secondary` | #525252 (7.81:1 on surface) | #bebebe (10.65:1 on surface) | Secondary text |
+| `--color-ink-tertiary` | #646464 (5.91:1 on surface) | #a1a1a1 (7.66:1 on surface) | Tertiary text |
+| `--color-ink-placeholder` | #525252 (7.81:1 on surface) | #bebebe (10.65:1 on surface) | The placeholder of an outline or read-only `primary` field (the default `Input`) |
+| `--color-line` | #e5e5e5 | #262626 | The line of a `Divider` and the edge of a primary `Card` |
+| `--color-line-strong` | #737373 | #737373 | The edge of an unchecked `Checkbox`, `Radio` or `Switch` |
+| `--color-selected` | #155dfc | #155dfc | A checked accent `Checkbox` |
+| `--color-on-selected` | #ffffff (5.24:1 on selected) | #ffffff (5.24:1 on selected) | The mark of a checked accent `Checkbox` |
+
+`--color-chart-1` to `--color-chart-8` are a copy of the [series colors of `@vaneui/charts`](/docs/foundations/chart-colors), light and dark, for your own elements.
+
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-chart-1` | #155dfc | #2b7fff | Series 1, for your own elements; follows `--seed-accent` |
+| `--color-chart-2` | #ff6900 | #f54900 | Series 2, for your own elements |
+| `--color-chart-3` | #00bba7 | #009689 | Series 3, for your own elements |
+| `--color-chart-4` | #fe9a00 | #e17100 | Series 4, for your own elements |
+| `--color-chart-5` | #f6339a | #f6339a | Series 5, for your own elements |
+| `--color-chart-6` | #00a63e | #00a63e | Series 6, for your own elements |
+| `--color-chart-7` | #7f22fe | #8e51ff | Series 7, for your own elements |
+| `--color-chart-8` | #e7000b | #fb2c36 | Series 8, for your own elements |
 
 In a Tailwind v4 build they are utilities too: `bg-surface-raised`, `text-ink-secondary`, `border-line`, `bg-chart-3`.
 
@@ -138,7 +306,7 @@ The ratios here are WCAG 2 ratios, the measure WCAG 2.2 uses.
 - **Value text** (a field's value, labels, body text) reaches 4.5:1 in every appearance and variant at rest, under the pointer and when pressed, on the light page, the dark page and a dark Card. The same holds for any seed.
 - **Placeholders** are lighter than the value on purpose, and some fall under 4.5:1. The [Input](/docs/form-components/input#variants) page has the details. Give every field a visible label with `Field` or `Label`.
 - **Edges and focus rings** reach 3:1: the edges of `Checkbox`, `Radio` and `Switch`, the line of an outline field, and the focus ring against the page. A `ghost` field paints no edge, so use it for inline editing only.
-- **`prefers-contrast: more`** darkens secondary and tertiary text and strengthens borders and the track of a `Switch` that is off.
+- **`prefers-contrast: more`** makes secondary and tertiary text a step stronger (darker in light mode, lighter in dark mode) and strengthens borders and the track of a `Switch` that is off.
 
 Check your own pairings with the [contrast checker](/tools/contrast-checker). The [Checking Color Contrast in Light and Dark Mode](/docs/guides/color-contrast-light-dark) guide has the thresholds and the formula.
 
@@ -147,6 +315,7 @@ Check your own pairings with the [contrast checker](/tools/contrast-checker). Th
 - For the whole app, see [CSS variables](/docs/customization/css-variables).
 - For both schemes, declare a `light-dark()` pair as described in [Dark mode](/docs/customization/dark-mode#changing-a-color-in-both-schemes).
 - For defaults per component, such as filled Buttons everywhere, use [ThemeProvider defaults](/docs/customization/theme-defaults).
+- To start from one brand color, the [Theme Generator](/tools/theme-generator) builds a light and dark palette from it and exports the tokens, and the [OKLCH Converter](/tools/oklch-converter) turns a hex value into the OKLCH the tokens use.
 - For design tools and token pipelines, `@vaneui/ui/tokens.json` holds the colors of both schemes in the Design Tokens (DTCG) format (see [CSS variables](/docs/customization/css-variables#design-tokens-file)).
 
 ## Typography
@@ -165,38 +334,38 @@ Three CSS variables hold the font families. Changing one changes every component
 
 Each size prop sets a unitless `--fs-unit`. The font size is `--fs-unit` times `--fs-base`, and `--fs-base` is half of `--spacing` (0.25rem), so one unit is 2px. `<Text>` at `md` has `--fs-unit: 8`, which is 16px.
 
-### Font size by component
+### Font size and line height by component
 
-| Component | `xs` | `sm` | `md` | `lg` | `xl` |
-|-----------|------|------|------|------|------|
-| `Text` | 12px | 14px | 16px | 18px | 20px |
-| `Title` | 14px | 16px | 18px (16px mobile) | 20px (18px mobile) | 24px, 22px tablet, 20px mobile |
-| `SectionTitle` | 16px | 18px (16px mobile) | 20px (18px mobile) | 30px, 28px tablet, 24px mobile | 36px, 32px tablet, 28px mobile |
-| `PageTitle` | 20px (18px mobile) | 24px, 22px tablet, 20px mobile | 30px, 28px tablet, 24px mobile | 48px, 40px tablet, 32px mobile | 60px, 48px tablet, 36px mobile |
+Each row is one step of the type scale, set with the real component at the size it renders for your screen. Next to it (under it on a phone) are the components and sizes that share the step, then the size and line height in pixels on a desktop, a tablet (below 1024px) and a phone (below 768px), with your screen's width marked. The weight and the letter spacing come last. The line height is a ratio of the font size, so it scales with it.
 
-Tablet means below 1024px and mobile means below 768px. A cell with one value is the same at every width.
+Font size and line height in px (`size/line height`). Tablet is below 1024px and phone below 768px.
 
-### Line height by component
-
-Line height is a ratio of the font size. The pixel values in parentheses are for desktop.
-
-| Component | `xs` | `sm` | `md` | `lg` | `xl` |
-|-----------|------|------|------|------|------|
-| `Text` | 1.33 (16px) | 1.43 (20px) | 1.5 (24px) | 1.56 (28px) | 1.4 (28px) |
-| `Title` | 1.43 (20px) | 1.5 (24px) | 1.56 (28px) | 1.4 (28px) | 1.33 (32px) |
-| `SectionTitle` | 1.5 (24px) | 1.56 (28px) | 1.4 (28px) | 1.2 (36px) | 1.11 (40px) |
-| `PageTitle` | 1.4 (28px) | 1.33 (32px) | 1.2 (36px) | 1.1 | 1.05 |
-
-`SectionTitle` has a letter spacing of -0.022em and `PageTitle` of -0.025em, at every size.
+| Style | Desktop | Tablet | Phone | Weight | Letter spacing |
+| --- | --- | --- | --- | --- | --- |
+| `PageTitle xl` | 60/63 | 48/50.4 | 36/37.8 | 600 | -0.025em |
+| `PageTitle lg` | 48/52.8 | 40/44 | 32/35.2 | 600 | -0.025em |
+| `SectionTitle xl` | 36/40 | 32/35.6 | 28/31.1 | 600 | -0.022em |
+| `SectionTitle lg` | 30/36 | 28/33.6 | 24/28.8 | 600 | -0.022em |
+| `PageTitle md` | 30/36 | 28/33.6 | 24/28.8 | 600 | -0.025em |
+| `Title xl` | 24/32 | 22/29.3 | 20/26.7 | 600 | 0 |
+| `PageTitle sm` | 24/32 | 22/29.3 | 20/26.7 | 600 | -0.025em |
+| `Text xl` | 20/28 | 20/28 | 20/28 | 400 | 0 |
+| `Title lg` | 20/28 | 20/28 | 18/25.2 | 600 | 0 |
+| `SectionTitle md` | 20/28 | 20/28 | 18/25.2 | 600 | -0.022em |
+| `PageTitle xs` | 20/28 | 20/28 | 18/25.2 | 600 | -0.025em |
+| `Text lg` | 18/28 | 18/28 | 18/28 | 400 | 0 |
+| `Title md` | 18/28 | 18/28 | 16/24.9 | 600 | 0 |
+| `SectionTitle sm` | 18/28 | 18/28 | 16/24.9 | 600 | -0.022em |
+| `Text md` | 16/24 | 16/24 | 16/24 | 400 | 0 |
+| `Title sm` | 16/24 | 16/24 | 16/24 | 600 | 0 |
+| `SectionTitle xs` | 16/24 | 16/24 | 16/24 | 600 | -0.022em |
+| `Text sm` | 14/20 | 14/20 | 14/20 | 400 | 0 |
+| `Title xs` | 14/20 | 14/20 | 14/20 | 600 | 0 |
+| `Text xs` | 12/16 | 12/16 | 12/16 | 400 | 0 |
 
 ### Control text and height
 
-| Control size | `xs` | `sm` (default) | `md` | `lg` | `xl` |
-|--------------|------|----------------|------|------|------|
-| Text | 12px | 14px | 14px | 14px | 16px |
-| Height | 24px | 32px | 36px | 40px | 48px |
-
-This covers `Button`, `IconButton`, `Input`, `Textarea` and `Select`. A `Textarea` is taller than the height shown, because it starts at three lines.
+[Control heights](#control-heights) shows the height and text size of each control size. These cover `Button`, `IconButton`, `Input`, `Textarea` and `Select`. A `Textarea` is taller than that height, because it starts at three lines.
 
 ### Panel scale
 
@@ -291,34 +460,40 @@ See [CSS variables](/docs/customization/css-variables), [theme defaults](/docs/c
 
 ### Steps by size
 
-Desktop values.
+Padded surfaces step down on tablets and phones without a prop.
 
-| What | `xs` | `sm` | `md` | `lg` | `xl` |
-|------|------|------|------|------|------|
-| Gap in `Row`, `Col`, `Stack`, `Card`, `Grid2` to `Grid6` | 8px | 12px | 16px | 24px | 32px |
-| Padding of `Card` and `Modal` | 12px | 16px | 24px | 32px | 40px |
-| Padding of `Popup` and `Alert` | 8px | 12px | 16px | 20px | 24px |
-| Padding of `Stack` | 8px | 12px | 16px | 24px | 32px |
-| Padding of `Section` | 24px | 36px | 48px | 72px | 96px |
-| Gap in `Section` | 16px | 24px | 32px | 48px | 64px |
-| Icon to label gap in a `Button` | 4px | 6px | 6px | 8px | 8px |
+`--spacing` is 4px, and every padding, gap and size is a step of it, named by the multiplier.
 
-The parts of a `Card` or `Modal` pad on the `Card` curve, and an `Accordion` row takes the same inline padding.
+| Step | px | CSS |
+| --- | --- | --- |
+| 1 | 4px | `calc(var(--spacing) * 1)` |
+| 2 | 8px | `calc(var(--spacing) * 2)` |
+| 3 | 12px | `calc(var(--spacing) * 3)` |
+| 4 | 16px | `calc(var(--spacing) * 4)` |
+| 5 | 20px | `calc(var(--spacing) * 5)` |
+| 6 | 24px | `calc(var(--spacing) * 6)` |
+| 8 | 32px | `calc(var(--spacing) * 8)` |
+| 10 | 40px | `calc(var(--spacing) * 10)` |
+| 12 | 48px | `calc(var(--spacing) * 12)` |
+| 16 | 64px | `calc(var(--spacing) * 16)` |
+| 20 | 80px | `calc(var(--spacing) * 20)` |
+| 24 | 96px | `calc(var(--spacing) * 24)` |
 
-### Padding on smaller screens
+Steps by size, in px at desktop · tablet (below 1024px) · phone (below 768px):
 
-Padded surfaces step down without a prop.
+| What | Components | `xs` | `sm` | `md` | `lg` | `xl` |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gap of a layout box | `Row`, `Col`, `Stack`, `Card`, `Grid2` to `Grid6` | 8 · 8 · 8 | 12 · 12 · 12 | 16 · 16 · 16 | 24 · 24 · 24 | 32 · 32 · 32 |
+| Padding of a Card or Modal | `Card`, `Modal` | 12 · 12 · 8 | 16 · 16 · 12 | 24 · 20 · 16 | 32 · 24 · 20 | 40 · 32 · 24 |
+| Padding of a Popup or Alert | `Popup`, `Alert` | 8 · 8 · 6 | 12 · 10 · 8 | 16 · 12 · 10 | 20 · 16 · 12 | 24 · 20 · 16 |
+| Padding of a Stack | `Stack` | 8 · 8 · 4 | 12 · 10 · 8 | 16 · 12 · 8 | 24 · 16 · 12 | 32 · 24 · 16 |
+| Padding of a Section | `Section` | 24 · 12 · 8 | 36 · 18 · 12 | 48 · 24 · 16 | 72 · 36 · 24 | 96 · 48 · 32 |
+| Gap in a Section | `Section` | 16 · 12 · 8 | 24 · 18 · 12 | 32 · 24 · 16 | 48 · 36 · 24 | 64 · 48 · 32 |
+| Icon to label gap in a Button | `Button` | 4 · 4 · 4 | 6 · 6 · 6 | 6 · 6 · 6 | 8 · 8 · 8 | 8 · 8 · 8 |
 
-| Padding | `xs` | `sm` | `md` | `lg` | `xl` |
-|---------|------|------|------|------|------|
-| `Card` and `Modal`, below 1024px | 12px | 16px | 20px | 24px | 32px |
-| `Card` and `Modal`, below 768px | 8px | 12px | 16px | 20px | 24px |
-| `Stack`, below 1024px | 8px | 10px | 12px | 16px | 24px |
-| `Stack`, below 768px | 4px | 8px | 8px | 12px | 16px |
-| `Section`, below 1024px (block) | 12px | 18px | 24px | 36px | 48px |
-| `Section`, below 768px (block) | 8px | 12px | 16px | 24px | 32px |
+Padding of a Card or Modal: the parts of a Card or Modal pad on the same curve, and an Accordion row takes its inline padding.
 
-At `lg` and `xl`, the side padding of a `Section` stops at 32px below 1024px and 16px below 768px.
+Padding of a Section: the top and bottom padding. At lg and xl the side padding stops at 32px below 1024px and 16px below 768px.
 
 ### Gaps inside a panel
 
@@ -340,21 +515,29 @@ With `CardHeader`, `CardBody` or `CardFooter` as a direct child, the parts carry
 
 ### Control heights
 
-| Control size | `xs` | `sm` (default) | `md` | `lg` | `xl` |
-|--------------|------|----------------|------|------|------|
-| Height | 24px | 32px | 36px | 40px | 48px |
+The height of a Button, IconButton, field, NavLink, MenuItem and Avatar at each size. A `Button`, an `Input` and a `Select` of one size are the same height.
 
-This covers `Button`, `IconButton`, `Input`, `Select`, `NavLink`, `MenuItem` and `Avatar`. WCAG 2.2 success criterion 2.5.8 sets a minimum target of 24 by 24px.
+| Size | Height | Text size |
+| --- | --- | --- |
+| `xs` | 24px | 12px |
+| `sm` (the default) | 32px | 14px |
+| `md` | 36px | 14px |
+| `lg` | 40px | 14px |
+| `xl` | 48px | 16px |
+
+These heights cover `Button`, `IconButton`, `Input`, `Select`, `NavLink`, `MenuItem` and `Avatar`. WCAG 2.2 success criterion 2.5.8 sets a minimum target of 24 by 24px.
 
 ### Breakpoints
 
 Props apply below a width. The boundary pixel belongs to the larger tier, so at exactly 768px the mobile props are off.
 
-| Breakpoint | Applies below | Props |
-|------------|---------------|-------|
-| `mobile` | 768px | `mobileStack`, `mobileHide`, `mobileShow`, `mobileWFull` |
-| `tablet` | 1024px | `tabletStack`, `tabletHide`, `tabletShow`, `tabletWFull` |
-| `desktop` | 1280px | `laptopStack`, `laptopHide`, `laptopShow`, `laptopWFull` |
+The props act below their breakpoint: `mobileStack` stacks a row on a screen narrower than 768px.
+
+| Breakpoint | Width | Token | Props that act below it |
+| --- | --- | --- | --- |
+| mobile | 768px | `--breakpoint-mobile` | `mobileStack`, `mobileHide`, `mobileShow`, `mobileWFull` |
+| tablet | 1024px | `--breakpoint-tablet` | `tabletStack`, `tabletHide`, `tabletShow`, `tabletWFull` |
+| desktop | 1280px | `--breakpoint-desktop` | `laptopStack`, `laptopHide`, `laptopShow`, `laptopWFull` |
 
 The `laptop*` props are named after the widest screen they reach, the `desktop` breakpoint after the screens that start there. `*Stack` turns a `Row` into a column, `*Hide` hides below the width, `*Show` shows only below it and `*WFull` makes a component full width below it. In your own Tailwind build, import `@vaneui/ui/tokens`, or these props emit no CSS.
 
@@ -428,17 +611,27 @@ A layout component that paints a surface, such as `<Section primary filled>`, st
 
 ### Radius by size
 
-The radius of a `rounded` corner at the default scale. A `squircle` draws 2.4 times this value where the browser supports `corner-shape`.
+The corner radius at the `rounded` shape, at each size:
 
-| Size | Surfaces | `Button` and fields | `Tooltip` |
-|------|----------|---------------------|-----------|
-| `xs` | 8px | 6px | 5px |
-| `sm` | 10px | 8px | 6px |
-| `md` | 12px | 9px | 8px |
-| `lg` | 14px | 10px | 9px |
-| `xl` | 16px | 12px | 11px |
+| Size | Surface (`Card`, `Modal`, `Popup`, `Accordion`) | Control (`Button`, `IconButton`, the fields) |
+| --- | --- | --- |
+| `xs` | 8px | 6px |
+| `sm` | 10px | 8px |
+| `md` | 12px | 9px |
+| `lg` | 14px | 10px |
+| `xl` | 16px | 12px |
 
-Surfaces are `Card`, `Modal`, `Popup` (the Menu dropdown too), `Alert`, `Accordion`, `Img` and the open `Select` list. A control's radius follows its height: a quarter of it on `Button`, `IconButton`, fields, `NavLink` and `MenuItem`.
+The default shape, `squircle`, draws `corner-shape: squircle` at 2.4 times the radius. Browsers without `corner-shape` (Firefox, and Safari before 27.3) draw a squircle exactly like `rounded`.
+
+| Token | Value | What it does |
+| --- | --- | --- |
+| `--br-base` | 4px | The unit a radius multiplies. |
+| `--br-scale` | 1 | Multiplies every corner radius; pill and sharp keep their shape. A control's squircle already reaches half its height at 1, so above about 0.84 the scale changes no control: above 1 it rounds the surfaces only (2 makes them twice as round), below 1 it sharpens everything (0 is square). |
+| `--squircle-scale` | 2.4 | A squircle corner's radius as a multiple of the rounded one, where corner-shape is supported. |
+
+An `Alert` has tighter corners than the other surfaces: 6, 7, 8, 10 and 12px from `xs` to `xl`. A `Tooltip` has its own radius: 5, 6, 8, 9 and 11px.
+
+Surfaces are `Card`, `Modal`, `Popup` (the Menu dropdown too), `Accordion`, `Img` and the open `Select` list. A control's radius follows its height: a quarter of it on `Button`, `IconButton`, fields, `NavLink` and `MenuItem`.
 
 Nested parts that VaneUI builds get a concentric radius:
 
@@ -505,20 +698,30 @@ A `Tooltip` is filled with ink instead of a raised surface. The selected segment
 | `--shadow-color` | `0 0 0` | `0 0 0` | Every shadow, as RGB channels |
 | `--shadow-alpha` | `0.1` | `0.4` | Main shadow layer |
 | `--shadow-alpha-soft` | `0.06` | `0.25` | Soft second layer |
-| `--shadow-ui-xs` to `--shadow-ui-xl` | 1 to 4px offset | deeper alphas | Controls such as `Button`, `Badge`, `Input` |
-| `--shadow-layout-xs` to `--shadow-layout-xl` | 2 to 16px offset | deeper alphas | Surfaces such as `Card`, `Modal`, `Popup` |
+
+The `--shadow-ui-*` steps (controls) and `--shadow-layout-*` steps (surfaces) are drawn in the next section.
 
 The strength of a shadow follows the component's size, not its layer: `<Card lg shadow>` casts a deeper shadow than an `md` `Modal`. `shadowXs` to `shadowXl` fix the step at any size.
 
 ### Elevation tokens for your own elements
 
-| Token | Same shadow as |
-|-------|----------------|
-| `--shadow-raised` | `<Card shadow>` |
-| `--shadow-overlay` | `Popup` and the Menu dropdown |
-| `--shadow-dialog` | `Modal` |
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--shadow-raised` | 0px 6px 12px -3px #000000 at 10%, 0px 2px 4px -1px #000000 at 6% | 0px 6px 12px -3px #000000 at 40%, 0px 2px 4px -1px #000000 at 25% | A `<Card shadow>` at `md`; for your own raised elements |
+| `--shadow-overlay` | 0px 12px 24px -6px #000000 at 10%, 0px 4px 8px -2px #000000 at 6% | 0px 12px 24px -6px #000000 at 40%, 0px 4px 8px -2px #000000 at 25% | A `Popup`, the Menu dropdown, a `Tooltip` and the open `Select` list; for your own floating elements |
+| `--shadow-dialog` | 0px 24px 48px -12px #000000 at 10%, 0px 8px 16px -4px #000000 at 6% | 0px 24px 48px -12px #000000 at 40%, 0px 8px 16px -4px #000000 at 25% | A `Modal`; for your own dialogs |
+| `--shadow-ui-xs` | 0px 1px 2px 0px #000000 at 10% | 0px 1px 2px 0px #000000 at 40% | A control at `xs` with `shadow` (`Button`, `Badge`, `Input`) |
+| `--shadow-ui-sm` | 0px 1px 3px 0px #000000 at 10% | 0px 1px 3px 0px #000000 at 40% | A control at `sm` with `shadow` |
+| `--shadow-ui-md` | 0px 2px 4px -1px #000000 at 10%, 0px 1px 2px 0px #000000 at 6% | 0px 2px 4px -1px #000000 at 40%, 0px 1px 2px 0px #000000 at 25% | A control at `md` with `shadow` |
+| `--shadow-ui-lg` | 0px 3px 6px -1px #000000 at 10%, 0px 1px 2px -1px #000000 at 6% | 0px 3px 6px -1px #000000 at 40%, 0px 1px 2px -1px #000000 at 25% | A control at `lg` with `shadow` |
+| `--shadow-ui-xl` | 0px 4px 8px -2px #000000 at 10%, 0px 2px 3px -1px #000000 at 6% | 0px 4px 8px -2px #000000 at 40%, 0px 2px 3px -1px #000000 at 25% | A control at `xl` with `shadow` |
+| `--shadow-layout-xs` | 0px 2px 4px -1px #000000 at 10%, 0px 1px 2px 0px #000000 at 6% | 0px 2px 4px -1px #000000 at 40%, 0px 1px 2px 0px #000000 at 25% | A surface at `xs` with `shadow` (`Card`, `Modal`, `Popup`) |
+| `--shadow-layout-sm` | 0px 4px 8px -2px #000000 at 10%, 0px 1px 3px -1px #000000 at 6% | 0px 4px 8px -2px #000000 at 40%, 0px 1px 3px -1px #000000 at 25% | A surface at `sm` with `shadow` |
+| `--shadow-layout-md` | 0px 6px 12px -3px #000000 at 10%, 0px 2px 4px -1px #000000 at 6% | 0px 6px 12px -3px #000000 at 40%, 0px 2px 4px -1px #000000 at 25% | A surface at `md` with `shadow` |
+| `--shadow-layout-lg` | 0px 10px 20px -5px #000000 at 10%, 0px 2px 6px -2px #000000 at 6% | 0px 10px 20px -5px #000000 at 40%, 0px 2px 6px -2px #000000 at 25% | A surface at `lg` with `shadow` |
+| `--shadow-layout-xl` | 0px 16px 32px -6px #000000 at 10%, 0px 3px 8px -2px #000000 at 6% | 0px 16px 32px -6px #000000 at 40%, 0px 3px 8px -2px #000000 at 25% | A surface at `xl` with `shadow` |
 
-In a Tailwind v4 build they are utilities too (`shadow-raised`). No component reads them, so setting one restyles nothing of VaneUI's.
+In a Tailwind v4 build the `raised`, `overlay` and `dialog` tokens are utilities too (`shadow-raised`). No component reads them, so setting one restyles nothing of VaneUI's.
 
 ### Sticky header
 
@@ -530,7 +733,7 @@ In a Tailwind v4 build they are utilities too (`shadow-raised`). No component re
 
 `--sticky-top` clears a fixed bar above the header. `--scroll-shadow` sets the shadow that fades in over the first 32px of page scroll (the `md` layout shadow by default). It follows the page scroll, not the moment the header sticks, and needs CSS scroll timelines (Chrome 115, Safari 26, Firefox 159). Without them the header keeps its own shadow.
 
-`sticky` does not stop the header from covering a focused control. Reserve its height on the scrolling element, and use `scroll-padding-bottom` for a bar stuck to the bottom:
+`sticky` does not stop the header from covering a focused control. Reserve its height on the scrolling element with `scroll-padding-top`, and use `scroll-padding-bottom` for a bar stuck to the bottom:
 
 ```css
 html { scroll-padding-top: 4rem; } /* the sticky header's height */
@@ -542,11 +745,13 @@ An open `Modal`, `Overlay` or `Popup` is shown in the browser's top layer as a m
 
 Browsers without the popover API (before Chrome 114, Firefox 125 and Safari 17) stack by `z-index`:
 
-| Token | Default | Used by |
-|-------|---------|---------|
-| `--z-overlay` | `200` | `Overlay` |
-| `--z-modal` | `200` | `Modal` |
-| `--z-popup` | `300` | `Popup`, the Menu dropdown and `Tooltip` |
+The base of each overlay layer; script stacks open overlays from it.
+
+| Token | Value | Layer |
+| --- | --- | --- |
+| `--z-overlay` | 200 | An `Overlay` scrim |
+| `--z-modal` | 200 | A `Modal` |
+| `--z-popup` | 300 | A `Popup`, the Menu dropdown and a `Tooltip` |
 
 ### Your own floating UI above a modal
 
@@ -598,27 +803,23 @@ To turn a shadow on or off for a component everywhere, set `shadow` or `noShadow
 
 How VaneUI components move, the tokens that time them and the code for your own animation. For how to use motion on a screen, see [Motion](/docs/foundations/motion).
 
-### Tokens the components read
+### Duration and timing tokens
 
-| Token | Value | Used by |
-|-------|-------|---------|
-| `--transition-duration` | `200ms` | Every `transition`, the `Overlay`, `Modal` and `Popup` enter and exit, the Accordion height and chevron, the `SegmentedControl` slide, and the `glide` slide (at twice this duration) |
-| `--transition-timing` | `cubic-bezier(0.215, 0.61, 0.355, 1)` (ease-out) | The same places |
+| Token | Duration | Used for |
+| --- | --- | --- |
+| `--transition-duration-fast` | 100ms | A hover, a toggle or a tooltip, for your own animation |
+| `--transition-duration` | 200ms | Every transition of the components: overlays opening and closing, the Accordion, the `SegmentedControl` slide |
+| `--transition-duration-slow` | 300ms | A panel or a sheet that crosses the screen, for your own animation |
 
-The library uses this one duration and curve for what opens and what closes. The `Spinner`, the skeleton pulse and an indeterminate `Progress` loop with their own timing.
+| Token | Curve | Used for |
+| --- | --- | --- |
+| `--transition-timing` | `cubic-bezier(0.215, 0.61, 0.355, 1)` | The ease-out curve every transition of the components runs on |
+| `--transition-timing-enter` | `cubic-bezier(0.215, 0.61, 0.355, 1)` | Something coming in, for your own animation: the same curve as `--transition-timing` |
+| `--transition-timing-exit` | `cubic-bezier(0.4, 0, 1, 1)` | Something leaving, for your own animation: an ease-in |
 
-### Tokens for your own animation
+The components read `--transition-duration` and `--transition-timing`: every `transition`, the `Overlay`, `Modal` and `Popup` enter and exit, the Accordion height and chevron, the `SegmentedControl` slide and the `glide` slide (with no link hovered, focused or current, the pill takes twice the duration and holds its place while it fades). The library uses this one duration and curve for what opens and what closes. The `Spinner`, the skeleton pulse and an indeterminate `Progress` loop with their own timing.
 
-No component reads these.
-
-| Token | Value | For |
-|-------|-------|-----|
-| `--transition-duration-fast` | `100ms` | A hover, a toggle or a tooltip |
-| `--transition-duration-slow` | `300ms` | A panel or a sheet that crosses the screen |
-| `--transition-timing-enter` | Same as `--transition-timing` | Something coming in |
-| `--transition-timing-exit` | `cubic-bezier(0.4, 0, 1, 1)` (ease-in) | Something leaving |
-
-Both stylesheets declare all of them on the root.
+The other four tokens are for your own animation, and no component reads them. Both stylesheets declare all six on the root.
 
 ### What transitions by default
 
