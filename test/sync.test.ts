@@ -1,6 +1,3 @@
-// The sync ships an allow-list of the vaneui repo's agent files. These tests cover the
-// filter (scripts/consumer-docs.ts, run as TypeScript) and the corpus committed in
-// resources/, so contributor material cannot reach the package unnoticed.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
@@ -89,8 +86,7 @@ test("the committed project overview holds exactly the allow-listed sections", (
 });
 
 test("the committed corpus holds no agent file of the vaneui repo that is not on the allow-list", () => {
-  // The docs site's pages have no level 1 heading (their title comes from the site's
-  // metadata); the vaneui repo's CLAUDE.md and rule files open with one.
+  // The docs site's pages have no level 1 heading; the vaneui repo's files open with one.
   const titled = pages.filter((file) => headings(read(file), 1).length > 0).sort();
   assert.deepEqual(titled, ["claude.md", ...CONSUMER_RULE_FILES].sort());
 });

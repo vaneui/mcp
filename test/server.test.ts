@@ -1,5 +1,3 @@
-// Drives the compiled server through a real MCP client over an in-memory transport:
-// tool listing, input validation and the tool results a model sees.
 import { after, before, test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";

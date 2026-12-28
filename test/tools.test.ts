@@ -1,5 +1,4 @@
-// Runs against the compiled dist/ (npm test builds first), so it tests the code
-// that ships; the types come from src/. Node runs this file directly (type stripping).
+// Runs against the compiled dist/, so it tests the code that ships.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

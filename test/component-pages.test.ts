@@ -1,7 +1,3 @@
-// The props sync reads a component's key from the frontmatter of its docs page. These tests
-// cover how a page found in a component directory is classified
-// (scripts/component-pages.ts, run as TypeScript): a guide that sits beside the component
-// pages must not stop a strict sync, and a component page that lost its key still must.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import type * as ComponentPages from "../scripts/component-pages.js";

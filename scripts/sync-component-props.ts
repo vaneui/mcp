@@ -1,51 +1,5 @@
 #!/usr/bin/env node
-// Builds resources/component-props.json: a structured prop / category /
-// default / description snapshot for every documented component.
-//
-// Source of truth (all imported dynamically from the built `@vaneui/ui`
-// sibling repo at ../vaneui/dist/esm/):
-//   - ComponentCategories  -> checks that a page's componentKey is a component
-//   - defaultTheme         -> the theme node of each props table: the categories
-//                             it takes and its defaults
-//   - ComponentKeys        -> which props belong to a given category
-//   - PropDescriptions     -> human-readable description per prop
-//   - DeprecatedKeys       -> old names of renamed props, left out of the rows
-//
-// Component-key resolution: each component MD page in vaneui-web has a
-// frontmatter `componentKey: <camelCaseKey>` line. We collect every MD under
-// vaneui-web/app/docs/data/{basic,form,layout,overlay,typography}-components
-// and map slug = filename-without-.md  ->  componentKey from frontmatter.
-// A page without frontmatter is a guide that sits beside the component pages and is
-// left out (scripts/component-pages.ts).
-//
-// Props tables: a page that documents several components or parts lists its tables
-// in a `propsTables: Name=theme.node, ...` frontmatter line (menu.md:
-// `Menu=menu.popup, MenuItem=menu.item, MenuLabel=menu.label`); any other page has
-// one table for its componentKey. Each table's rows come from its theme node, the
-// way vaneui-web resolves it (app/docs/propTableRows.ts), so the rows match the
-// tables on vaneui.com.
-//
-// Output: resources/component-props.json with shape
-//   {
-//     "<slug>": [
-//       { prop, category, isDefault, description, isCommon, component? },
-//       ...
-//     ],
-//     ...
-//   }
-// `component` names the table a row belongs to (`MenuItem`); only the rows of a
-// page with `propsTables` carry it.
-//
-// Flags:
-//   --strict   Exit 1 if vaneui or vaneui-web is missing, if vaneui's dist
-//              hasn't been built, if a page has frontmatter without a componentKey,
-//              or if a componentKey doesn't exist in @vaneui/ui's ComponentCategories.
-//
-// Env:
-//   VANEUI_PATH       Override the vaneui sibling location (default ../vaneui).
-//   VANEUI_WEB_PATH   Override the vaneui-web sibling location (default ../vaneui-web).
-//
-// Node 24 runs this TypeScript file directly (type stripping), no build step needed.
+// Builds resources/component-props.json from the built @vaneui/ui and the frontmatter of vaneui-web's pages.
 
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join, resolve, basename } from "node:path";
@@ -53,8 +7,6 @@ import { readFile, readdir, access, writeFile, mkdir } from "node:fs/promises";
 import type { ComponentPropRow } from "../src/tools.js";
 import { classifyComponentDirPage, parsePropsTables, resolveThemeNode, type PropsTable } from "./component-pages.ts";
 
-// The parts of the built @vaneui/ui dist this script reads. Typed loosely: the
-// checks in main() catch a dist that lacks them.
 type KeyLists = Record<string, readonly string[] | undefined>;
 
 interface VaneuiIndexModule {
@@ -96,9 +48,7 @@ const WEB_ROOT = process.env.VANEUI_WEB_PATH
 
 const STRICT = process.argv.includes("--strict");
 
-// Categories documented once on the common-props page instead of on every
-// component page. Read from vaneui-web/app/docs/commonCategories.ts so the
-// split matches the props tables on vaneui.com.
+// Categories that vaneui.com documents once, on the common-props page.
 async function readCommonCategories(webRoot: string): Promise<Set<string>> {
   const path = join(webRoot, "app", "docs", "commonCategories.ts");
   const text = await readFile(path, "utf8");
@@ -135,8 +85,6 @@ function fail(msg: string): void {
   console.warn(msg);
 }
 
-// Walk vaneui-web/app/docs/data/{component-dirs}/*.md and return an array of
-// { slug, componentKey, srcPath } objects.
 async function collectComponentMd(webRoot: string): Promise<ComponentMd[]> {
   const result: ComponentMd[] = [];
   const dataRoot = join(webRoot, "app", "docs", "data");
@@ -184,9 +132,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  // The `@vaneui/ui` package only exposes prop metadata via its built ESM
-  // output. We import the explicit dist file rather than the package name so
-  // the script works without npm-linking.
+  // Imports the dist file by path, so the script works without linking the package.
   const vaneuiEsm = join(REPO_ROOT, "dist", "esm", "index.mjs");
   const vaneuiPropsEsm = join(REPO_ROOT, "dist", "esm", "components", "ui", "props", "index.mjs");
   if (!(await pathExists(vaneuiEsm)) || !(await pathExists(vaneuiPropsEsm))) {

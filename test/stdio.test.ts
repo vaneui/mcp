@@ -1,5 +1,3 @@
-// Starts the built server the way a client does (`node dist/server.js` over stdio) and
-// calls its tools, so it covers the code and the corpus that ship.
 import { after, before, test } from "node:test";
 import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";

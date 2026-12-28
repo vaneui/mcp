@@ -256,9 +256,13 @@ npm start           # run the built server over stdio
 
 Point a client at the local build with `node /absolute/path/to/vaneui-mcp/dist/server.js` as the command.
 
+### Comments
+
+A comment is one line of at most 120 characters and says only why, when the code cannot. Make the code clear first: a better name, a small function. A JSDoc has one line for its text and one per tag. `npm run check:comments` (part of `npm test`) fails on a longer one.
+
 ### Testing
 
-`npm test` compiles `src/`, type-checks the whole repo and runs the tests in `test/` with `node --test` against the compiled `dist/` and the committed `resources/`. They cover search ranking, page parsing, the three tools through a real MCP client (in memory and over stdio against `dist/server.js`), the sync allow-list and the declared Node range.
+`npm test` compiles `src/`, type-checks the whole repo, checks the comments and runs the tests in `test/` with `node --test` against the compiled `dist/` and the committed `resources/`. They cover search ranking, page parsing, the three tools through a real MCP client (in memory and over stdio against `dist/server.js`), the sync allow-list and the declared Node range.
 
 `.github/workflows/test.yml` runs `npm ci` and `npm test` on every pull request and on pushes to `main`.
 

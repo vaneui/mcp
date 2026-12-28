@@ -1,41 +1,5 @@
 #!/usr/bin/env node
-// Copies VaneUI markdown docs into mcp/resources/.
-//
-// Sources (both required — MD-first docs are now authored directly):
-//   1. The sibling `vaneui/` repo (CLAUDE.md + .claude/rules/*.md) — the parts
-//      written for people who use the library: an allow-list of rule files
-//      and of CLAUDE.md sections, kept in consumer-docs.ts.
-//   2. The sibling `vaneui-web/` repo (app/docs/data/**.md) — narrative guides
-//      AND per-component reference (one .md per component, with frontmatter).
-//
-// Each allow-listed vaneui rule file is copied verbatim into resources/ keyed
-// by basename; CLAUDE.md keeps only its allow-listed sections. Rule files and
-// sections that are not on the allow-list are left out and named in the log.
-// Each vaneui-web page is written with its `{% include "x.md" %}` tags expanded
-// through vaneui-web's own helper (lib/docs/includes.mjs, which needs that
-// checkout's node_modules), and each `reference` fence, which the site draws with
-// components, is written as the tables of its data, through the function behind
-// the site's own `.md` pages (lib/reference/markdown.ts). So a resource holds the
-// page as vaneui.com renders it. Files and directories whose name starts with `_` are partials that pages
-// include, never pages, so they get no resource of their own.
-// Filenames are globally unique across categories, so the corpus is flat:
-// `resources/button.md`, `resources/installation.md`, `resources/common-props.md`,
-// etc. The MCP URI for each is `vaneui://docs/<basename-without-.md>`.
-//
-// Flags:
-//   --strict   Exit 1 if any source root is missing, if no MD files are
-//              found in either source, or if an allow-listed rule file or
-//              CLAUDE.md section is gone (renamed upstream). Used by
-//              `prepublishOnly` so we never ship a tarball with partial docs.
-//
-// Env:
-//   VANEUI_PATH       Absolute or relative path to the vaneui checkout.
-//                     Defaults to `../vaneui` (sibling of the vaneui-mcp repo).
-//   VANEUI_WEB_PATH   Absolute or relative path to the vaneui-web checkout.
-//                     Defaults to `../vaneui-web` (sibling of the vaneui-mcp repo).
-//
-// Run via: npm run sync  (lenient)  or  npm run sync:strict  (strict). Node 24
-// runs this TypeScript file directly (type stripping), no build step needed.
+// Copies the docs from vaneui and vaneui-web into resources/. --strict fails when a source is missing.
 import { createRequire } from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join, resolve, basename } from "node:path";
@@ -43,14 +7,12 @@ import { mkdir, copyFile, rm, readdir, access, writeFile } from "node:fs/promise
 import { readFileSync, type Dirent } from "node:fs";
 import { CONSUMER_CLAUDE_SECTIONS, CONSUMER_RULE_FILES, keepSections, selectFiles } from "./consumer-docs.ts";
 
-// The part of vaneui-web's lib/docs/includes.mjs this script calls. It returns
-// null when the file does not exist.
+// The part of vaneui-web's lib/docs/includes.mjs used here. It returns null for a missing file.
 interface IncludesHelper {
   readDocMarkdown(file: string, options: { dataDir: string }): string | null;
 }
 
-// The part of vaneui-web's lib/reference/markdown.ts this script calls. It throws
-// for a fence that names no block.
+// The part of vaneui-web's lib/reference/markdown.ts used here. It throws for an unknown block.
 interface ReferenceHelper {
   expandReferenceFences(markdown: string): string;
 }
@@ -95,8 +57,7 @@ function fail(msg: string): void {
   console.warn(msg);
 }
 
-// Recursively collect all *.md files under `dir`. With `skipPartials`, files
-// and directories whose name starts with `_` are left out.
+// With `skipPartials`, names that start with `_` are left out.
 async function collectMd(dir: string, { skipPartials = false }: { skipPartials?: boolean } = {}): Promise<string[]> {
   const out: string[] = [];
   let entries: Dirent[];
@@ -118,10 +79,7 @@ async function collectMd(dir: string, { skipPartials = false }: { skipPartials?:
   return out;
 }
 
-// Copy a list of source MD files into resources/. Detects duplicate basenames
-// across the input list and aborts (in strict mode) so a silent overwrite never
-// happens. With `read`, each file's text comes from `read(path)` instead of a
-// plain copy.
+// Two files with the same name are an error with --strict, because one would overwrite the other.
 async function syncMd(rootLabel: string, files: string[], read?: ReadMarkdown): Promise<number> {
   const seen = new Map<string, string>(); // dest basename -> source path
   let written = 0;
@@ -143,8 +101,7 @@ async function syncMd(rootLabel: string, files: string[], read?: ReadMarkdown): 
   return written;
 }
 
-// vaneui-web's reference helper is TypeScript written for its bundler (imports
-// without extensions), which Node cannot load, so it goes through that checkout's tsx.
+// Goes through tsx: the helper's imports have no extensions, which Node cannot load.
 async function loadReferenceHelper(): Promise<ReferenceHelper["expandReferenceFences"]> {
   const helper = join(WEB_ROOT, "lib", "reference", "markdown.ts");
   if (!(await pathExists(helper))) {
@@ -215,8 +172,6 @@ async function main(): Promise<void> {
   if (webFiles.length === 0) {
     fail(`[sync] vaneui-web: no markdown files found under ${webDocsRoot}`);
   }
-  // vaneui-web's include helper resolves @vaneui/md/include from its own
-  // node_modules. A missing include throws, which stops the sync.
   const includesHelper = join(WEB_ROOT, "lib", "docs", "includes.mjs");
   const expandReferenceFences = await loadReferenceHelper();
   let readPage: ReadMarkdown | undefined;

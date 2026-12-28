@@ -6,11 +6,7 @@ export const MAX_QUERY_LENGTH = 500;
 /** Longest `slug` or `section` get_doc and get_component_props accept, in characters. */
 export const MAX_NAME_LENGTH = 200;
 
-/**
- * How long a regex search may run, in milliseconds. A pattern that backtracks without end,
- * such as `(\w+\s?)+$X`, would otherwise hold the server's only thread, so no other call
- * would get an answer.
- */
+/** Stops a pattern such as `(\w+\s?)+$X`, which would block the server's only thread. */
 export const REGEX_TIME_LIMIT_MS = 1000;
 
 /** Longest part of a caller's input an error message repeats. */

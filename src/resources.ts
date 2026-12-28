@@ -19,9 +19,6 @@ export interface DocEntry {
   description: string;
 }
 
-// Convert a slug like "icon-button" or "common-props" to "Icon Button" /
-// "Common Props". A slug like "claude" becomes "Claude". Numeric tails
-// (grid2 -> "Grid2") are preserved.
 function titleCase(slug: string): string {
   return slug
     .split("-")
@@ -34,8 +31,7 @@ function loadDocsFromDisk(): DocEntry[] {
   try {
     files = readdirSync(RESOURCES_DIR);
   } catch {
-    // Resources dir missing — surface a clean empty list. ensureResourcesDir()
-    // will produce a more helpful error when the server actually starts.
+    // ensureResourcesDir() reports the missing folder when the server starts.
     return [];
   }
   return files

@@ -46,11 +46,7 @@ function outline(doc: ParsedDoc): string {
   return out.join("\n");
 }
 
-/**
- * One docs page for an agent. With only a slug: the page's intro and the list of its
- * sections. With a section id (or its heading text): that section with its subsections.
- * A `#fragment` on the slug names the section when `section` is not given.
- */
+/** Without a section it returns the intro and the list of sections; a `#fragment` on the slug names one. */
 export async function getDoc(args: GetDocArgs): Promise<string> {
   const reference = (args.slug ?? "").trim();
   if (!reference) throw new Error("`slug` must be a non-empty string.");

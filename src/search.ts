@@ -106,11 +106,7 @@ const STOPWORDS = new Set([
   "which", "why", "with",
 ]);
 
-/**
- * Cuts a plain English word back to the part its other forms share, so `defaults` finds
- * `default` and `trapping` finds `traps`. Identifiers (`themeDefaults`, `--fs-unit`) are
- * never passed here.
- */
+/** Cuts a plain English word to its stem, so `defaults` finds `default`. Not for identifiers. */
 function stem(word: string): string {
   if (word.length < 5) return word;
   let base = word;
@@ -160,12 +156,7 @@ function count(haystack: string, needle: string, max: number): number {
   return found;
 }
 
-/**
- * Ranks sections for a plain-text query. Each word counts by where it is found: the
- * section heading most, then the page title, the parent headings and the section text.
- * Rare words weigh more than common ones, and a query found as a whole phrase adds to
- * the score. A query in quotes counts as complete only where the phrase is.
- */
+/** Ranks sections by where each word is found, how rare it is, and whether the whole phrase matches. */
 function termMatcher(query: string, entries: IndexedSection[]): Matcher {
   const phrase = lower(query.replace(/^["'`\s]+|["'`\s]+$/g, ""));
   // A query in quotes asks for the words in that order: only a section with the phrase is complete.
@@ -316,12 +307,7 @@ function toHit(entry: IndexedSection, matcher: Matcher): SearchHit {
   };
 }
 
-/**
- * Searches the corpus section by section and returns the best matches first: sections
- * that hold every word of the query before sections that hold some, then sections of a
- * page the query names, then by score, then in corpus order. At most `MAX_PER_PAGE`
- * sections of one page are returned.
- */
+/** Sections with every word come first, then sections of a page the query names, then by score. */
 export async function searchDocs(args: SearchArgs): Promise<SearchResult> {
   const query = (args.query ?? "").trim();
   if (!query) {
@@ -345,8 +331,7 @@ export async function searchDocs(args: SearchArgs): Promise<SearchResult> {
   }
   const matcher = regexMatcher(pattern);
   try {
-    // The search runs under a watchdog: a pattern that backtracks without end stops with an
-    // error instead of holding the thread every other call waits on.
+    // The timeout stops a pattern that backtracks without end.
     return vm.runInNewContext("search()", { search: () => rank(entries, matcher, limit) }, { timeout: REGEX_TIME_LIMIT_MS }) as SearchResult;
   } catch (err) {
     if ((err as { code?: unknown } | null)?.code === "ERR_SCRIPT_EXECUTION_TIMEOUT") {

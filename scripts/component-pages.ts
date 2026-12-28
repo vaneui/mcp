@@ -1,15 +1,6 @@
-// Which pages of a docs component directory describe a component.
-//
-// A component page opens with a frontmatter block that names its `componentKey`. A guide
-// that lives beside the component pages (form-components/forms.md) has no frontmatter: it
-// documents no single component, so there are no props to extract from it. A page that has
-// frontmatter but no `componentKey` is a component page with the line left out, and the
-// sync reports it.
+// A page with frontmatter but no `componentKey` is reported; a page without frontmatter is a guide.
 
-/**
- * Lightweight YAML frontmatter parser: the simple `key: value` lines of the leading
- * `---\n...\n---\n` block. Sufficient for the docs pages' schema.
- */
+/** Reads only the simple `key: value` lines that the docs pages use. */
 export function parseFrontmatter(text: string): Record<string, string> {
   if (!text.startsWith("---")) return {};
   const end = text.indexOf("\n---", 3);
@@ -58,12 +49,7 @@ export interface PropsTable {
 const TABLE_NAME = /^[A-Za-z]\w*$/;
 const TABLE_NODE = /^[A-Za-z]\w*(\.[A-Za-z]\w*)*$/;
 
-/**
- * The `propsTables` frontmatter value of a docs page: `Name=theme.node` entries separated by
- * commas, in page order (`Menu=menu.popup, MenuItem=menu.item`). The docs site reads the same
- * value (vaneui-web lib/docs/propsTables.ts) to show one props table per entry. Throws on an
- * entry of another form, or a name used twice.
- */
+/** Parses `Name=theme.node` entries separated by commas, such as `Menu=menu.popup, MenuItem=menu.item`. */
 export function parsePropsTables(value: string): PropsTable[] {
   const tables = value
     .split(",")
@@ -96,18 +82,10 @@ function isThemeNode(value: unknown): value is ThemeNode {
   return Boolean(defaults) && typeof defaults === "object" && Array.isArray(categories);
 }
 
-/**
- * The part of a compound theme that receives the component's own props, in the order the
- * docs site tries them (vaneui-web app/docs/propTableRows.ts): `button.main`, `modal.content`,
- * `navLink.root`, `menu.popup` (Menu spreads its props on the dropdown), `checkbox.input`.
- */
+/** In the order the docs site tries them (vaneui-web app/docs/propTableRows.ts). */
 const ROOT_PARTS = ["main", "content", "root", "popup", "input"] as const;
 
-/**
- * The theme node behind a props table, as the docs site resolves it: `path` is a component key
- * (`badge`, or `button` for the root part of a compound theme) or a dotted path to one part
- * (`menu.item`). Returns `undefined` when the path names no node.
- */
+/** Resolves a component key (`badge`) or a dotted path to one part (`menu.item`), as the docs site does. */
 export function resolveThemeNode(defaultTheme: Record<string, unknown>, path: string): ThemeNode | undefined {
   let value: unknown = defaultTheme;
   for (const segment of path.split(".")) {

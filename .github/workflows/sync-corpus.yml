@@ -1,9 +1,6 @@
 name: Sync the Docs Corpus
 
-# Rebuilds resources/ from vaneui/vaneui at `prod` (the released library) and
-# vaneui/web at `main` (the deployed docs site).
-# When the corpus changed and the tests pass on it, it commits it to main. The
-# corpus reaches npm with the next release.
+# Rebuilds resources/ from vaneui `prod` and web `main`, and commits it to main when the tests pass.
 on:
   # Off the top of the hour: GitHub delays or drops scheduled runs at :00 under load.
   schedule:
@@ -18,8 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Installs and runs code from three repos, so it gets read access only and
-  # hands the synced corpus to the next job as an artifact.
+  # Read access only, because this job runs code from three repositories.
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -34,8 +30,7 @@ jobs:
           path: mcp
           persist-credentials: false
 
-      # `prod` is the last stable release. `main` can hold props that are not on npm
-      # yet, and the corpus must describe what `npm install @vaneui/ui` gives.
+      # `prod`, because `main` can hold props that are not on npm yet.
       - name: Checkout vaneui/vaneui
         uses: actions/checkout@v4
         with:
@@ -69,8 +64,7 @@ jobs:
           npm ci
           npm run build
 
-      # sync-docs expands each page's includes through the docs site's helper,
-      # which loads @vaneui/md from the site's node_modules. Nothing is built.
+      # sync-docs expands includes through the docs site's helper, which needs the site's node_modules.
       - name: Install the Docs Site's Dependencies
         working-directory: web
         run: npm ci --ignore-scripts
@@ -86,8 +80,6 @@ jobs:
           VANEUI_WEB_PATH: ${{ github.workspace }}/web
         run: npm run sync:strict
 
-      # Runs against the fresh corpus: a sync that breaks search, get_doc or
-      # the corpus allow-list stops here and commits nothing.
       - name: Run Tests
         working-directory: mcp
         run: npm test
@@ -113,10 +105,7 @@ jobs:
           if-no-files-found: error
           retention-days: 1
 
-  # Runs no project code: it commits the synced corpus to main. It needs no
-  # pull request, so the repository setting that lets GitHub Actions create and
-  # approve pull requests stays off. A run started from another branch than main
-  # stops after the sync job, as a dry run.
+  # Runs no project code. A run started from another branch than main is a dry run.
   commit:
     needs: sync
     if: needs.sync.outputs.changed == 'true' && github.ref == 'refs/heads/main'
@@ -138,9 +127,7 @@ jobs:
           name: corpus
           path: resources
 
-      # The sync job ran the tests on this corpus on top of this commit, so the
-      # commit lands only while main still points at it. A push made with the
-      # workflow token starts no other workflow, so it publishes no alpha.
+      # Commits only while main still points at the commit the tests ran on.
       - name: Commit and Push to Main
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

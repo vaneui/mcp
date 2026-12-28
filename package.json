@@ -47,7 +47,8 @@
     "sync:strict": "node scripts/sync-docs.ts --strict && node scripts/sync-component-props.ts --strict",
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc",
-    "test": "npm run build && npm run typecheck && node --test test/*.test.ts",
+    "check:comments": "node --test scripts/check-comments.test.mjs && node scripts/check-comments.mjs",
+    "test": "npm run build && npm run typecheck && npm run check:comments && node --test test/*.test.ts",
     "build:full": "npm run sync && npm run build",
     "start": "node dist/server.js",
     "prepublishOnly": "npm run sync:strict && npm run build"
