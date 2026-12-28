@@ -10,11 +10,7 @@ export interface ComponentPropRow {
   isDefault: boolean;
   description: string;
   isCommon: boolean;
-  /**
-   * The component whose props table the row belongs to, on a page that documents several
-   * (`Menu`, `MenuItem` and `MenuLabel` on the menu page). Only the rows of a page whose
-   * docs list its props tables carry it.
-   */
+  /** Set only on a page with several props tables, such as `MenuItem` on the menu page. */
   component?: string;
 }
 
@@ -58,10 +54,6 @@ export interface GetComponentPropsArgs {
   detail?: PropsDetail;
 }
 
-/**
- * The slug a caller means: `common` or a component of the index. Case, separators, a
- * `.md` ending and a path before the name are ignored, as in get_doc.
- */
 function resolveSlug(input: string, index: ComponentPropsIndex): string {
   const slug = (input ?? "").trim();
   if (!slug) {
@@ -119,13 +111,7 @@ function formatGroups(rows: ComponentPropRow[], detail: PropsDetail): string[] {
   return lines;
 }
 
-/**
- * Plain-text prop list for an agent. Each category is one line of alternatives with the
- * default marked `*`. Compact output leaves out descriptions and the shared layout props
- * that most components take: it names their categories and defaults instead. A page that
- * documents several components or parts (menu: Menu, MenuItem, MenuLabel) gets one list
- * for each, under its name.
- */
+/** Compact output leaves out descriptions and names only the defaults of the shared layout props. */
 export async function formatComponentProps(args: GetComponentPropsArgs): Promise<string> {
   const detail: PropsDetail = args.detail ?? "compact";
   const slug = resolveSlug(args.slug, await loadComponentProps());
@@ -153,10 +139,6 @@ export async function formatComponentProps(args: GetComponentPropsArgs): Promise
   ].join("\n");
 }
 
-/**
- * The rows of each props table of a page, in page order. A page that documents several
- * components or parts (Menu, MenuItem, MenuLabel) has one table each; any other page one.
- */
 function propsTables(rows: ComponentPropRow[]): Array<[string, ComponentPropRow[]]> {
   const tables = new Map<string, ComponentPropRow[]>();
   for (const row of rows) {

@@ -1,7 +1,5 @@
 name: Test
 
-# Builds the server and runs the tests on every pull request and on main,
-# against the committed corpus in resources/.
 on:
   pull_request:
   push:

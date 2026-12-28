@@ -44,11 +44,7 @@ export function headingText(markdown: string): string {
     .trim();
 }
 
-/**
- * Heading text to a section id. It gives the same ids as the anchors on vaneui.com, so the
- * fragment of a docs link (`/docs/layout-components/card#strong-border-for-a-selected-card`)
- * names a section here too.
- */
+/** Gives the same ids as the anchors on vaneui.com, so the fragment of a docs link works here too. */
 export function slugifyHeading(text: string): string {
   const base = text
     .normalize("NFD")

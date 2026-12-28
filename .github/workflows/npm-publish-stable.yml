@@ -9,9 +9,7 @@ on:
 permissions:
   contents: read
 
-# One stable publish at a time. A run in progress is never cancelled: stopping between
-# `npm publish` and the steps after it would leave a version on npm with no tag and no
-# registry entry.
+# Never cancelled: stopping after `npm publish` would leave a version with no tag and no registry entry.
 concurrency:
   group: publish-stable
   cancel-in-progress: false
@@ -24,8 +22,7 @@ jobs:
     permissions:
       # contents: write — required to push the version tag and create the GitHub release
       contents: write
-      # id-token: write — npm trusted publishing (OIDC), no NPM_TOKEN needed,
-      # and the MCP Registry login below (github-oidc), no registry secret needed
+      # id-token: write is for npm trusted publishing and the MCP Registry login, so no secrets are needed.
       id-token: write
     steps:
       - name: Checkout Code
@@ -47,8 +44,7 @@ jobs:
         run: |
           VERSION=$(node -p "require('./package.json').version")
           PACKAGE_NAME=$(node -p "require('./package.json').name")
-          # Ask for this exact version: comparing with `latest` misses a version that was
-          # published and then superseded.
+          # `latest` would miss a version that was published and then superseded.
           PUBLISHED_VERSION=$(npm view "$PACKAGE_NAME@$VERSION" version 2>/dev/null || true)
           echo "Local version: $VERSION"
           echo "version=$VERSION" >> $GITHUB_OUTPUT
@@ -75,11 +71,7 @@ jobs:
             echo "should_publish=true" >> $GITHUB_OUTPUT
           fi
 
-      # The publisher runs while this job holds the registry login, so it is a fixed
-      # release checked against its published SHA-256, not whatever `latest` points at.
-      # It is fetched before anything is published: a bad download or a stale pin stops
-      # the run while nothing has gone out. To update, change the version and both
-      # digests from the release's checksums file.
+      # Pinned by SHA-256 because it runs next to the registry login. To update, change the version and both digests.
       - name: Install mcp-publisher
         if: steps.check_registry.outputs.should_publish == 'true'
         env:
@@ -100,10 +92,7 @@ jobs:
           tar xzf "$ARCHIVE" mcp-publisher
           rm "$ARCHIVE"
 
-      # Compile TypeScript using the committed resources/ corpus. We do NOT
-      # re-sync here: the sync scripts need the sibling vaneui/ and vaneui-web/
-      # checkouts, which aren't present in CI. resources/ is committed to git
-      # for exactly this reason.
+      # No re-sync here: the sync needs the vaneui and vaneui-web checkouts, so resources/ is committed.
       - name: Build Package
         if: steps.check_version.outputs.should_publish == 'true'
         run: npm run build
@@ -124,18 +113,11 @@ jobs:
         run: npm pack --dry-run
 
       - name: Publish Stable Package to npm
-        # --ignore-scripts: this workflow already ran the build above; without
-        # it, the `prepublishOnly` script would run `sync:strict`, which fails
-        # in CI because the sibling vaneui/ and vaneui-web/ repos aren't
-        # checked out.
+        # --ignore-scripts skips `prepublishOnly`, whose strict sync needs checkouts that CI does not have.
         if: steps.check_version.outputs.should_publish == 'true'
         run: npm publish --access public --ignore-scripts
 
-      # Tag the published commit and create a GitHub release so every npm version maps
-      # to a commit. Both steps key on what is missing, not on whether this run
-      # published: if a publish succeeded and the tag step failed, the re-run finds the
-      # version on npm, skips the publish and still creates the tag and the release.
-      # They run before the MCP Registry steps so a registry failure cannot skip them.
+      # Both steps check what is missing, so a re-run after a failed tag step still creates the tag and the release.
       - name: Check Git Tag and GitHub Release
         id: check_release
         env:
@@ -158,9 +140,7 @@ jobs:
         run: |
           VERSION=${{ steps.check_version.outputs.version }}
           PACKAGE_NAME=${{ steps.check_version.outputs.package }}
-          # Tag the commit npm recorded for this version. That is this commit, unless a
-          # later push to prod left the version unchanged; right after a publish the
-          # registry may not answer yet, and then this commit is the published one.
+          # The commit npm recorded; right after a publish the registry may not know it yet, and then it is this one.
           TARGET=$(npm view "$PACKAGE_NAME@$VERSION" gitHead 2>/dev/null || true)
           TARGET="${TARGET:-$GITHUB_SHA}"
           if [ "$TARGET" != "$GITHUB_SHA" ]; then
@@ -177,10 +157,7 @@ jobs:
           VERSION=${{ steps.check_version.outputs.version }}
           gh release create "v$VERSION" --title "v$VERSION" --generate-notes --verify-tag
 
-      # MCP Registry: publish server.json as io.github.vaneui/mcp. The registry
-      # stores metadata only and checks that the npm package's `mcpName`
-      # matches server.json's `name`, so this has to run after npm publish.
-      # Steps follow https://modelcontextprotocol.io/registry/github-actions
+      # Runs after npm publish: the registry checks `mcpName` of the published package against server.json.
       - name: Sync server.json Version
         if: steps.check_registry.outputs.should_publish == 'true'
         run: |
@@ -191,8 +168,6 @@ jobs:
             server.json > server.tmp && mv server.tmp server.json
           cat server.json
 
-      # The registry reads the package from npm, so wait until npm serves the
-      # new version with its mcpName.
       - name: Wait for npm to Serve the New Version
         if: steps.check_registry.outputs.should_publish == 'true'
         run: |

@@ -5,10 +5,7 @@ function compactKey(value: string): string {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, "");
 }
 
-/**
- * What a caller may pass for a page: a slug, a file name, a resource URI or a docs link.
- * Keeps the last path segment without its `.md`, and the fragment if there is one.
- */
+/** Accepts a slug, a file name, a resource URI or a docs link. */
 export function splitReference(input: string): { name: string; fragment?: string } {
   let value = input.trim();
   let fragment: string | undefined;
@@ -34,10 +31,7 @@ function editDistance(a: string, b: string): number {
   return previous[b.length];
 }
 
-/**
- * Known names close to one that matched nothing, best first: names that contain the input
- * or are contained in it (`modal` for `ModalHeader`), then near misspellings.
- */
+/** Known names that contain the input or are contained in it, then near misspellings. */
 export function suggest(input: string, known: readonly string[], limit = 3): string[] {
   const key = compactKey(input);
   if (!key) return [];
@@ -62,11 +56,7 @@ export function suggest(input: string, known: readonly string[], limit = 3): str
     .map((entry) => entry.name);
 }
 
-/**
- * Finds the known slug a reference means, or `undefined`. Case, separators, a `.md`
- * extension and any path before the name are ignored: `Icon-Button.md`, `iconButton`,
- * `vaneui://docs/icon-button` and `/docs/basic-components/icon-button` are all `icon-button`.
- */
+/** Ignores case, separators, a `.md` extension and any path before the name. */
 export function matchSlug(input: string, known: readonly string[]): string | undefined {
   const key = compactKey(splitReference(input).name);
   if (!key) return undefined;

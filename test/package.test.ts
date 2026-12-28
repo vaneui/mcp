@@ -1,7 +1,4 @@
-// The Node range the package declares, checked against what its runtime dependencies
-// declare in package-lock.json. The server is plain compiled JavaScript, so the range
-// is the lowest Node the dependencies accept: a narrower one makes `npx @vaneui/mcp`
-// warn or fail on a Node that runs the server, a wider one promises a Node they refuse.
+// A range narrower than the dependencies' makes `npx @vaneui/mcp` fail on a Node that could run it.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

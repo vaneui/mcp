@@ -9,9 +9,7 @@ on:
 permissions:
   contents: read
 
-# One pre-release publish at a time, in push order, so `alpha` never ends up on the
-# older of two quick pushes. A run in progress is never cancelled mid-publish; GitHub
-# keeps only the newest waiting run.
+# Runs in push order, so `alpha` never ends up on the older of two quick pushes.
 concurrency:
   group: publish-alpha
   cancel-in-progress: false
@@ -38,14 +36,7 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      # Pre-release version with timestamp and commit SHA, matching the shared
-      # VaneUI alpha versioning scheme (<base>-alpha.<timestamp>.g<sha>).
-      # An alpha is published only while a release is pending, that is while the
-      # version in package.json is not on npm yet. npmjs.com shows a package's README
-      # only while the newest publish is the `latest` one: the registry keeps no README
-      # per version, so an alpha published after a stable release leaves the package
-      # page without a README until the next stable release. A push between releases
-      # still runs every check in this workflow; it only skips the publish.
+      # No alpha between releases: npmjs.com shows the README only while the newest publish is `latest`.
       - name: Generate Pre-release Version
         id: version
         run: |
@@ -59,8 +50,7 @@ jobs:
             exit 0
           fi
           TIMESTAMP=$(date +%Y%m%d%H%M%S)
-          # The `g` prefix keeps the identifier valid: an all-digit short SHA with a
-          # leading zero is not a legal semver pre-release identifier.
+          # The `g` prefix keeps an all-digit short SHA with a leading zero valid semver.
           SHORT_SHA="g$(git rev-parse --short HEAD)"
           PRE_VERSION="${BASE_VERSION}-alpha.${TIMESTAMP}.${SHORT_SHA}"
           echo "Pre-release version: $PRE_VERSION"
@@ -69,11 +59,7 @@ jobs:
           # Update package.json with pre-release version
           npm version $PRE_VERSION --no-git-tag-version
 
-      # Compile TypeScript using the committed resources/ corpus. We do NOT
-      # re-sync here: the sync scripts need the sibling vaneui/ and vaneui-web/
-      # checkouts, which aren't present in CI. resources/ is committed to git
-      # for exactly this reason — maintainers run `npm run build:full` and
-      # commit the refreshed corpus before pushing.
+      # No re-sync here: the sync needs the vaneui and vaneui-web checkouts, so resources/ is committed.
       - name: Build Package
         run: npm run build
 
@@ -96,15 +82,9 @@ jobs:
         env:
           PACKAGE_NAME: ${{ steps.version.outputs.package }}
           BASE_VERSION: ${{ steps.version.outputs.base }}
-        # --ignore-scripts: this workflow already ran the build explicitly
-        # above. Without it, the `prepublishOnly` script would run
-        # `sync:strict`, which fails in CI because the sibling vaneui/ and
-        # vaneui-web/ repos aren't checked out.
+        # --ignore-scripts skips `prepublishOnly`, whose strict sync needs checkouts that CI does not have.
         run: |
-          # The stable release of this commit may have started while this run was
-          # testing (main and prod pushed close together). An alpha that lands after
-          # it would hide the README, so the stable workflow publishes alone. The
-          # dist-tags endpoint is read because the full package document is cached.
+          # An alpha that lands after the stable release of the same commit would hide the README on npmjs.com.
           PROD_SHA=$(git ls-remote origin refs/heads/prod | cut -f1 || true)
           LATEST=$(curl -fsS "https://registry.npmjs.org/-/package/${PACKAGE_NAME/\//%2f}/dist-tags" \
             | node -p "JSON.parse(require('fs').readFileSync(0, 'utf8')).latest" 2>/dev/null || true)
