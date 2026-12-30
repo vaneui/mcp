@@ -92,7 +92,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Accordion"
     },
@@ -780,7 +780,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Accordion"
     },
@@ -796,7 +796,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Accordion"
     },
@@ -908,7 +908,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Accordion"
     },
@@ -1020,7 +1020,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "AccordionItem"
     },
@@ -1537,7 +1537,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -2216,7 +2216,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -2293,7 +2293,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -2391,7 +2391,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -2502,7 +2502,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Avatar"
     },
@@ -2942,7 +2942,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Avatar"
     },
@@ -3086,7 +3086,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Avatar"
     },
@@ -3302,7 +3302,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "AvatarGroup"
     },
@@ -3821,7 +3821,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -4493,7 +4493,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -4731,7 +4731,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -4962,7 +4962,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -5377,7 +5377,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -5825,7 +5825,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -6084,7 +6084,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -6126,7 +6126,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     },
     {
@@ -6293,7 +6293,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Breadcrumb"
     },
@@ -7164,7 +7164,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -7836,7 +7836,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -8074,7 +8074,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -8305,7 +8305,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -8485,7 +8485,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Card"
     },
@@ -9261,7 +9261,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Card"
     },
@@ -9357,7 +9357,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Card"
     },
@@ -9469,7 +9469,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Card"
     },
@@ -9637,7 +9637,7 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false,
       "component": "Card"
     },
@@ -9645,7 +9645,7 @@
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false,
       "component": "Card"
     },
@@ -9653,7 +9653,7 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false,
       "component": "Card"
     },
@@ -9661,7 +9661,7 @@
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false,
       "component": "Card"
     },
@@ -9789,7 +9789,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "CardHeader"
     },
@@ -10541,7 +10541,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "CardHeader"
     },
@@ -10581,7 +10581,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "CardHeader"
     },
@@ -10693,7 +10693,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "CardHeader"
     },
@@ -10805,7 +10805,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "CardBody"
     },
@@ -11557,7 +11557,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "CardBody"
     },
@@ -11597,7 +11597,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "CardBody"
     },
@@ -11709,7 +11709,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "CardBody"
     },
@@ -11821,7 +11821,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "CardFooter"
     },
@@ -12573,7 +12573,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "CardFooter"
     },
@@ -12613,7 +12613,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "CardFooter"
     },
@@ -12725,7 +12725,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "CardFooter"
     },
@@ -12828,7 +12828,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -13416,14 +13416,14 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
       "prop": "filled",
       "category": "Variant",
       "isDefault": true,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -13591,7 +13591,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -13619,14 +13619,14 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
+      "description": "Show the value without letting it change: a gray field whose text can still be selected and submitted",
       "isCommon": false
     },
     {
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     }
   ],
@@ -13712,7 +13712,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -14384,7 +14384,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -14622,7 +14622,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -14853,7 +14853,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -14974,7 +14974,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -15646,7 +15646,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -15884,7 +15884,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -16115,7 +16115,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -16199,7 +16199,7 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false
     }
   ],
@@ -16285,7 +16285,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -17013,7 +17013,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -17027,7 +17027,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -17146,7 +17146,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -17286,14 +17286,14 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false
     },
     {
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false
     },
     {
@@ -17314,14 +17314,14 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false
     },
     {
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false
     },
     {
@@ -17484,7 +17484,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -18156,14 +18156,14 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -18261,7 +18261,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -18338,14 +18338,14 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false
     },
     {
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false
     },
     {
@@ -18492,7 +18492,7 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false
     }
   ],
@@ -18578,7 +18578,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -18984,7 +18984,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -19096,7 +19096,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -19235,7 +19235,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Field"
     },
@@ -20067,7 +20067,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Field"
     },
@@ -20075,7 +20075,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Field"
     },
@@ -20211,7 +20211,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Field"
     },
@@ -20699,7 +20699,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Label"
     },
@@ -21427,7 +21427,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Label"
     },
@@ -21595,7 +21595,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Label"
     },
@@ -21619,7 +21619,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false,
       "component": "Label"
     },
@@ -21715,7 +21715,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Col"
     },
@@ -22547,7 +22547,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Col"
     },
@@ -22563,7 +22563,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Col"
     },
@@ -22699,7 +22699,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Col"
     },
@@ -22859,7 +22859,7 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false,
       "component": "Col"
     },
@@ -22867,7 +22867,7 @@
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false,
       "component": "Col"
     },
@@ -22891,7 +22891,7 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false,
       "component": "Col"
     },
@@ -22899,7 +22899,7 @@
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false,
       "component": "Col"
     },
@@ -23395,7 +23395,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Text"
     },
@@ -23907,7 +23907,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Text"
     },
@@ -24203,7 +24203,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Text"
     },
@@ -24251,7 +24251,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false,
       "component": "Text"
     }
@@ -24349,7 +24349,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Grid2 to Grid6"
     },
@@ -25117,7 +25117,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Grid2 to Grid6"
     },
@@ -25125,7 +25125,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Grid2 to Grid6"
     },
@@ -25237,7 +25237,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Grid2 to Grid6"
     },
@@ -25325,7 +25325,7 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false,
       "component": "Grid2 to Grid6"
     },
@@ -25333,7 +25333,7 @@
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false,
       "component": "Grid2 to Grid6"
     },
@@ -25373,7 +25373,7 @@
       "prop": "autoFit",
       "category": "Grid Columns",
       "isDefault": false,
-      "description": "Fit the columns to the grid's own width: as many as are at least --grid-min wide (12rem), at most the grid's count",
+      "description": "As many columns as fit, each at least --grid-min wide (12rem), up to the grid's count",
       "isCommon": false,
       "component": "Grid2 to Grid6"
     }
@@ -25481,7 +25481,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -25621,7 +25621,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -25775,7 +25775,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -26020,7 +26020,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -26134,7 +26134,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -26806,7 +26806,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -27044,7 +27044,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -27275,7 +27275,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -27396,7 +27396,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -27949,14 +27949,14 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -28110,7 +28110,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -28210,7 +28210,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -28882,7 +28882,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -29162,7 +29162,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -29365,7 +29365,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -29400,14 +29400,14 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
+      "description": "Show the value without letting it change: a gray field whose text can still be selected and submitted",
       "isCommon": false
     },
     {
       "prop": "autosize",
       "category": "Autosize",
       "isDefault": false,
-      "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
+      "description": "Size the field from its content (field-sizing): a Textarea in height, an Input or Select in width",
       "isCommon": false
     },
     {
@@ -29535,7 +29535,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -30207,7 +30207,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -30445,7 +30445,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -30676,7 +30676,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -31042,7 +31042,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -31679,7 +31679,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -31826,7 +31826,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -31847,7 +31847,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     }
   ],
@@ -32206,7 +32206,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -32654,7 +32654,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -32913,7 +32913,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -32955,7 +32955,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     },
     {
@@ -33426,7 +33426,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -33832,7 +33832,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -34000,7 +34000,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -34142,7 +34142,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -34814,7 +34814,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -35052,7 +35052,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -35283,7 +35283,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -35325,7 +35325,7 @@
       "prop": "scrollHighlight",
       "category": "Scroll Highlight",
       "isDefault": false,
-      "description": "The highlight sweeps in from the inline start as the mark scrolls into view; without scroll-driven animations, or with reduced motion, it shows in full",
+      "description": "Sweep the highlight in as the mark scrolls into view; in full without scroll-driven animations",
       "isCommon": false
     }
   ],
@@ -35702,7 +35702,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Menu"
     },
@@ -36542,7 +36542,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Menu"
     },
@@ -36582,7 +36582,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Menu"
     },
@@ -36710,7 +36710,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Menu"
     },
@@ -36854,7 +36854,7 @@
       "prop": "clampHeight",
       "category": "Clamp Height",
       "isDefault": false,
-      "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
+      "description": "Cap the whole box at its size's --max-height. A Popup scrolls there anyway, a Menu only where its room ends.",
       "isCommon": true,
       "component": "Menu"
     },
@@ -36862,7 +36862,7 @@
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": true,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false,
       "component": "Menu"
     },
@@ -36958,7 +36958,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "MenuItem"
     },
@@ -37726,7 +37726,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "MenuItem"
     },
@@ -37998,7 +37998,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "MenuItem"
     },
@@ -38262,7 +38262,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "MenuItem"
     },
@@ -38398,7 +38398,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "MenuLabel"
     },
@@ -39166,7 +39166,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "MenuLabel"
     },
@@ -39438,7 +39438,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "MenuLabel"
     },
@@ -39702,7 +39702,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "MenuLabel"
     },
@@ -40112,7 +40112,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Modal"
     },
@@ -40864,7 +40864,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Modal"
     },
@@ -40904,7 +40904,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Modal"
     },
@@ -41016,7 +41016,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Modal"
     },
@@ -41128,7 +41128,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "ModalHeader"
     },
@@ -41880,7 +41880,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "ModalHeader"
     },
@@ -41920,7 +41920,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "ModalHeader"
     },
@@ -42032,7 +42032,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "ModalHeader"
     },
@@ -42144,7 +42144,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "ModalBody"
     },
@@ -42896,7 +42896,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "ModalBody"
     },
@@ -42936,7 +42936,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "ModalBody"
     },
@@ -43048,7 +43048,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "ModalBody"
     },
@@ -43072,7 +43072,7 @@
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false,
       "component": "ModalBody"
     },
@@ -43168,7 +43168,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "ModalFooter"
     },
@@ -43920,7 +43920,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "ModalFooter"
     },
@@ -43960,7 +43960,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "ModalFooter"
     },
@@ -44072,7 +44072,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "ModalFooter"
     },
@@ -44400,7 +44400,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "ModalCloseButton"
     },
@@ -44440,7 +44440,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "ModalCloseButton"
     },
@@ -44615,7 +44615,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -45287,7 +45287,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -45525,7 +45525,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -45756,7 +45756,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -45798,14 +45798,14 @@
       "prop": "indicatorStart",
       "category": "Indicator",
       "isDefault": false,
-      "description": "Marks the active or selected item at its start: on a squircle, rounded or pill item a 3px bar inside the start edge, half the item's height; on a sharp item a 1px rail along the start edge that turns into a 2px accent mark",
+      "description": "Marks the active item at its start: on a sharp item a 1px rail turns into a 2px mark, on any other a 3px bar.",
       "isCommon": false
     },
     {
       "prop": "indicatorBottom",
       "category": "Indicator",
       "isDefault": false,
-      "description": "Marks the active or selected item at its bottom, for tab bars: on a squircle, rounded or pill item a 2px bar under the label; on a sharp item a 2px accent bar on the bottom edge",
+      "description": "Marks the active item at its bottom: a 2px bar, on the edge of a sharp item, under the label of any other.",
       "isCommon": false
     }
   ],
@@ -45891,7 +45891,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -46311,7 +46311,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -46684,7 +46684,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -47132,7 +47132,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -47391,7 +47391,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -47433,7 +47433,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     }
   ],
@@ -47764,7 +47764,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -48499,7 +48499,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -48534,7 +48534,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -48646,7 +48646,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -48772,14 +48772,14 @@
       "prop": "clampHeight",
       "category": "Clamp Height",
       "isDefault": false,
-      "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
+      "description": "Cap the whole box at its size's --max-height. A Popup scrolls there anyway, a Menu only where its room ends.",
       "isCommon": true
     },
     {
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false
     }
   ],
@@ -48907,7 +48907,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -49145,7 +49145,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -49194,7 +49194,7 @@
       "prop": "scrollProgress",
       "category": "Scroll Progress",
       "isDefault": false,
-      "description": "The fill follows the page's scroll position, empty at the top and full at the bottom; decorative (hidden from assistive tech), and hidden in browsers without scroll-driven animations",
+      "description": "Fill with the page scroll, from empty to full. Decorative, and hidden without scroll-driven animations",
       "isCommon": false
     }
   ],
@@ -49291,7 +49291,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Radio"
     },
@@ -49963,7 +49963,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Radio"
     },
@@ -49971,7 +49971,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": true,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Radio"
     },
@@ -50163,7 +50163,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Radio"
     },
@@ -50195,7 +50195,7 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
+      "description": "Show the value without letting it change: a gray field whose text can still be selected and submitted",
       "isCommon": false,
       "component": "Radio"
     },
@@ -50203,7 +50203,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false,
       "component": "Radio"
     },
@@ -50299,7 +50299,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51131,7 +51131,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51147,7 +51147,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51283,7 +51283,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "RadioGroup"
     },
@@ -51443,7 +51443,7 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51451,7 +51451,7 @@
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51475,7 +51475,7 @@
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51483,7 +51483,7 @@
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false,
       "component": "RadioGroup"
     },
@@ -51658,7 +51658,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -52407,7 +52407,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -52421,7 +52421,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -52519,7 +52519,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -52659,28 +52659,28 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false
     },
     {
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false
     },
     {
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false
     },
     {
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false
     },
     {
@@ -52857,7 +52857,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -53515,7 +53515,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -53620,7 +53620,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -53718,7 +53718,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -53837,21 +53837,21 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false
     },
     {
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false
     },
     {
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false
     },
     {
@@ -54224,7 +54224,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -54672,7 +54672,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -54931,7 +54931,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -54973,7 +54973,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     }
   ],
@@ -55070,7 +55070,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "SegmentedControl"
     },
@@ -55502,7 +55502,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "SegmentedControl"
     },
@@ -55550,7 +55550,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "SegmentedControl"
     },
@@ -55782,7 +55782,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "SegmentedControlItem"
     },
@@ -56214,7 +56214,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "SegmentedControlItem"
     },
@@ -56262,7 +56262,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "SegmentedControlItem"
     },
@@ -56749,7 +56749,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -57421,7 +57421,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -57701,7 +57701,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -57904,7 +57904,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -57939,14 +57939,14 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
+      "description": "Show the value without letting it change: a gray field whose text can still be selected and submitted",
       "isCommon": false
     },
     {
       "prop": "autosize",
       "category": "Autosize",
       "isDefault": false,
-      "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
+      "description": "Size the field from its content (field-sizing): a Textarea in height, an Input or Select in width",
       "isCommon": false
     },
     {
@@ -58085,7 +58085,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": true,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Skeleton"
     },
@@ -58477,7 +58477,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false,
       "component": "Skeleton"
     },
@@ -58573,7 +58573,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Skeleton"
     },
@@ -58753,7 +58753,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -58893,7 +58893,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -59021,7 +59021,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -59770,7 +59770,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -59784,7 +59784,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -59882,7 +59882,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -60022,28 +60022,28 @@
       "prop": "scrollShadow",
       "category": "Scroll Shadow",
       "isDefault": false,
-      "description": "A drop shadow fades in over the first 32px of page scroll, for a sticky header; without scroll-driven animations there is no shadow",
+      "description": "Fade a shadow in over the first 32px of page scroll, for a sticky header (scroll-driven animations only)",
       "isCommon": false
     },
     {
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false
     },
     {
       "prop": "minW0",
       "category": "Min W",
       "isDefault": false,
-      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside it can truncate or wrap instead of overflowing its parent",
+      "description": "Let the box shrink below its content's width (min-width: 0), so long text inside can truncate or wrap",
       "isCommon": false
     },
     {
       "prop": "minHDvh",
       "category": "Min H",
       "isDefault": false,
-      "description": "Make the box at least as tall as the visible viewport (min-height: 100dvh), for a page or a full-screen panel that grows with its content",
+      "description": "At least as tall as the visible viewport (min-height: 100dvh), and taller when the content is",
       "isCommon": false
     },
     {
@@ -60213,7 +60213,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -60801,14 +60801,14 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": false,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
       "prop": "filled",
       "category": "Variant",
       "isDefault": true,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -60976,7 +60976,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -61004,14 +61004,14 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
+      "description": "Show the value without letting it change: a gray field whose text can still be selected and submitted",
       "isCommon": false
     },
     {
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     }
   ],
@@ -61132,7 +61132,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Table"
     },
@@ -61468,7 +61468,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Table"
     },
@@ -61660,7 +61660,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Thead"
     },
@@ -61732,7 +61732,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Thead"
     },
@@ -61900,7 +61900,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Tbody"
     },
@@ -61972,7 +61972,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Tbody"
     },
@@ -62140,7 +62140,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Tfoot"
     },
@@ -62212,7 +62212,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Tfoot"
     },
@@ -62380,7 +62380,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Tr"
     },
@@ -62452,7 +62452,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false,
       "component": "Tr"
     },
@@ -62620,7 +62620,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Th"
     },
@@ -62964,7 +62964,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Th"
     },
@@ -63140,7 +63140,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Td"
     },
@@ -63412,7 +63412,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true,
       "component": "Td"
     },
@@ -63588,7 +63588,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false,
       "component": "Caption"
     },
@@ -64020,7 +64020,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -64468,7 +64468,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -64727,7 +64727,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -64769,7 +64769,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     },
     {
@@ -64883,7 +64883,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -65555,7 +65555,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -65835,7 +65835,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -66038,7 +66038,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -66073,14 +66073,14 @@
       "prop": "readOnly",
       "category": "Read Only",
       "isDefault": false,
-      "description": "Render the field read-only: a field paints the muted gray of a disabled one, the cursor is the default one, and the value stays at full strength, selectable and submittable",
+      "description": "Show the value without letting it change: a gray field whose text can still be selected and submitted",
       "isCommon": false
     },
     {
       "prop": "autosize",
       "category": "Autosize",
       "isDefault": false,
-      "description": "Size the field from its content (field-sizing: content): a Textarea grows in height, with no resize handle (`rows` sets the minimum height); an Input grows with its text from about 4 characters (or its placeholder) up to the width of its container; a Select is as wide as its selected option",
+      "description": "Size the field from its content (field-sizing): a Textarea in height, an Input or Select in width",
       "isCommon": false
     },
     {
@@ -66509,7 +66509,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -66957,7 +66957,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": false,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -67216,7 +67216,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -67258,7 +67258,7 @@
       "prop": "srOnly",
       "category": "Sr Only",
       "isDefault": false,
-      "description": "Hide visually and keep it for screen readers (sr-only). On a Label that wraps its control, only the label text is hidden",
+      "description": "Hide visually and keep for screen readers. On a Label around its control only the text is hidden",
       "isCommon": false
     }
   ],
@@ -67589,7 +67589,7 @@
       "prop": "skeleton",
       "category": "Skeleton",
       "isDefault": false,
-      "description": "Show the component as a loading placeholder in its own size and shape. On a container, every component inside it becomes a placeholder too",
+      "description": "Show as a loading placeholder in its own size and shape, with every component inside it",
       "isCommon": false
     },
     {
@@ -68324,7 +68324,7 @@
       "prop": "squircle",
       "category": "Shape",
       "isDefault": true,
-      "description": "Smooth, continuous corners (`corner-shape: squircle`) with a larger radius, so they read as\nround as `rounded`; exactly `rounded` in browsers without `corner-shape`",
+      "description": "Smooth corners (`corner-shape: squircle`) with a larger radius; exactly `rounded` where not supported",
       "isCommon": false
     },
     {
@@ -68359,7 +68359,7 @@
       "prop": "filled",
       "category": "Variant",
       "isDefault": true,
-      "description": "Filled variant - solid background with contrasting text color. A Label, List, MenuLabel, Caption or Spinner paints no fill and has the text color of an outline one (a List with `transparent={false}` paints its fill)",
+      "description": "Solid background with contrasting text. A Label, List, MenuLabel, Caption or Spinner paints none.",
       "isCommon": false
     },
     {
@@ -68471,7 +68471,7 @@
       "prop": "hDvh",
       "category": "Height",
       "isDefault": false,
-      "description": "Set height to 100dvh, the visible viewport height that follows a phone's browser bars, removes max-height constraint",
+      "description": "Height of 100dvh, the visible viewport as a phone's browser bars come and go, with no max-height",
       "isCommon": true
     },
     {
@@ -68597,14 +68597,14 @@
       "prop": "clampHeight",
       "category": "Clamp Height",
       "isDefault": false,
-      "description": "Cap the whole box, padding included, at a size-dependent height (uses --max-height CSS variable). A Popup's content scrolls past that height even without it; a Menu, which otherwise grows to the room beside its trigger, is capped only with it",
+      "description": "Cap the whole box at its size's --max-height. A Popup scrolls there anyway, a Menu only where its room ends.",
       "isCommon": true
     },
     {
       "prop": "scrollFade",
       "category": "Scroll Fade",
       "isDefault": false,
-      "description": "The edges of the scroll box fade out where more content is scrolled away (`--scroll-fade-size`, 1.5rem); the box needs a height and overflow. Without scroll-driven animations there is no fade",
+      "description": "Fade the edges of a scroll box where more content is scrolled away. The box needs a height and overflow",
       "isCommon": false
     }
   ]
