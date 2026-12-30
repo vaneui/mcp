@@ -69,6 +69,11 @@ jobs:
         working-directory: web
         run: npm ci --ignore-scripts
 
+      # The token tables read the chart palette the site writes before its build (app/docs/.generated).
+      - name: Generate the Docs Site's Files
+        working-directory: web
+        run: npm run build:examples
+
       - name: Install Dependencies
         working-directory: mcp
         run: npm ci
