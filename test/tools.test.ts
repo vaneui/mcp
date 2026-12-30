@@ -19,7 +19,8 @@ test("compact output lists own props by category with the default marked", async
   assert.match(text, /^Variant: filled outline\* ghost$/m);
   assert.match(text, /^Shared layout props \(get_component_props "common" lists them\): .*\bJustify\b/m);
   assert.match(text, /^Shared defaults: .*\bcolumn\b/m);
-  assert.doesNotMatch(text, /justifyBetween/);
+  // A shared prop is named only in a "Shared defaults" line (CardHeader's justifyBetween), never in a category line.
+  assert.doesNotMatch(text, /^(?!Shared )[A-Z][\w ]*: .*\bjustifyBetween\b/m);
 });
 
 test("compact output names every shared category and lists no shared prop, for every component", async () => {

@@ -42,6 +42,8 @@ test("propsTables frontmatter gives one table per Name=theme.node entry, in page
     { name: "MenuItem", node: "menu.item" },
     { name: "MenuLabel", node: "menu.label" },
   ]);
+  assert.deepEqual(parsePropsTables("Grid2 to Grid6=grid3"), [{ name: "Grid2 to Grid6", node: "grid3" }]);
+  assert.throws(() => parsePropsTables("Grid2  to=grid3"), /is not "Name=theme.node"/);
   assert.throws(() => parsePropsTables("Menu"), /is not "Name=theme.node"/);
   assert.throws(() => parsePropsTables("Menu=menu.popup=x"), /is not "Name=theme.node"/);
   assert.throws(() => parsePropsTables("Menu=menu.popup, Menu=menu.item"), /two props tables are named "Menu"/);

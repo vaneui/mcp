@@ -46,7 +46,8 @@ export interface PropsTable {
   node: string;
 }
 
-const TABLE_NAME = /^[A-Za-z]\w*$/;
+// A component (`MenuItem`) or a run named in words (`Grid2 to Grid6`), as the docs site reads it.
+const TABLE_NAME = /^[A-Za-z]\w*(?: [A-Za-z]\w*)*$/;
 const TABLE_NODE = /^[A-Za-z]\w*(\.[A-Za-z]\w*)*$/;
 
 /** Parses `Name=theme.node` entries separated by commas, such as `Menu=menu.popup, MenuItem=menu.item`. */

@@ -88,7 +88,7 @@ test("get_doc with a section returns that section in full, value props and code 
 
   // The sample's other attributes belong to the docs and change with them.
   const usage = await getDoc({ slug: "modal", section: "basic-usage" });
-  assert.match(usage, /```tsx demo\n[\s\S]*<Modal open=\{open\}[^>]*>[\s\S]*```/);
+  assert.match(usage, /```tsx demo\n[\s\S]*<Modal\s+open=\{open\}[^>]*>[\s\S]*```/);
   assert.doesNotMatch(usage, /^## Compound Modal$/m);
 });
 
