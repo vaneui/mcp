@@ -9,6 +9,20 @@ commits.
 
 ## Unreleased
 
+## 1.3.24
+
+`2026-12-30`
+
+### Changed
+
+- Docs corpus re-synced for `@vaneui/ui` 1.20.0: focus that shows at once and in full, filled text
+  that paints its fill, sizes that step apart, a gray `Progress` track under more contrast and the
+  new chart colors.
+- `list_docs`, `search_docs` and `get_doc` have six new pages: Interaction States, Empty States,
+  Errors, Loading, Browser Support and Versions and Upgrades.
+- Component pages carry their first example, a picture of their parts and the version each
+  component arrived in.
+
 ## 1.3.23
 
 `2026-12-27`
