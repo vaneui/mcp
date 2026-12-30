@@ -2,7 +2,7 @@
 componentKey: stack
 importPath: 'import { Stack } from "@vaneui/ui"'
 sourceUrl: https://github.com/vaneui/vaneui/blob/main/src/components/ui/stack/Stack.tsx
-since: 0.9.0
+since: 1.0.0
 ---
 
 Stack holds a group of items and keeps them clear of its own edges: unlike [Col](/docs/layout-components/col), it comes with `padding` and `flexWrap`. It has no border and square corners, so when the group needs a visible border and rounded corners, use [Card](/docs/layout-components/card), which has both by default. For a single line of items that should not wrap, use [Row](/docs/layout-components/row).
@@ -12,10 +12,17 @@ Stack holds a group of items and keeps them clear of its own edges: unlike [Col]
 `Stack` defaults to `column`, `flex`, `gap`, `padding`, `flexWrap`, `md`, `noBorder`, `noInsetRing`, `outline`, and `sharp`: you don't need to pass any of these. Pass `href` to render `Stack` as `<a>` instead of `<div>`. A focus-visible outline auto-enables when `href` is set.
 
 ```tsx demo
-<Stack>
-  <Card sm>Item 1</Card>
-  <Card sm>Item 2</Card>
-  <Card sm>Item 3</Card>
+<Stack role="group" aria-labelledby="filters-title">
+  <Title id="filters-title">Filters</Title>
+  <Label row>
+    <Checkbox defaultChecked />
+    In stock
+  </Label>
+  <Label row>
+    <Checkbox />
+    On sale
+  </Label>
+  <Button filled>Show 24 products</Button>
 </Stack>
 ```
 
@@ -338,7 +345,7 @@ Use the `as` prop to render the Stack as a Next.js `Link` for client-side naviga
 import Link from 'next/link';
 import { Stack, PageTitle, Text, Button } from '@vaneui/ui';
 
-<Stack href="/docs/getting-started" as={Link} border rounded itemsStart>
+<Stack href="/docs/getting-started/installation" as={Link} border rounded itemsStart>
   <PageTitle>Get started in minutes</PageTitle>
   <Text>Install the package, drop in ThemeProvider, and start shipping.</Text>
   <Button as="span" filled>Read the guide</Button>

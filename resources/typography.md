@@ -10,28 +10,45 @@ Font size and line height in px (`size/line height`). Tablet is below 1024px and
 
 | Style | Desktop | Tablet | Phone | Weight | Letter spacing |
 | --- | --- | --- | --- | --- | --- |
-| `PageTitle xl` | 60/63 | 48/50.4 | 36/37.8 | 600 | -0.025em |
-| `PageTitle lg` | 48/52.8 | 40/44 | 32/35.2 | 600 | -0.025em |
-| `SectionTitle xl` | 36/40 | 32/35.6 | 28/31.1 | 600 | -0.022em |
-| `SectionTitle lg` | 30/36 | 28/33.6 | 24/28.8 | 600 | -0.022em |
-| `PageTitle md` | 30/36 | 28/33.6 | 24/28.8 | 600 | -0.025em |
-| `Title xl` | 24/32 | 22/29.3 | 20/26.7 | 600 | 0 |
-| `PageTitle sm` | 24/32 | 22/29.3 | 20/26.7 | 600 | -0.025em |
+| `PageTitle xl` | 60/64 | 48/52 | 36/40 | 600 | -0.025em |
+| `PageTitle lg` | 48/52 | 40/44 | 32/36 | 600 | -0.025em |
+| `SectionTitle xl` | 36/40 | 32/36 | 28/32 | 600 | -0.022em |
+| `SectionTitle lg` | 30/36 | 28/32 | 24/28 | 600 | -0.022em |
+| `PageTitle md` | 30/36 | 28/32 | 24/28 | 600 | -0.025em |
+| `Title xl` | 24/32 | 22/28 | 20/28 | 600 | 0 |
+| `PageTitle sm` | 24/32 | 22/28 | 20/28 | 600 | -0.025em |
 | `Text xl` | 20/28 | 20/28 | 20/28 | 400 | 0 |
-| `Title lg` | 20/28 | 20/28 | 18/25.2 | 600 | 0 |
-| `SectionTitle md` | 20/28 | 20/28 | 18/25.2 | 600 | -0.022em |
-| `PageTitle xs` | 20/28 | 20/28 | 18/25.2 | 600 | -0.025em |
+| `Title lg` | 20/28 | 20/28 | 18/24 | 600 | 0 |
+| `SectionTitle md` | 20/28 | 20/28 | 18/24 | 600 | -0.022em |
+| `PageTitle xs` | 20/28 | 20/28 | 18/24 | 600 | -0.025em |
 | `Text lg` | 18/28 | 18/28 | 18/28 | 400 | 0 |
-| `Title md` | 18/28 | 18/28 | 16/24.9 | 600 | 0 |
-| `SectionTitle sm` | 18/28 | 18/28 | 16/24.9 | 600 | -0.022em |
+| `Title md` | 18/28 | 18/28 | 16/24 | 600 | 0 |
+| `SectionTitle sm` | 18/28 | 18/28 | 16/24 | 600 | -0.022em |
 | `Text md` | 16/24 | 16/24 | 16/24 | 400 | 0 |
-| `Title sm` | 16/24 | 16/24 | 16/24 | 600 | 0 |
-| `SectionTitle xs` | 16/24 | 16/24 | 16/24 | 600 | -0.022em |
+| `Title sm` | 16/24 | 16/24 | 15/20 | 600 | 0 |
+| `SectionTitle xs` | 16/24 | 16/24 | 15/20 | 600 | -0.022em |
 | `Text sm` | 14/20 | 14/20 | 14/20 | 400 | 0 |
 | `Title xs` | 14/20 | 14/20 | 14/20 | 600 | 0 |
 | `Text xs` | 12/16 | 12/16 | 12/16 | 400 | 0 |
 
 You change size with a prop such as `sm` or `lg`, never with a pixel value. Buttons and fields keep 14px text from `sm` to `lg`, and grow in height and padding instead.
+
+```tsx demo
+<Col style={{ maxWidth: '22rem' }}>
+  <Row>
+    <Input flex1 aria-label="Small field" defaultValue="sm: 14px" />
+    <Button>Save</Button>
+  </Row>
+  <Row>
+    <Input md flex1 aria-label="Medium field" defaultValue="md: 14px" />
+    <Button md>Save</Button>
+  </Row>
+  <Row>
+    <Input lg flex1 aria-label="Large field" defaultValue="lg: 14px" />
+    <Button lg>Save</Button>
+  </Row>
+</Col>
+```
 
 ## Weight and color carry hierarchy before size
 
@@ -165,13 +182,13 @@ On an app screen, leave the three headings at their default size. `lg` and `xl` 
 
 ## Panel scale inside cards, dialogs and popups
 
-A panel has less room than a page, so its text is set smaller for you. In a `Card`, `Modal`, `Popup` or open `Accordion` item, `Text` with no size prop is 14px instead of 16px, and a `Title` 18px on every screen width. A `Tooltip` has its own sizes.
+A panel has less room than a page, so its body text is set smaller for you. In a `Card`, `Modal`, `Popup` or open `Accordion` item, `Text` with no size prop is 14px instead of 16px. A `Title` there keeps 18px at every screen width. On a phone a page `Title` is 16px, so head a section of the page with `SectionTitle`, which is never smaller than a card's title. A `Tooltip` has its own sizes.
 
 ```tsx preview
 <Grid2>
   <Col>
     <Text xs secondary>On the page</Text>
-    <Title as="div">Storage</Title>
+    <SectionTitle as="div">Storage</SectionTitle>
     <Text>You have used 6 of 10GB. Old exports take up most of it.</Text>
   </Col>
   <Col>

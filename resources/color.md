@@ -81,7 +81,7 @@ The [Design Tokens](/docs/foundations/design-tokens#color) page lists each of th
 
 Choose by what the thing is, not by which color looks nice beside it. A delete button is `danger` because it destroys something. A list of team names stays gray because a team is neither good nor bad.
 
-Status colors (`success`, `danger`, `warning` and `info`) are for things that have a status. A highlight made with `Mark` is the one exception: it is yellow by convention. Charts follow the same rule: see [status colors in charts](/docs/foundations/chart-colors#status-colors-carry-a-meaning).
+Status colors (`success`, `danger`, `warning` and `info`) are for things that have a status. A highlight made with `Mark` is the one exception: it is amber by convention. Charts follow the same rule: see [status colors in charts](/docs/foundations/chart-colors#status-colors-carry-a-meaning).
 
 ```tsx preview
 <Grid2>
@@ -118,9 +118,9 @@ Status colors (`success`, `danger`, `warning` and `info`) are for things that ha
 
 ## Outline, filled and ghost set how loud a color is
 
-Each appearance comes in three strengths. `outline` is the usual choice, and most components need no prop for it. `filled` is a solid block of color that pulls the eye first. `ghost` has no border or background, only a tint under the pointer, which suits toolbars and actions repeated on every row.
+Each appearance comes in three variants. `outline` is the usual choice, and most components need no prop for it. `filled` is a solid block of color that pulls the eye first. `ghost` has no border or background, only a tint under the pointer, which suits toolbars and actions repeated on every row.
 
-```tsx preview
+```tsx demo
 <Row flexWrap>
   <Button>Outline</Button>
   <Button filled>Filled</Button>
@@ -135,37 +135,34 @@ Each appearance comes in three strengths. `outline` is the usual choice, and mos
 
 A region is a group the reader treats as one task, such as a card, a dialog or a form. Give its main action `filled` and leave the rest quieter. When every button is solid, none of them reads as the next step.
 
+```tsx demo
+<Card>
+  <Title>New article</Title>
+  <Row flexWrap>
+    <Button secondary>Cancel</Button>
+    <Button>Save draft</Button>
+    <Button filled>Publish</Button>
+  </Row>
+</Card>
+```
+
+**Do:** fill only Publish, so the main action is clear at a glance.
+
 ```tsx preview
-<Grid2>
-  <Col>
-    <Card>
-      <Title>New article</Title>
-      <Row flexWrap>
-        <Button secondary>Cancel</Button>
-        <Button>Save draft</Button>
-        <Button filled>Publish</Button>
-      </Row>
-    </Card>
-    <Row itemsStart>
-      <Badge success>Do</Badge>
-      <Text sm>Fill only Publish, so the main action is clear at a glance.</Text>
+<Col>
+  <Card>
+    <Title>New article</Title>
+    <Row flexWrap>
+      <Button filled>Cancel</Button>
+      <Button filled>Save draft</Button>
+      <Button filled>Publish</Button>
     </Row>
-  </Col>
-  <Col>
-    <Card>
-      <Title>New article</Title>
-      <Row flexWrap>
-        <Button filled>Cancel</Button>
-        <Button filled>Save draft</Button>
-        <Button filled>Publish</Button>
-      </Row>
-    </Card>
-    <Row itemsStart>
-      <Badge danger>Don&apos;t</Badge>
-      <Text sm>Fill every button and leave the reader to work out which one matters.</Text>
-    </Row>
-  </Col>
-</Grid2>
+  </Card>
+  <Row itemsStart>
+    <Badge danger>Don&apos;t</Badge>
+    <Text sm>Fill every button and leave the reader to work out which one matters.</Text>
+  </Row>
+</Col>
 ```
 
 ## Status needs a word or an icon
@@ -317,7 +314,7 @@ Every appearance has a light and a dark version built in. Set `data-theme` to `"
 
 Give VaneUI a single color, called a seed, and it builds the accent's fills, text, tints, borders and focus ring from it, for light and dark alike. The status colors can each take a seed too. The grays do not.
 
-The filled background is your color itself, and the rest of the palette keeps its hue. Any seed stays readable: text keeps at least 4.5:1 at rest, under the pointer and when pressed, on the page and on a card, in light and dark mode. Links and the focus ring around gray controls stay blue until you change them as well, which the [Design Tokens](/docs/foundations/design-tokens#seed-colors-in-css) page explains.
+The filled background is your color itself, shown below by an `accent filled` button, and the rest of the palette keeps its hue. Any seed stays readable: text keeps at least 4.5:1 at rest, under the pointer and when pressed, on the page and on a card, in light and dark mode. Links and the focus ring around gray controls stay blue until you change them as well, which the [Design Tokens](/docs/foundations/design-tokens#seed-colors-in-css) page explains.
 
 ```tsx preview
 <Grid3>
@@ -333,7 +330,8 @@ The filled background is your color itself, and the rest of the palette keeps it
         Weekly summary
       </Label>
       <Progress value={60} aria-label="Setup with a violet accent" />
-      <Row>
+      <Row flexWrap>
+        <Button accent filled>Violet fill</Button>
         <Badge accent>Selected</Badge>
       </Row>
     </Card>
@@ -350,7 +348,8 @@ The filled background is your color itself, and the rest of the palette keeps it
         Weekly summary
       </Label>
       <Progress value={60} aria-label="Setup with a teal accent" />
-      <Row>
+      <Row flexWrap>
+        <Button accent filled>Teal fill</Button>
         <Badge accent>Selected</Badge>
       </Row>
     </Card>
@@ -367,7 +366,8 @@ The filled background is your color itself, and the rest of the palette keeps it
         Weekly summary
       </Label>
       <Progress value={60} aria-label="Setup with a pink accent" />
-      <Row>
+      <Row flexWrap>
+        <Button accent filled>Pink fill</Button>
         <Badge accent>Selected</Badge>
       </Row>
     </Card>

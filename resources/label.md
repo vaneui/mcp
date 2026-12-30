@@ -2,17 +2,20 @@
 componentKey: label
 importPath: 'import { Label } from "@vaneui/ui"'
 sourceUrl: https://github.com/vaneui/vaneui/blob/main/src/components/ui/label/Label.tsx
-since: 0.9.0
+since: 1.0.0
 ---
 
 Label gives a form control its visible name and renders a native `<label>` element. It links no help text or error message to the control; [Field](/docs/form-components/field) adds both. Text that names no control, such as a hint under a heading, belongs in [Text](/docs/typography-components/text).
 
 ## Basic usage
 
-A `Label` defaults to `sm` size and `inheritAppearance` appearance, so it picks up text color from its surroundings.
+Put the control inside the `Label`: the text names it, and a click on the text focuses it. No `htmlFor` or `id` is needed. A `Label` defaults to `sm` size and `inheritAppearance` appearance, so it picks up text color from its surroundings.
 
 ```tsx demo
-<Label>Email address</Label>
+<Label>
+  Email address
+  <Input type="email" autoComplete="email" />
+</Label>
 ```
 
 ## Label, Field or Text: naming a control
@@ -57,7 +60,7 @@ Labels default to `inheritAppearance`: they take their color from the surroundin
 
 ## Variants
 
-Label never paints a surface, so the variant only picks which colour of the appearance the text is painted in. `outline`, the default, uses the appearance's own colour. `filled` uses the "on this fill" colour, for a label sitting on a filled surface of the same appearance. From `@vaneui/ui` 1.14.0, inside any filled component (a filled Card, Section, Alert, Row, Col or any other) an outline label takes the fill's text colour, so it reads there with no extra prop. For a filled pill beside a field, reach for `Badge` or `Chip` instead.
+Label never paints a surface. `outline`, the default, uses the appearance's own color. `filled` paints no fill either, so a `filled` label has the same color as an `outline` one. From `@vaneui/ui` 1.14.0, inside any filled component (a filled Card, Section, Alert, Row, Col or any other) an outline label takes the fill's text color, so it reads there with no extra prop. For a filled pill beside a field, reach for `Badge` or `Chip` instead.
 
 ```tsx demo
 <Col>
@@ -71,7 +74,9 @@ Label never paints a surface, so the variant only picks which colour of the appe
 </Col>
 ```
 
-## Disabled
+## States
+
+### Disabled
 
 `disabled` dims the label, and a Label containing a disabled control dims with it, so you only have to disable the field itself.
 
@@ -90,19 +95,6 @@ Label never paints a surface, so the variant only picks which colour of the appe
 ```
 
 The dimming applies once: a disabled control inside a dimmed Label is not faded a second time.
-
-## With Input
-
-Wrap an `Input` inside a `Label` to make the label clickable and associate them implicitly. No `htmlFor`/`id` wiring required.
-
-```tsx demo
-<Col noGap>
-  <Label>
-    Email
-    <Input placeholder="you@example.com" />
-  </Label>
-</Col>
-```
 
 ## With Checkbox
 
@@ -146,7 +138,7 @@ The default weight is `fontMedium`. Override with any weight prop from `fontThin
 
 ## Text decorations
 
-Apply text decorations as needed.
+`underline`, `lineThrough` and `overline` set the text decoration.
 
 ```tsx demo
 <Row flexWrap>

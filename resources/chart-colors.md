@@ -9,7 +9,7 @@ const visits = [
 ];
 ```
 
-```tsx preview
+```tsx demo
 <Card>
   <Title as="div">Orders by channel</Title>
   <BarChart data={visits} x="month" aria-label="Orders by channel" />
@@ -22,16 +22,21 @@ The chart palette is eight CSS variables, `--chart-1` to `--chart-8`, declared o
 
 | Token | Light | Dark | Used by |
 | --- | --- | --- | --- |
-| `--color-chart-1` | #155dfc | #2b7fff | Series 1, for your own elements; follows `--seed-accent` |
-| `--color-chart-2` | #ff6900 | #f54900 | Series 2, for your own elements |
-| `--color-chart-3` | #00bba7 | #009689 | Series 3, for your own elements |
-| `--color-chart-4` | #fe9a00 | #e17100 | Series 4, for your own elements |
-| `--color-chart-5` | #f6339a | #f6339a | Series 5, for your own elements |
-| `--color-chart-6` | #00a63e | #00a63e | Series 6, for your own elements |
-| `--color-chart-7` | #7f22fe | #8e51ff | Series 7, for your own elements |
-| `--color-chart-8` | #e7000b | #fb2c36 | Series 8, for your own elements |
+| `--chart-1` | #155dfc | #2b7fff | Series 1, and a chart with one series in `accent`; follows `--seed-accent` |
+| `--chart-2` | #f54900 | #f54900 | Series 2 |
+| `--chart-3` | #009689 | #00bba7 | Series 3 |
+| `--chart-4` | #bb4d00 | #fe9a00 | Series 4 |
+| `--chart-5` | #f6339a | #f6339a | Series 5 |
+| `--chart-6` | #00a63e | #00a63e | Series 6 |
+| `--chart-7` | #7f22fe | #8e51ff | Series 7 |
+| `--chart-8` | #e7000b | #fb2c36 | Series 8; after it the colors repeat |
+| `--chart-success` | oklch(59.6% .145 163.225) | oklch(69.6% .17 162.48) | A series or part in `success`; follows `--seed-success` |
+| `--chart-danger` | oklch(57.7% .245 27.325) | oklch(63.7% .237 25.331) | A series or part in `danger`; follows `--seed-danger` |
+| `--chart-warning` | oklch(66.6% .179 58.318) | oklch(76.9% .188 70.08) | A series or part in `warning`; follows `--seed-warning` |
+| `--chart-info` | oklch(60.9% .126 221.723) | oklch(71.5% .143 215.221) | A series or part in `info`; follows `--seed-info` |
+| `--chart-muted` | oklch(66% 0 0) | oklch(52% 0 0) | The gray the bars `highlight` dims and the steps of `monochrome` mix with |
 
-A chart reads these colors by itself. A series can name another one with `color`: an appearance such as `"danger"`, a slot from 1 to 8 or any CSS color.
+A chart takes these colors by itself. To change one series, give it a `color`: an appearance name like `"danger"`, a slot from 1 to 8 or any CSS color, as in `{ key: "store", color: 3 }`.
 
 ## One series takes one color
 
@@ -276,6 +281,17 @@ The first slot follows the [`--seed-accent` seed color](/docs/customization/css-
 
 For a legend chip or a status dot outside a chart, `@vaneui/ui` has copies of the palette, `--color-chart-1` to `--color-chart-8`.
 
+| Token | Light | Dark | Used by |
+| --- | --- | --- | --- |
+| `--color-chart-1` | #155dfc | #2b7fff | Series 1, for your own elements; follows `--seed-accent` |
+| `--color-chart-2` | #f54900 | #f54900 | Series 2, for your own elements |
+| `--color-chart-3` | #009689 | #00bba7 | Series 3, for your own elements |
+| `--color-chart-4` | #bb4d00 | #fe9a00 | Series 4, for your own elements |
+| `--color-chart-5` | #f6339a | #f6339a | Series 5, for your own elements |
+| `--color-chart-6` | #00a63e | #00a63e | Series 6, for your own elements |
+| `--color-chart-7` | #7f22fe | #8e51ff | Series 7, for your own elements |
+| `--color-chart-8` | #e7000b | #fb2c36 | Series 8, for your own elements |
+
 ```tsx
 <Row
   rounded
@@ -289,4 +305,8 @@ For a legend chip or a status dot outside a chart, `@vaneui/ui` has copies of th
 />
 ```
 
-A chart reads its own tokens, so setting a `--color-chart-*` token recolors no chart. See the [chart tokens in Design Tokens](/docs/foundations/design-tokens#role-tokens-for-your-own-elements) and the full list in [All Tokens](/docs/foundations/all-tokens). For charts in complete cards, browse the [chart blocks](/blocks?category=charts).
+A chart reads its own `--chart-*` tokens, so setting a `--color-chart-*` token recolors no chart.
+
+## Chart color tokens and code
+
+The [role tokens section of Design Tokens](/docs/foundations/design-tokens#role-tokens-for-your-own-elements) covers the copies for your own elements, and [All Tokens](/docs/foundations/all-tokens) lists every value by name. To set your brand color, see [seed colors](/docs/customization/css-variables#seed-colors). For charts in complete cards, browse the [chart blocks](/blocks?category=charts).

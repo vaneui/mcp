@@ -20,7 +20,7 @@ const photo = "/puppy.webp";
 <Row flexWrap itemsStart>
   <Card skeleton className="w-80 max-w-full">
     <Row>
-      <Avatar src={photo} name="Biscuit"/>
+      <Avatar src={photo} name="Biscuit" alt=""/>
       <Col noGap>
         <Title sm>Biscuit</Title>
         <Text sm secondary>Head of snacks</Text>
@@ -34,7 +34,7 @@ const photo = "/puppy.webp";
   </Card>
   <Card className="w-80 max-w-full">
     <Row>
-      <Avatar src={photo} name="Biscuit"/>
+      <Avatar src={photo} name="Biscuit" alt=""/>
       <Col noGap>
         <Title sm>Biscuit</Title>
         <Text sm secondary>Head of snacks</Text>
@@ -73,7 +73,7 @@ return (
     </Label>
     <Card skeleton={loading} className="w-80 max-w-full">
       <Row>
-        <Avatar src={user ? photo : undefined} name={user?.name}/>
+        <Avatar src={user ? photo : undefined} name={user?.name} alt=""/>
         <Col noGap>
           <Title sm>{user?.name}</Title>
           <Text sm secondary>{user?.role}</Text>
@@ -147,9 +147,9 @@ The prop works the same on any container, so a table or a sidebar keeps its rows
 ```tsx demo
 <Row tabletStack itemsStart>
   <Col skeleton noGap className="w-56 max-w-full">
-    <NavLink href="#home" active>Dashboard</NavLink>
-    <NavLink href="#projects">Projects</NavLink>
-    <NavLink href="#settings">Settings</NavLink>
+    <NavLink href="#lists-tables-and-navigation" active>Dashboard</NavLink>
+    <NavLink href="#lists-tables-and-navigation">Projects</NavLink>
+    <NavLink href="#lists-tables-and-navigation">Settings</NavLink>
   </Col>
   <Table skeleton>
     <Thead><Tr><Th>Name</Th><Th>Role</Th></Tr></Thead>
